@@ -18,8 +18,8 @@
    "L4"
   ],
   "integrity": [],
-  "low": 0.49636363636363634,
-  "high": 0.9963636363636363,
+  "low": 0.49642857142857144,
+  "high": 0.9964285714285714,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
@@ -63,11 +63,11 @@
   "L4": {
    "status": "valid",
    "reason": null,
-   "rate": 0.9818181818181818,
-   "evaluated_at": "2026-11-28T07:34:59+00:00",
+   "rate": 0.9821428571428571,
+   "evaluated_at": "2026-11-28T19:54:46+00:00",
    "current": true,
    "facts": {
-    "observations": 55,
+    "observations": 56,
     "critical_in_window": 1,
     "entity": "https://dados.recife.pe.gov.br/dataset/d4516dbf-cd9e-4ef9-853c-7d0c4b993c52#95d04c62818c"
    },
@@ -163,30 +163,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-28T07:38:12.080173+00:00",
+   "generated_at": "2026-11-29T07:09:42.272593+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "89b6aece77a9d6dd864811a747260fc981fac228",
-      "date": "2026-11-28T07:38:12Z"
+      "sha": "f433d757e71bc71c00cfb20316aadfe22871ed28",
+      "date": "2026-11-29T07:09:42Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "6ad003f7eca7bb0ff0ef05fc6d52670f3b92442e",
-      "date": "2026-11-28T12:06:44Z"
+      "sha": "0ec114bd751d056074399cb5a345289df6a0292e",
+      "date": "2026-11-29T12:21:35Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "89b6aece77a9d6dd864811a747260fc981fac228",
-      "date": "2026-11-28T07:38:12Z"
+      "sha": "bdfcae9aef143a97d75b78abdd9f932b5a7cee9d",
+      "date": "2026-11-28T19:56:00Z"
      }
     }
    ],
@@ -238,19 +238,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-11-28T14:07:08+00:00",
+ "generated_at": "2026-11-29T14:09:59+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "feb946ab0db12842d26ebef2e8a3639495f52aa0",
-  "run_id": "46152988501"
+  "commit": "fff6763553bddf00d6bfba038dea33645b32e534",
+  "run_id": "46271285199"
  },
  "ficha": {
-  "id": "sha256:050780c0ac70ca8dc763259fb253a904514fca6c0bc963a681131645cd53e752",
+  "id": "sha256:c53151619bc0c5b99b7b735f3cb7e8dbd04597754032c46b4290cb2a461b7d46",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=situacao-final-dos-alunos-por-periodo-letivo",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/situacao-final-dos-alunos-por-periodo-letivo.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'situacao-final-dos-alunos-por-periodo-letivo' (Recife), 2026-11-28, sha256:050780c0ac70ca8d…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=situacao-final-dos-alunos-por-periodo-letivo",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'situacao-final-dos-alunos-por-periodo-letivo' (Recife), 2026-11-28, sha256:050780c0ac70ca8d…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=situacao-final-dos-alunos-por-periodo-letivo"
+   "en": "5L-TEP Layer 5 record of 'situacao-final-dos-alunos-por-periodo-letivo' (Recife), 2026-11-29, sha256:c53151619bc0c5b9…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=situacao-final-dos-alunos-por-periodo-letivo",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'situacao-final-dos-alunos-por-periodo-letivo' (Recife), 2026-11-29, sha256:c53151619bc0c5b9…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=situacao-final-dos-alunos-por-periodo-letivo"
   }
  }
 }
