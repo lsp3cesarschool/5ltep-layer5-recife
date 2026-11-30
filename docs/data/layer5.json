@@ -1,11 +1,11 @@
 {
  "layer": 5,
  "run": {
-  "generated_at": "2026-11-29T14:09:59+00:00",
+  "generated_at": "2026-11-30T16:49:31+00:00",
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
   "version": "0.1.0",
-  "commit": "fff6763553bddf00d6bfba038dea33645b32e534",
-  "run_id": "46271285199"
+  "commit": "8cd0b66ab07e565dc0770051992df9a067364132",
+  "run_id": "46466297167"
  },
  "portal": {
   "portal_url": "https://dados.recife.pe.gov.br",
@@ -58,8 +58,8 @@
    "status": "ok",
    "reason": null,
    "detail": null,
-   "generated_at": "2026-11-23T14:09:55+00:00",
-   "age_days": 6.0,
+   "generated_at": "2026-11-30T14:49:24+00:00",
+   "age_days": 0.08,
    "validity_days": 14.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer1-recife",
@@ -70,28 +70,28 @@
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/layer1_summary.json",
      "commit": {
-      "sha": "ee293eed8c397723dbb8bdaf23caa89e8d1cf885",
-      "date": "2026-11-23T14:09:56Z"
+      "sha": "0169e40afaf3f34b48f994e278c90cf45b91a371",
+      "date": "2026-11-30T14:49:24Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/validation.json",
      "commit": {
-      "sha": "ee293eed8c397723dbb8bdaf23caa89e8d1cf885",
-      "date": "2026-11-23T14:09:56Z"
+      "sha": "5441c3b74315e127a0087728bb5bee5913852187",
+      "date": "2026-11-30T14:48:03Z"
      }
     }
    ],
    "portal": {
-    "rate": 0.4264,
-    "verifiable": 985,
-    "conformant": 420,
+    "rate": 0.4206,
+    "verifiable": 989,
+    "conformant": 416,
     "datasets_by_level": {
-     "0": 22,
+     "0": 23,
      "1": 3,
-     "2": 41,
-     "3": 81,
+     "2": 39,
+     "3": 82,
      "4": 56
     }
    }
@@ -102,7 +102,7 @@
    "reason": null,
    "detail": null,
    "generated_at": "2026-11-25T14:47:20+00:00",
-   "age_days": 3.97,
+   "age_days": 5.08,
    "validity_days": 14.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer2-recife",
@@ -132,7 +132,7 @@
    "reason": null,
    "detail": null,
    "generated_at": "2026-11-05T13:49:45+00:00",
-   "age_days": 24.01,
+   "age_days": 25.12,
    "validity_days": 62.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer3-recife",
@@ -171,8 +171,8 @@
    "status": "ok",
    "reason": null,
    "detail": null,
-   "generated_at": "2026-11-29T07:09:42.272593+00:00",
-   "age_days": 0.29,
+   "generated_at": "2026-11-30T08:00:20.302404+00:00",
+   "age_days": 0.37,
    "validity_days": 0.5,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer4-recife",
@@ -183,24 +183,24 @@
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "f433d757e71bc71c00cfb20316aadfe22871ed28",
-      "date": "2026-11-29T07:09:42Z"
+      "sha": "0fa6cb60ae9d1609c9c2b4e04434dbce23db0b40",
+      "date": "2026-11-30T08:00:20Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "0ec114bd751d056074399cb5a345289df6a0292e",
-      "date": "2026-11-29T12:21:35Z"
+      "sha": "060c68b96582afc51805b62872748f39dd154934",
+      "date": "2026-11-30T14:13:03Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "bdfcae9aef143a97d75b78abdd9f932b5a7cee9d",
-      "date": "2026-11-28T19:56:00Z"
+      "sha": "0fa6cb60ae9d1609c9c2b4e04434dbce23db0b40",
+      "date": "2026-11-30T08:00:20Z"
      }
     }
    ],
@@ -231,20 +231,20 @@
  "totals": {
   "datasets": 223,
   "complete": 0,
-  "partial": 191,
-  "no_content": 32,
+  "partial": 193,
+  "no_content": 30,
   "eligible": 0,
   "bands": {
    "partial:undetermined": 86,
    "partial:alert": 104,
-   "none:None": 32,
-   "partial:critical": 1
+   "none:None": 30,
+   "partial:critical": 3
   }
  },
  "coverage": {
   "L1": {
    "reached": 193,
-   "valid": 191
+   "valid": 193
   },
   "L2": {
    "reached": 5,
@@ -265,13 +265,13 @@
     "L1",
     "L4"
    ],
-   "datasets": 184
+   "datasets": 186
   },
   {
    "layers": [
     "L4"
    ],
-   "datasets": 32
+   "datasets": 30
   },
   {
    "layers": [
@@ -375,7 +375,7 @@
   ]
  },
  "inference": {
-  "open_signals": 136,
+  "open_signals": 137,
   "closed": {
    "remediated_observed": 9,
    "cleared_without_data_change": 4,
@@ -385,10 +385,10 @@
    "unchanged": 117,
    "changed_signal_persists": 17,
    "not_reassessed": 2,
-   "reported": 0
+   "reported": 1
   },
   "median_days_to_first_change": 1.0,
-  "rounds_observed": 49
+  "rounds_observed": 50
  },
  "datasets": [
   {
@@ -422,7 +422,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -446,7 +446,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:b0552ddca2c98e1d26eeafbe8742204a67806a3e229b9100a3d3145df0ec747e"
+   "ficha_id": "sha256:79098b43a4eb3d47b84b894b768eefadbc3c712402788701f400ac8d4ab0f5fc"
   },
   {
    "name": "academia-recife",
@@ -479,7 +479,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -503,7 +503,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:1a28cee9d5b30e1f23a2a34050ae5108c318aea0280ad26980a3411056db385d"
+   "ficha_id": "sha256:40d5ea5b9db4e25630f221fe47f993b0daebc532464d61e3a2099aecc8d9b8bd"
   },
   {
    "name": "academias-da-cidade",
@@ -536,7 +536,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -562,7 +562,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:d214b295c063e2c07434934fa45dd45a353cf79e10e56583e974596c80867565"
+   "ficha_id": "sha256:7716df962c1ec6454cc259f59e4732132ee30892229181fa6a318c3eb49ce0c3"
   },
   {
    "name": "acessabilidade",
@@ -595,7 +595,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -619,7 +619,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:3a68c3cd42846358d153e1a98468a8d352a88369f48a6862ca100a8fd2f750fb"
+   "ficha_id": "sha256:0dbcc1ef2a2b523b11004eb7cbd7375fec3392fcd9ffc7a15dfd6fc082f5d1dd"
   },
   {
    "name": "acidentes-de-transito-c-vitimas-2016",
@@ -652,7 +652,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -678,7 +678,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:94f09e8d92b393b88a969e883e2d8c1106a0d143d2881543db4040de4c0925a7"
+   "ficha_id": "sha256:9048fa7b2f7f918fe432158cd289bf318735d3aeded54230f9b63a440a7a4236"
   },
   {
    "name": "acidentes-de-transito-com-e-sem-vitimas",
@@ -711,7 +711,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -737,7 +737,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:faae2a08193ad64e78dc1de2b24b547dc8f42f513ebda03c9dc24b199b2c971a"
+   "ficha_id": "sha256:48293a607222000d64a65de2ed7b4b8515431703174453a67e5338714b22bec3"
   },
   {
    "name": "acidentes-de-transito-com-vitimas-2014",
@@ -770,7 +770,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -786,7 +786,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:a190d1ee9034e47a77517f5feb618e2c7a7528ba29b1fc057fd4fd7d56d5a830"
+   "ficha_id": "sha256:63c15b864a738aa07a7576e3983e187ef8f0b28437083393af8affb45b5ee5ae"
   },
   {
    "name": "acidentes-de-transito-com-vitimas-2015",
@@ -819,7 +819,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -845,7 +845,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:cf1a4c5049e12e48ca255abbd7455b859db60fea79596001fadb10746da14f01"
+   "ficha_id": "sha256:b7565096b2162a4a07eede68f97a223e36e265899add479e64d6d98fa78b8a93"
   },
   {
    "name": "acoes-e-programas-para-emprego-e-renda",
@@ -878,7 +878,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -902,7 +902,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:0b94f0462b78a1945c42ab265eaafd1f1679105ad46894cb431a8c05dacba3a5"
+   "ficha_id": "sha256:f25237a7729d36970a5ac4f90f2fa6ed52a6b42d7643b76bf2ee39502b22e996"
   },
   {
    "name": "agremiacoes-carnavalescas",
@@ -935,7 +935,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -961,7 +961,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:b1dd406f1ed4c65532cd52cf1fc4b4209974df7899b8d30dc59346536c18166a"
+   "ficha_id": "sha256:ba41d70c4d3a884b3f2cb3715beaa8c89cf9351360aecedef048da555b5de97d"
   },
   {
    "name": "alunos-matriculados-2023",
@@ -994,7 +994,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1018,7 +1018,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:677352b7ccbf17c9b57f18cfe3f1512a66a04ef80ed6ad918801c13448434b34"
+   "ficha_id": "sha256:da69e810e2368c05ae6497e09a05e11cb9c4abb64a22a06262e91ad57ba707b9"
   },
   {
    "name": "ambulatorios",
@@ -1051,7 +1051,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1077,7 +1077,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:7d1ae0c863c269b08378b30f249612fc1627d446e478363692e2c9db02e44c76"
+   "ficha_id": "sha256:87e4c489ef864a716373dfc8f26d1e994d8659fcfa5c12ed3201d59c5f82ebab"
   },
   {
    "name": "amostra-de-fluxo-de-veiculos-a-cada-15-minutos",
@@ -1110,7 +1110,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1136,7 +1136,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:4cfb755a3a895d156304edddf3cd6c03e6aeb902745f8ca7584f1e4b01910268"
+   "ficha_id": "sha256:ebeee38fdff50769522ddc70f0e33240e06539bca3e4ee9ef0f2635588f8d7ba"
   },
   {
    "name": "area-urbana",
@@ -1169,7 +1169,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1193,7 +1193,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:84a3c86d36ab0a9246b90cb1e335b17fc3af5d9220d5ab6b8fdec2ddd3693c49"
+   "ficha_id": "sha256:8130241e6b2d22a4d79489775f872901a8675ee0f96ac275ae75d5a3075cb3e6"
   },
   {
    "name": "arvores-tombadas",
@@ -1226,7 +1226,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1252,7 +1252,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:d503f9fa0c4b287d0bdc648b46d0baf51db1574b0f68bdc6f9657503a6b80465"
+   "ficha_id": "sha256:3b08a3970f6cb46d248241f070f3391c9153fe1698014182fd3ac523f992e3d3"
   },
   {
    "name": "atendimentos_cultura",
@@ -1285,7 +1285,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1309,7 +1309,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:9d7be7b25df6ed1097b29264dc5ebd68e7600e35b945b6cf2faaba38c7c656e4"
+   "ficha_id": "sha256:9979badf36348dac26f25320f7d02369b80c21f22d2101704e0016d032bfddf9"
   },
   {
    "name": "atendimentos_turismo",
@@ -1321,7 +1321,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -1342,7 +1342,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1358,7 +1358,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:a9d7405a427b5b8952f8b52fa9ecc0d05839ce8a665b9be1167d775147a887cb"
+   "ficha_id": "sha256:215a6c4337c375488982969ac927a93791ff198f0e8887ffb2b8edc5b5d8de69"
   },
   {
    "name": "atribuicao-de-aulas",
@@ -1391,7 +1391,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1415,7 +1415,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:ecc8cd0f1776a757465669fd710ed1facc6034b82f26c301bfeb038ed24f4c3c"
+   "ficha_id": "sha256:9df8f66a986afd3296d8d735d435be826a5871c4c47d8abffc094e27aa721fbc"
   },
   {
    "name": "autos-de-infracao-ambiental",
@@ -1448,7 +1448,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1472,7 +1472,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:b766edbd541e63b001fcca972a8178a5c220e94d044b06a284de443e34252e9a"
+   "ficha_id": "sha256:6986035a65ac28df4efdc04d3656b4ba0a94e56072cc685ed5025515d3f50b0d"
   },
   {
    "name": "bares-e-restaurantes",
@@ -1505,7 +1505,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1529,7 +1529,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:e8bfd4f6bf9cf2d2a7d53a752391eda6fee3a5c321c4d1aeb27268b02e108ad9"
+   "ficha_id": "sha256:3cdb88e2601d589c074dba05367dc9219570efdb65262771542feddd9292c0db"
   },
   {
    "name": "bens-moveis",
@@ -1562,7 +1562,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1578,7 +1578,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:194ab0d5daf08e8caeeda5521d5e7c029301448f9c064fd5ffeb964c256921ad"
+   "ficha_id": "sha256:6b0b362eacfb443bcfe65f1055351c7043807fac4e9b8e4354dfb694ba98ac93"
   },
   {
    "name": "cadastro-unico-para-programas-sociais",
@@ -1611,7 +1611,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1627,7 +1627,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:fd550c87d75cef08cb7504bec64a2606521e67a20aa1716d0ea563d05e1d8831"
+   "ficha_id": "sha256:092f8278b16a8d043f6c1b0539a72397c8523f1f907641de0779e6b805b597f9"
   },
   {
    "name": "calcadas",
@@ -1660,7 +1660,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1676,7 +1676,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:abe0c1dbe0f378d6a60bdfab978c4bfc361339a7693f6199cc1e37001a69397c"
+   "ficha_id": "sha256:18935279f564443770649c70b88253901a83c7825f1aed5a8406cb999c4c0ae2"
   },
   {
    "name": "calcadas-dos-corredores-de-transporte-metropolitano",
@@ -1709,7 +1709,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1733,7 +1733,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:f8b87e3d202003d36dd3c70db85cf55b99f3e5d2abd7e1e32c841313f95b1194"
+   "ficha_id": "sha256:a5cc59f171a6d03a392190da3527fc93348ec262847bb5ad90b01293ed7a6354"
   },
   {
    "name": "calcadas-recuperadas-da-cidade-do-recife",
@@ -1766,7 +1766,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1790,7 +1790,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:013908f835b2a9c525283a8afb9b612795fa73c4ac058fbfb2743f8b57768f04"
+   "ficha_id": "sha256:3df5e54077b032ed700847d0c8d496147a602d064040e968c39b0d9b652c7ba6"
   },
   {
    "name": "calendario-de-vacinacao",
@@ -1823,7 +1823,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1849,7 +1849,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:05ae47b5865557055e86b750e70e66551fbc9c00e06b54d241d34e1b62e564d7"
+   "ficha_id": "sha256:36af0af018cfc08f6cba6875e87714caa0da58b44e82daca5942b04195ece615"
   },
   {
    "name": "campanha-de-vacinacao-contra-a-influenza",
@@ -1882,7 +1882,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1908,7 +1908,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:23ec5d824cdf4d176dd6c6f5fe838c1b06bf23f1d747afe0c428778307e173de"
+   "ficha_id": "sha256:c1abb08ea7341661b593e11a09ab486adbfe3e7873d551c32fbd431bd3c49465"
   },
   {
    "name": "campanha-de-vacinacao-contra-a-influenza-2021",
@@ -1941,7 +1941,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -1967,7 +1967,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:4822d2d813ca9cdcebaac6f77b9081137080929327846c98736c34ec28d5e6e8"
+   "ficha_id": "sha256:8e6ea657c1bbf65df7b230fbfd3a178dda1f0f06d130b7304d474a45e6697683"
   },
   {
    "name": "campanha-de-vacinacao-covid-19",
@@ -2000,7 +2000,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2026,7 +2026,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:b1aa67c7487169ac140a11f29367601e98699af717f0300783223df1b1d47f10"
+   "ficha_id": "sha256:45ae193ed145c99fa0daafabda664f9a550b089ee9ff61aa8dd96dceef2952d3"
   },
   {
    "name": "canais-de-atendimento",
@@ -2059,7 +2059,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2085,7 +2085,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:e2d26e1af237f6d69f0633d6eb1a1532d12707040d61ff2049635e78571d1605"
+   "ficha_id": "sha256:59181ca04825c612cd9620aaf8287245f7b36f2bd6ae77c20c4248a6d92966d0"
   },
   {
    "name": "casos-de-dengue-zika-e-chikungunya",
@@ -2118,7 +2118,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2144,7 +2144,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:e361254bcc6e2982b1bc976c9cf66f92ddf00ef21e314d2f789c7fafd609e129"
+   "ficha_id": "sha256:a531c0974379ca0829b9532eea4ed88ba9a4016541a01d8d8fd3d434a6da7d72"
   },
   {
    "name": "casos-graves-covid-19",
@@ -2177,7 +2177,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2201,7 +2201,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:14dc6f5a2eae22bd3984d6bfaafad914fa9863f483cde83aa25adb8c78e0d1da"
+   "ficha_id": "sha256:b1638789e7d1016c56e6f0845d2f00392bfceed31c555c8d9aa028ef4fdb0674"
   },
   {
    "name": "casos-leves-covid-19",
@@ -2234,7 +2234,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2258,7 +2258,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:50c40d5d8200ee44903d488474257a9285f25e113bc40484fce0522f53baf55c"
+   "ficha_id": "sha256:14e3a8ec8972ba9b80f042dd42164b5b77f18c53bc440d5622497339badd408b"
   },
   {
    "name": "cemiterios",
@@ -2291,7 +2291,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2315,7 +2315,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:a99b1378f1fd90202630d7ff1d3fa728d9aefb0d7e258ec23336ed806467a93a"
+   "ficha_id": "sha256:bda26b391c4d3ef4d0e481f425955f72e13b1c8228fd481da1aeeb868bff51bb"
   },
   {
    "name": "censo-arboreo",
@@ -2327,7 +2327,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -2348,7 +2348,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2364,7 +2364,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:37bae1615844ea7f63946c95e45ccc7a9e08048cdf1b5fc5fe8f420e09ef6ca7"
+   "ficha_id": "sha256:3f1c2acf768acea7b3f27c8c11cafbc87687d9e930bfdf3d7ec946c116d2b89c"
   },
   {
    "name": "censo-escolar-2009",
@@ -2397,7 +2397,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2423,7 +2423,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:e7208f1f65456f0098891c02837c773dd9ba3666ee84b9c43aeed8cc8cdff2d3"
+   "ficha_id": "sha256:da7f6198a0375b4c4962fd7ed4d974b901b990df305431b2be5d1d4cc686b509"
   },
   {
    "name": "censo-escolar-2010",
@@ -2456,7 +2456,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2482,7 +2482,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:ba8994b606aa3c9e4bcb7623d1e233989b11de018aca7257c3c4548e5b6a55fe"
+   "ficha_id": "sha256:f0a74076db70d7643a84391a464ae6762ce73c8fb99b4b6da3aa8b7c6dd9ea7e"
   },
   {
    "name": "censo-escolar-2011",
@@ -2515,7 +2515,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2541,7 +2541,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:029a1616177e0f5f6fa08a7f02fdaae80ed169e3afdf81e62b069a93cba1be7b"
+   "ficha_id": "sha256:11c61b570ac4eafe7234ea83f58cb202b605d3da753e139c89ab53818cda72d7"
   },
   {
    "name": "censo-escolar-2012",
@@ -2574,7 +2574,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2600,7 +2600,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:152e9f365956310d476b98d7f42c1296bd5d5826558178fa98c88808dadc7af7"
+   "ficha_id": "sha256:9cf8215ff43326c0bdca591cab0fbdf2dd139a1bc1a855f8b6fad2ebebe0fbd8"
   },
   {
    "name": "censo-escolar-2013",
@@ -2633,7 +2633,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2659,7 +2659,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:8eb1742e1b4576a6ff8e9a60fe4bdc721b18c54074ce35d16181ba2759d5300b"
+   "ficha_id": "sha256:cc75a87b17a9a79398ccafaaa49dc52ac53286744368e94cc58eb542d6af7ebe"
   },
   {
    "name": "censo-escolar-2014",
@@ -2692,7 +2692,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2718,7 +2718,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:cbee4ae8e4a4201841b682d853bb9342e4f362496f8af589f8f1f2435e2b24db"
+   "ficha_id": "sha256:a596d0468f03e7d115f5b582fb9d9a5663586e2061f3bd73664538177e44a6c0"
   },
   {
    "name": "censo-escolar-2015",
@@ -2751,7 +2751,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2777,7 +2777,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:3d861221633677fc6af8f832d4b259a8edb20c98987b79592c7360fe8c0dab79"
+   "ficha_id": "sha256:36a05ed70201f979d2d87ad75f9a448466a64aadaeba5ad6dcefd8232ed3c884"
   },
   {
    "name": "censo-escolar-2016",
@@ -2810,7 +2810,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2834,7 +2834,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:39d1827134af7c192a7eb86f92f75c195787a28a57760b2ed92fb4c99ebfdc1c"
+   "ficha_id": "sha256:01a3cb8243cec20d25718e58cda3ee2a23c0511c3ec25852ad67c7e842c4ffdd"
   },
   {
    "name": "censo-escolar-2017",
@@ -2867,7 +2867,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2891,7 +2891,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:c3a43953371bb29e20b0ac5732cb39eac9e00d9adb3cfde0adc22d2a79b8f267"
+   "ficha_id": "sha256:2669caa57cd89c22578b1506c49805613d3af98708a75e9742835b20ea54b78c"
   },
   {
    "name": "censo-escolar-2018",
@@ -2924,7 +2924,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -2950,7 +2950,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:43f5f0d366b42b847be2bf4691a471eabe6c0416a1c226c84535c73c63ba8be4"
+   "ficha_id": "sha256:a4b786abc82b25b5060ac17c4c4d90f7db3f3c6f57c70ce740770216a8f3158a"
   },
   {
    "name": "censo-escolar-2019",
@@ -2983,7 +2983,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3009,7 +3009,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:e13faf98605c8f04430e15b5239f90e449c367c3f408b2164f50daf7da5850a1"
+   "ficha_id": "sha256:1387e2fbd133a938462369b041fc1860999fc3c1f34cb2d8daa2e864a211607b"
   },
   {
    "name": "censo-escolar-2020",
@@ -3042,7 +3042,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3068,7 +3068,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:53611513616323909ed63dc9d02f65cad4a43d1558356174e1794b9f571ce9c9"
+   "ficha_id": "sha256:3f081d4324ef70f95df0bb61c41bfc762ebef6be7b71d3813d085fdccfc7a952"
   },
   {
    "name": "censo-socioassistencial-2024",
@@ -3101,7 +3101,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3127,7 +3127,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:413b3a5949e0f6d36c3021f17aadf926b0fe16b07c3cf1690781a32d432b875f"
+   "ficha_id": "sha256:c1cacfa9253459efcba42e5cefb282706f30adb8b84448d0a81aed158bfd57c5"
   },
   {
    "name": "central-de-atendimento-de-servicos-da-emlurb-156",
@@ -3160,7 +3160,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3186,7 +3186,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:62c395eb005b6d6d31be82e48357acbd5a098866be6d71467ba8342fba5e867f"
+   "ficha_id": "sha256:c3272fad3d10cbef3dbda7fe1fa39da23a6d10e8d3acc1043812d092a685218d"
   },
   {
    "name": "centro-comunitario-da-paz-compaz",
@@ -3219,7 +3219,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3243,7 +3243,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:f9ad3062f8e3ca4a5a1e7a36fb8ed5c218b18d47b51ddb868168f8929049ae71"
+   "ficha_id": "sha256:ee09aacb871066384a5d7f98827e862a362e808f7456a39dbcebed0a9d3d667e"
   },
   {
    "name": "centro-de-atencao-psicossocial-caps",
@@ -3276,7 +3276,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3302,7 +3302,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:daacb8563659f731804d098e6f466b2b880c0dd37357165a526edd71fea21cf8"
+   "ficha_id": "sha256:212ff4176a4e200d2f7684cc3ea0de29761c332f01f193a62f8cd94736718c28"
   },
   {
    "name": "centro-de-testagem-e-aconselhamento-em-ist-aids",
@@ -3335,7 +3335,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3361,7 +3361,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:c03bde674ba3cd354ed098b98cbb62c0d4cfe2b0bcbd8f888819b910ae6b1cdd"
+   "ficha_id": "sha256:fdfaf6c070b109917578d65c14ef16ee3905a3582e63d8620f3d991ac3d094b6"
   },
   {
    "name": "centros-de-especialidades-odontologicas",
@@ -3394,7 +3394,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3420,7 +3420,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:2aa9b1969e165614e5af4eacfe7f3ff0daee3af7bf182094123abcbdab462b02"
+   "ficha_id": "sha256:12fba919840a66c6bbc21b5dafc7c2f326dad1f1eba2a492dc5d6d7ea78950b8"
   },
   {
    "name": "centros-de-referencias",
@@ -3453,7 +3453,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3479,7 +3479,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:df87da9bb5a798619d091e944d58ac074b3024de8124ac0f3382fbb3b9b0a300"
+   "ficha_id": "sha256:efd0aec239e5eb3a266e74267c1cd7d685368a3b516ba6311cb50428f30c6f9c"
   },
   {
    "name": "ciclovias-ciclofaixas-estacoes-de-aluguel-de-bikes-e-rotas",
@@ -3512,7 +3512,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3538,7 +3538,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:e667855636a3373477a3734f3dd60131368f6d82bed1342070ca7f8bb63c9ae4"
+   "ficha_id": "sha256:90ecd290d6c4086632b08dcafb70b81d3ddce9878ac7103d6cec7524b9ad20b7"
   },
   {
    "name": "classificacao-nacional-de-atividades-economicas-cnae",
@@ -3571,7 +3571,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3597,7 +3597,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:61fd8021b4afa95bbad842e8c40112adc93978278a4e240bf6efd786f499ec8e"
+   "ficha_id": "sha256:c08137ffe66714d77ebe2b9d4f1dbbc89c61f1a4340da43b964a5caefa600582"
   },
   {
    "name": "cobertura-da-terra",
@@ -3609,7 +3609,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -3630,7 +3630,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3646,7 +3646,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:d54f69fa9ca8aa614a0d80c3f1886e727af9beede491c66c4fdf80caf7fb682b"
+   "ficha_id": "sha256:05d44a705c6cefc6ab9b700f34976cec8090a5df353b964a0a7d605fef8b8ea2"
   },
   {
    "name": "conecta-recife",
@@ -3677,9 +3677,9 @@
     },
     "L4": {
      "status": "valid",
-     "rate": 0.9821428571428571,
+     "rate": 0.9827586206896551,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3691,8 +3691,8 @@
      "L1",
      "L4"
     ],
-    "low": 0.4214285714285714,
-    "high": 0.9214285714285714,
+    "low": 0.421551724137931,
+    "high": 0.921551724137931,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
@@ -3706,7 +3706,7 @@
     "scope",
     "signal"
    ],
-   "ficha_id": "sha256:8a28f17ca33aa8bd1189beb07d1904b59403649504943f933ac453fa3707d282"
+   "ficha_id": "sha256:a7245f5e3dcacce6c569f76318f5b5e25f2200efcd529694551c861a85a748d2"
   },
   {
    "name": "conjuntos-habitacionais",
@@ -3739,7 +3739,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3763,7 +3763,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:1876bbfa733fe6511d98b598826f2ba4c3b03c91807def4672b74d13effeaf7b"
+   "ficha_id": "sha256:c064efa108a2f7e92a418808073c3da073dd6f3a9a6d7f7d7d0ceeb48147ce23"
   },
   {
    "name": "consultas-e-procedimentos-de-saude",
@@ -3796,7 +3796,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3820,7 +3820,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:87bb2f90f5689fa79eb8365bd41046630d3c387ee5d4e7b27d5b78d6fd79c6ac"
+   "ficha_id": "sha256:3e5ab3b6bff82c0bb476887a5941956d4fbc42ee213ff5a28736276b9c996653"
   },
   {
    "name": "consultorio-na-rua",
@@ -3853,7 +3853,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3879,7 +3879,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:b6495ff8002009161128bb86018be5f5edd3d4b4825b1ec56f70aef4b629aaab"
+   "ficha_id": "sha256:72ce822a34e02c1604628f0f61de499a05c1291573cff1d985477f60ef5b413f"
   },
   {
    "name": "contratos",
@@ -3912,7 +3912,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3938,7 +3938,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:5428843aa6a11dfd0b7c59c5beb35fc56310fdf43d82b54fe8017e5df2bca658"
+   "ficha_id": "sha256:7ce5272e70b64d0b9e88a406080506e6849cdaed72b9d15072781c959fa59285"
   },
   {
    "name": "contratos-de-gestao",
@@ -3971,7 +3971,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -3997,7 +3997,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:ecd683beed138892eda1587170f605bd6c79c88e2563c9df5cee0b3b1fdd752b"
+   "ficha_id": "sha256:1a42f12404e29a88d68bdf8ef5ad5c0273c175a0d57158fef1a8c9cbd4871909"
   },
   {
    "name": "conviva-feiras-e-mercados",
@@ -4030,7 +4030,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4056,7 +4056,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:b7b8652c79fb098e2cc9d16b16e859ce04bbb1c09ab6564fe1eb7abf30fdb2ed"
+   "ficha_id": "sha256:2fcfc50b95b04d069a1efbda8de722452497354364ac1f8ec65486210b75eafb"
   },
   {
    "name": "cuidados-integra",
@@ -4089,7 +4089,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4115,7 +4115,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:b7f3e9e6fd35a9cdbaf83d4e1ddfcf9348fae8556964d60beae661d638a35cbd"
+   "ficha_id": "sha256:4bfbfe5ef3cc35adfa65842928f39182a1bd7802b66cfee3d1c8d2fa3cf17c6e"
   },
   {
    "name": "defesa-civil",
@@ -4148,7 +4148,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4174,7 +4174,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:ab151c3481236d9f0e8ff73cf03bd5e313e536289ac5f21924ee96ff52841f81"
+   "ficha_id": "sha256:c34bbfe3a168714b328174a9d17a17da06ad71401edf5d3bc5c012e270981168"
   },
   {
    "name": "demanda-na-educacao-infantil-0-a-3-anos-e-de-jovens-e-adultos-eja",
@@ -4207,7 +4207,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4231,7 +4231,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:8663689ac2df590e931b67359c148646bb7f5c97a39ef2a139df794b3ee0b304"
+   "ficha_id": "sha256:29ddd948c19a7798f59aaaed3883a5346edceafe0b19b271ada170314810f2ea"
   },
   {
    "name": "demandas-dos-cidadaos-e-servicos-dados-vivos-recife",
@@ -4264,7 +4264,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4290,7 +4290,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:c4a7bafeee829f86455b69d12ac7cd46b7279f9864e567d8d32cf9a60c9fa341"
+   "ficha_id": "sha256:9ec9ed11f8495bcef9029bb7fd83275f6c2cc0575da4dd6c261634819a9df058"
   },
   {
    "name": "despesas-orcamentarias",
@@ -4323,7 +4323,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4349,7 +4349,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:f64551337adc503fe8d380441a3c58dd595ed67762553465e6e7e1d7838dd12c"
+   "ficha_id": "sha256:6103a48d3150d570a582c5b5100c57bfed52179e70bb49958459cfc0c8bc339e"
   },
   {
    "name": "destinacao-de-residuos-solidos",
@@ -4382,7 +4382,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4408,7 +4408,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:0ae1112c8ee5113b33bcc841fbd4ddcd66ba508b2d63808103d642a83dc6fbce"
+   "ficha_id": "sha256:1d3c968e483d316b21193bf55060ea412d1be32ced4863ad3ab0c0af5a1f1a59"
   },
   {
    "name": "diario-oficial",
@@ -4417,11 +4417,11 @@
    "last_change": "2026-11-27T21:05:25+00:00",
    "layers": {
     "L1": {
-     "status": "out_of_scope",
-     "rate": 0.1212,
-     "reason": "structure_changed_after",
-     "evaluated_at": "2026-11-23T14:09:06+00:00",
-     "current": null
+     "status": "valid",
+     "rate": 0.0,
+     "reason": null,
+     "evaluated_at": "2026-11-30T14:47:06+00:00",
+     "current": true
     },
     "L2": {
      "status": "missing",
@@ -4439,20 +4439,28 @@
     },
     "L4": {
      "status": "valid",
-     "rate": 0.8928571428571429,
+     "rate": 0.896551724137931,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
    "qs": {
-    "kind": "none",
+    "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.2,
+    "coverage": 0.5,
     "valid_layers": [
+     "L1",
      "L4"
     ],
-    "band": null,
+    "low": 0.17931034482758623,
+    "high": 0.6793103448275862,
+    "band": "critical",
+    "eligible": false,
+    "missing_layers": [
+     "L2",
+     "L3"
+    ],
     "integrity_open": false
    },
    "findings": 9,
@@ -4461,7 +4469,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:9ca8d572d7a372fcdbf2d95756292965fce389c543ac42073a376d3b35724249"
+   "ficha_id": "sha256:894848e9a6f853477835fa19a4bbfe0739a7d78c02e33f108b53128b4eb145b7"
   },
   {
    "name": "distritos-sanitarios",
@@ -4494,7 +4502,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4520,7 +4528,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:6e526f3ffef8495e9f7634250bfe7593780d33ebc0cab798ea616ce8ea99fa77"
+   "ficha_id": "sha256:50dd29321ee661ff8afd2a263431c0201eb0b2caaed788d76425a01a2ff6a852"
   },
   {
    "name": "efetivo",
@@ -4553,7 +4561,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4577,7 +4585,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:775ed427e23da24126a808ca3be63cad28db88f4a147d14513e6e2a865e200da"
+   "ficha_id": "sha256:ab8664bd7e32f00d74746f192a4d3fa25234b80c464af5f51f5ff6f2e87e8538"
   },
   {
    "name": "efetivo-da-defesa-civil",
@@ -4610,7 +4618,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4634,7 +4642,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:b4580092b45a06b00f9f63be1c5cfce6df0d7caad4dd8d8156ef1520926c9385"
+   "ficha_id": "sha256:a5922724f15c3427665e45ffa868158d6e7fad80497602c7bc1febe9d0e6b4a7"
   },
   {
    "name": "eleicao-do-conselho-tutelar-2023",
@@ -4667,7 +4675,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4691,7 +4699,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:0392620895cebed2abf8e390e626815affd2439f6f729617b10099a3cf4d7bac"
+   "ficha_id": "sha256:9df0e5594edb8688f56a127245f208d279b3a77f857d30dba289d39e43c7ce0f"
   },
   {
    "name": "empresas-da-cidade-do-recife",
@@ -4724,7 +4732,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4751,7 +4759,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:fc31961c190989718447c625c849849e97720aabc82fb6e4a7740fa650ffd96c"
+   "ficha_id": "sha256:644ba90753495a0ca29b4e8da4687af8b91f9fd723904763a2c3abbb7d4f39fa"
   },
   {
    "name": "equipamentos-culturais",
@@ -4784,7 +4792,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4808,7 +4816,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:a96e9aa49eb18341fd42fd7f8770a4ed47807889a89aec4ea625de4190d81c85"
+   "ficha_id": "sha256:0846cf550c2a59048cdd62039f25a97d9a4201d4fa6734c681ebf74c93e69c61"
   },
   {
    "name": "equipamentos-de-monitoramento-e-fiscalizacao-de-transito",
@@ -4841,7 +4849,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4867,7 +4875,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:ebebd50f1146d22f2eac368a9365f5222e81ef8d4c65cd5ed5ffdb1922f92c5c"
+   "ficha_id": "sha256:cd6999eb11f76131e9cb8f8a7dde1f23f040c1cbfbf3b4f9a644c5ce4b23a2b8"
   },
   {
    "name": "equipamentos-esportivos",
@@ -4900,7 +4908,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4926,7 +4934,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:d0a0e8834515f7b052c4a0f054992e849b083164a6b8de38397936cedcd17c0d"
+   "ficha_id": "sha256:50f98de58c281fe5084470f8c48f0bb0f0876da4d145bae76e88929b768e08fb"
   },
   {
    "name": "equipamentos-publicos",
@@ -4938,7 +4946,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -4959,7 +4967,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -4975,7 +4983,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:f0efa27a63a0f04a03c006d4867901918b4c09904715251404b8fbc57855f5f7"
+   "ficha_id": "sha256:cb834f9ebed210adf7c28aa036ebf22df245b4ae06817c59ec299ac702233afe"
   },
   {
    "name": "equipes-de-saude-da-familia",
@@ -5008,7 +5016,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5032,7 +5040,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:994ba90097e3d5c3adb25319264f1a4ed1e50e706604dd0be830d57f1e40e2c5"
+   "ficha_id": "sha256:5153cc14c7fa485f29a8339efb1f2587e0f3c506d030bea4d82cd4ccce107c0e"
   },
   {
    "name": "especies-de-aves-presentes-no-recife",
@@ -5044,7 +5052,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -5065,7 +5073,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5081,7 +5089,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:0449660a74f2f8cf51685f0be48a92110043c6ec3a7272df603bd24723fef940"
+   "ficha_id": "sha256:c57b78de83cbfad960f1aefb05997b613a5ff0d3e1feaf8bc3132edab6ac392e"
   },
   {
    "name": "estacoes-de-reparo-de-bike-projeto-salva-bike",
@@ -5114,7 +5122,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5140,7 +5148,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:f17f5f70f9ae689991240d9aa08e8e16deaa2f907f4c37d69b91c35196a314a6"
+   "ficha_id": "sha256:c9fa3e40d205b87ed763667bb346fd1e24dc59f5c4f77e172fd026ddc1d0d69b"
   },
   {
    "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
@@ -5152,8 +5160,8 @@
      "status": "valid",
      "rate": 0.0,
      "reason": null,
-     "evaluated_at": "2026-11-23T14:09:13+00:00",
-     "current": false
+     "evaluated_at": "2026-11-30T14:47:14+00:00",
+     "current": true
     },
     "L2": {
      "status": "missing",
@@ -5173,7 +5181,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5195,12 +5203,12 @@
     ],
     "integrity_open": false
    },
-   "findings": 3,
+   "findings": 4,
    "finding_kinds": [
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:080af2262dca41fc8770c0b0a7b9306858788e759c5a6e03c494bca1455e8c37"
+   "ficha_id": "sha256:91764da76aec15d712250eec3a39cb3fd84eb9f52b1895e0565c59199ed62ab8"
   },
   {
    "name": "faixas-e-corredores-de-onibus",
@@ -5233,7 +5241,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5259,7 +5267,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:92d98f740dbe84155165792f48ee8d4cc7910be9f4c940765cb1974491521039"
+   "ficha_id": "sha256:bff6eef220a87272b6c0c9cf86230fdebc784686603567fd7924b6a9bbb05ad1"
   },
   {
    "name": "faixas-marginais-dos-recursos-hidricos",
@@ -5271,7 +5279,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -5292,7 +5300,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5308,7 +5316,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:2faca7a44ba89e21c465cf9cd29bf87ca95a312bc600814fafae4f0202ca31f2"
+   "ficha_id": "sha256:a4c9850e07b840ccf16ef3d169533ded13534829c938c4f1078c6ab1389084cf"
   },
   {
    "name": "farmacias-da-familia",
@@ -5341,7 +5349,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5367,7 +5375,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:b353ebe59e618a14b577066b1b508e5862be4210a8e490799d8fb57e0cfd179e"
+   "ficha_id": "sha256:29fa9b1cce22d797fa5b01b7e937d54269a828dd436b7aa487154a1745fc2ae1"
   },
   {
    "name": "fiscalizacao_sesau",
@@ -5400,7 +5408,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5424,7 +5432,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:d302997de642c1e8a97e54feb3e4a076b8f22d303541113f7d1f78d8209c3194"
+   "ficha_id": "sha256:2452065701cbf65798b2045163b51bfd33cdc272eb02a13645fdfa6ea4ad239d"
   },
   {
    "name": "fluxo-de-veiculo-por-hora",
@@ -5457,7 +5465,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5483,7 +5491,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:a53f42d9406a7317c408dc7597024a1e1e208d819c7020cf6955109ec283ee7c"
+   "ficha_id": "sha256:70ff1c42861787aa3b22c4527beb8675fd16496468528b34d450f54943c71204"
   },
   {
    "name": "fms-processos-de-aquisicoes-de-bens-e-servicos-oriundos-de-dispensas-ou-inexigibilidades",
@@ -5516,7 +5524,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5540,7 +5548,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:a81afeecd37b8e39f8ca067b4dd3ebd4e032d7600542ce72951d8b847b70f4c0"
+   "ficha_id": "sha256:9186661b89af6bc3165742cc998de0558eeec59ed1f2a488e39caed60e18218f"
   },
   {
    "name": "gabpe-processos-de-aquisicoes-de-bens-e-servicos-oriundos-de-dispensas-ou-inexigibilidades-covid-19",
@@ -5573,7 +5581,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5599,7 +5607,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:f106ffa85e958c1b0826c10efa72bb996f83203dc14f8fc13218692e5f3f6465"
+   "ficha_id": "sha256:4acd209747b8b2fd82f7aced94a9d5f74bf54299c0e9d1478a981aa9a26ed5f1"
   },
   {
    "name": "gerencia-de-promocao-e-defesa-dos-direitos-humanos-divisao-da-pessoa-com-deficiencia",
@@ -5632,7 +5640,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5658,7 +5666,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:5e58f08e28be9db10ff64b1d5b1668177f9cfab45834a3b9b02cc28afa263a84"
+   "ficha_id": "sha256:ddd30ecf776214fff5cdeb75bcacdb3541d00d1ebe90ccbfa7aa1cc20202f418"
   },
   {
    "name": "gestao-de-dados-abertos",
@@ -5670,7 +5678,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -5691,7 +5699,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5707,7 +5715,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:f2ab1c4ace0db9369a9701f1f92e7c86045c2e0d7171c57bbcb8d591e6494608"
+   "ficha_id": "sha256:b1f4986bf47b7d2d28d63ca6eddbf3427c380ca9cc0319c3ff97367af0c63167"
   },
   {
    "name": "guia-de-politicas-publicas-de-juventude",
@@ -5740,7 +5748,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5764,7 +5772,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:530d340bd91bd89c1a3c1426e887c466fd78ab0fd1f0712af6aaec32df21db20"
+   "ficha_id": "sha256:e1d625a2097451a48fcb4744715809c50f5be7891442bbc7dff623420842645a"
   },
   {
    "name": "hospitais",
@@ -5797,7 +5805,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5823,7 +5831,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:e13a22eda8de63f0ff7d7818767ae8912a91a3e027fc015356808162ca10d410"
+   "ficha_id": "sha256:1272829fcec0effa07d20ae6a8c561cf0bb08ff3fcbc253b6a84b4bcc52bbaa1"
   },
   {
    "name": "hoteis",
@@ -5856,7 +5864,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5880,7 +5888,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:7a2d5389a55d5c068b7cd326f56aef872681eb1ef78404ef8229e72a2454d2c5"
+   "ficha_id": "sha256:7279f0410b335af792706d845b6c74f2f04e642d15034e37fc84226353987ce7"
   },
   {
    "name": "imoveis-da-administracao-publica-municipal",
@@ -5913,7 +5921,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5939,7 +5947,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:9288c8d611f805aebb0a6a9fbab74bfe019ff53f2b2b7947a85de025912ec3e7"
+   "ficha_id": "sha256:6073b272c1c883d73e99b27db6f06ecaad8befece501d8c7c83ee0f355f7c4a8"
   },
   {
    "name": "imoveis-especiais-de-preservacao-ieps",
@@ -5972,7 +5980,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -5996,7 +6004,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:92a72abaa48e3850ca166c914d4b4f97a71816b0fe7cc232cd930ec3efb20bc0"
+   "ficha_id": "sha256:e3bbb01033aa6523f71f8508d2c11d3bf15076cc4cb5255b11b233cea00f1f9c"
   },
   {
    "name": "imovel-de-protecao-de-area-verde-ipav",
@@ -6008,7 +6016,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -6029,7 +6037,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6045,7 +6053,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:754f4f2113cba918422ca8afeef67b17978ba4fe4a8b3c5e0b35fb49706d0dea"
+   "ficha_id": "sha256:8ca9859c2eaa343e904c65f7b96a4a347587eedd148f0403e8f927aa36cfa0bb"
   },
   {
    "name": "imposto-predial-e-territorial-urbano-iptu",
@@ -6078,7 +6086,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6105,7 +6113,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:0ca59646eb5a4dd0ce7b0b572c77fe55a3ada9e4b7a98ce121b43ae3064303fa"
+   "ficha_id": "sha256:ffaf14ac0a0211ffd35c9c90e06e7659a6c0ab2f5d73fb1ecfaab42b40b85d06"
   },
   {
    "name": "imposto-sobre-transmissao-de-bens-imoveis-itbi",
@@ -6138,7 +6146,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6165,7 +6173,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:39795e5ede9fd3f756cd692a082be68c268e7d6a21fff64708054b844d50e853"
+   "ficha_id": "sha256:9fe20568b0e220dd12f2682e8eab92cdb0cbb6f8132a3889af3a20f847893f1c"
   },
   {
    "name": "informacoes-contratuais-e-de-execucao",
@@ -6198,7 +6206,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6222,7 +6230,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:83d789e10b43d3fe3434ce556a5e4e7208aaebd4fa2e473faf4eaa1165227388"
+   "ficha_id": "sha256:51c2ab518180dc7d7ff65f5562ce56a3e810cd96eca2c2435a489ede2be5b38e"
   },
   {
    "name": "ldo-lei-das-diretrizes-orcamentarias",
@@ -6255,7 +6263,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6271,7 +6279,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:1c17b0c6d75826def2d773d59f8f358a8ecc96ecaa34aacd6fb7a34efa307d84"
+   "ficha_id": "sha256:b315f0b76ce69570d9a4bbba62dc8491f1c039eff28927bf07a304d47325c1a6"
   },
   {
    "name": "leis-municipais",
@@ -6304,7 +6312,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6328,7 +6336,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:85b9313bd63ad237247dcae47c7bd6ac0a6a37e572ff014321113b74db818b0b"
+   "ficha_id": "sha256:ec05771bff43b9a796153a780d0f11c52a07a5feada9bfac88b005586a5bc698"
   },
   {
    "name": "licenciamento-ambiental",
@@ -6361,7 +6369,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6388,7 +6396,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:d3ab7384a074da6edfba152cca36e58a88ae45e5ff3231f5a9c60b9094acbb56"
+   "ficha_id": "sha256:23addb1e0e8aeacb7c1fc82117f03852e2d95ff6a78880a6aa09916eeaa5b058"
   },
   {
    "name": "licenciamento-sanitario",
@@ -6421,7 +6429,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6447,7 +6455,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:1fe4229e24e2b67a6d75c26d781905ec4b97ba49e48904f255a448115ced63e5"
+   "ficha_id": "sha256:c591647cbab4cf318a3405999cc56669e0c1e45bd780596765543361a793f007"
   },
   {
    "name": "licenciamento-urbanistico",
@@ -6480,7 +6488,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6506,7 +6514,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:dd8956464a89dce4de83ed19e6325b66fb21c06c6184a6d48586d8aacda2786e"
+   "ficha_id": "sha256:d5ea123fdecac765da77815a888c6e10ae57380ecf44f7bd2c2614b76f182311"
   },
   {
    "name": "licitacoes",
@@ -6539,7 +6547,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6565,7 +6573,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:0d114a819782480c5793554e02d63449cf923086d360362fd21304b3e6bab599"
+   "ficha_id": "sha256:562961ae748cc05c0eec237733d8901a2d4ea647ba3cca7b449a6c354172f4f1"
   },
   {
    "name": "localizacao-dos-semaforos",
@@ -6598,7 +6606,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6624,7 +6632,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:fb694768cc4d99f4848028799c088dc30d188ead550f7ca5cb6a4131edae34c5"
+   "ficha_id": "sha256:123bdf9da9aa39e3de650acba0c098d1db17cb4558537fdda7edfef04f26d216"
   },
   {
    "name": "mae-coruja",
@@ -6657,7 +6665,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6683,7 +6691,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:9c2c9fa535b20d7dfb856aa3a11fb0ddd5bae374845f82b5a810bf08e1084a11"
+   "ficha_id": "sha256:88d0e4e1fcfc551e544204df9312842a40feda873c376df2565b4be4222fc973"
   },
   {
    "name": "malha-cicloviaria-do-recife",
@@ -6716,7 +6724,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6742,7 +6750,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:f4f5f17b599e5b92af1dd7bb8103605a251b0615ec678643eddd8c558ad52a11"
+   "ficha_id": "sha256:993ed54fc6a8d027430697fdd384eba5e33d3cfa59353e9459751fc9f68cbe31"
   },
   {
    "name": "malha-viaria-de-trens-do-grande-recife",
@@ -6754,7 +6762,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -6775,7 +6783,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6791,7 +6799,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:bcdaf5aaf60f63590a2b3cd47ce4a5035e6990d413ba7b4935cfa77308fd47b6"
+   "ficha_id": "sha256:2fd867bba42635534f320dd847acc021a3dc99b5a3e9e9ea0b8ba6ee43bd7db4"
   },
   {
    "name": "manifestacoes-recebidas-via-ouvidoria",
@@ -6824,7 +6832,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6850,7 +6858,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:251483367af185c39e63861110d2d0420c2ed7d95f219087bb2474ce70225b87"
+   "ficha_id": "sha256:ac54062ddbd517bc1dfa5b15b0e3d9e54ee33f306a8a3dd6628ff7959b15ebd6"
   },
   {
    "name": "mapas-de-limites-e-divisoes-territoriais",
@@ -6862,7 +6870,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -6883,7 +6891,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6899,7 +6907,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:2ffb0ea07fd5e117b486dcf6c5bc525c2ea742aa1370e9612106abda63041430"
+   "ficha_id": "sha256:e234fb1c24d729e57d1b8a1c0d1d074e4165d375d15b69701401347583960832"
   },
   {
    "name": "maternidades",
@@ -6932,7 +6940,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -6958,7 +6966,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:f9f3c5614b131b0dcda334228dd4b233d0d5e1e545947d7b58600b600da9d514"
+   "ficha_id": "sha256:b72d6002e2ae76d5c288e4919c520c1c0082f8f63ae2bd35e55227bb2a868cbe"
   },
   {
    "name": "matriculas-na-rede-municipal",
@@ -6991,7 +6999,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7007,7 +7015,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:60686bef128992b3fba7b0a5c1435365ec6afaef1a2146f77038dd2fb93b4673"
+   "ficha_id": "sha256:b77abbb349cb61d75de110faac0f4bc978eba13f6472ca811313ad3788b0523c"
   },
   {
    "name": "medicamentos",
@@ -7040,7 +7048,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7066,7 +7074,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:21f0a0b0cc5e6ff6d9c0ea784f082c6ba3e1ddf249406f8417d9f06c61bf93a7"
+   "ficha_id": "sha256:2115bdcb86320998d424f42d867b51ec6ba4b31d6c277c1c2406432430e86321"
   },
   {
    "name": "monitoramento-da-politica-urbana-e-plano-diretor",
@@ -7078,7 +7086,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -7099,7 +7107,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7115,7 +7123,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:00771c4e5324f979f1bfcaa674778aa8a4bf9a5b9876ef05494662856a0617a6"
+   "ficha_id": "sha256:5fabe43b33b0e3f5db6d20d7e0abd13ab6f64945d80f1ccf7e9b6088cfd433ca"
   },
   {
    "name": "naufragios-do-recife",
@@ -7148,7 +7156,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7174,7 +7182,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:2f9bebfc49d64653f871bc838e5fd831924061676f555d2a79074eda99c5a3da"
+   "ficha_id": "sha256:ce2c893dd11fca5dbed25fd4bf2430e7a23ce454fe31d2e76efdbe83981643a8"
   },
   {
    "name": "nucleos-urbanizados",
@@ -7186,7 +7194,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -7207,7 +7215,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7223,7 +7231,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:01f2efa34d24fd71f548f4fe73529729df6a7df3ac4784de473eccc300991a88"
+   "ficha_id": "sha256:59c9e7e9abbd93aa6b00c6f06cfe598739692888b6632d0ff49fb05b085e2ef0"
   },
   {
    "name": "obras-publicas",
@@ -7256,7 +7264,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7282,7 +7290,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:b903ee2a0d5b4e471fe115cec80d80ba2b791f7b661ec2bc23f34f1ffa30500f"
+   "ficha_id": "sha256:2477252469f06eaec9e914540802ac4023e412b51e8c90f7bc7060318acfacbe"
   },
   {
    "name": "ocorrencias",
@@ -7294,7 +7302,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -7315,7 +7323,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7331,7 +7339,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:d03b8991ec6e51060d8648658ba829b0fc8017fff5fc82c9160d5d85250577fc"
+   "ficha_id": "sha256:e6f2990c92f62c98475b05af162031feb9876503bfc051e32372846905ba7834"
   },
   {
    "name": "oferta-de-alimentacao-escolar",
@@ -7364,7 +7372,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7388,7 +7396,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:0d3dec1d4fe0f4ab99350b6c5712f09ee068b2b94c0b092cf6d83b74ae3b5358"
+   "ficha_id": "sha256:53a6836dcc389336d95ddfb5d727e158b1630f5e7cf082bfe29c5d4b2c48f3d7"
   },
   {
    "name": "operacoes",
@@ -7421,7 +7429,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7447,7 +7455,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:7ff89e185ee79a85db1fa40fee494dabd51d3355cb396b5e9ae98c6e11346669"
+   "ficha_id": "sha256:7e23dd8283f814a15a4981d15d2633fe29aca049d38ec0c38aff1aef96299bca"
   },
   {
    "name": "orgaos-municipais",
@@ -7480,7 +7488,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7504,7 +7512,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:00a15a20a2338af5ff73565b35d2404fd6c925dfacd4efb04e0f19f61c09c2e8"
+   "ficha_id": "sha256:e25fcda180eb9ea816aa5c61058fcaff0a78a1db9a5008cbd501ee9d6a8cdd68"
   },
   {
    "name": "orientacao-ao-viajante",
@@ -7537,7 +7545,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7563,7 +7571,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:40a609f0a96c19503c899abf85fc3500713c42194e157846642b210ffbaacda6"
+   "ficha_id": "sha256:73434362140d126c097a196002c374af949d1145b3333a30f03347d3b6279fe0"
   },
   {
    "name": "outorga-onerosa-do-direito-de-construir",
@@ -7596,7 +7604,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7622,7 +7630,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:f123c0ddcdabee919dcad2d3446deebe186554bdc409208b8f1868519f345c44"
+   "ficha_id": "sha256:bde51e7c489b83d1732f87099495fee60c843aa38fd603b2af4541183e75853a"
   },
   {
    "name": "paraciclos-do-recife",
@@ -7655,7 +7663,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7679,7 +7687,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:d10a6638db924b611c08c60034615adb896be02d2aeda8a6a43ee5266ca7b3d7"
+   "ficha_id": "sha256:503a5e3c3f088fd42ecb7e74f0b149804c88bee507590c5d487b9b306f01f5fb"
   },
   {
    "name": "parcerias-e-informacoes-contratuais",
@@ -7712,7 +7720,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7736,7 +7744,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:41ce484b271182d1f936611e12bd39462ed5388b1007758224115b51bc555ddb"
+   "ficha_id": "sha256:f2b819f8849626c345e4447cc7ef7ef7bc0e56e0f158e4d817983b54b52857f2"
   },
   {
    "name": "parcerias-publico-privadas-e-concessoes",
@@ -7769,7 +7777,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7793,7 +7801,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:858417493c3b52d834f8251bd3f525f7a9909bca7c38b78f222931a27fe2dbed"
+   "ficha_id": "sha256:b32143328e400814e7e80333adc359183236598413f826181f3bcbb8509fcebb"
   },
   {
    "name": "parques-e-pracas",
@@ -7826,7 +7834,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7852,7 +7860,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:9dc2b39c16f07e2d619b791bdc497ae4ee4d286fb7aa0575abe1f5ed03f38aa1"
+   "ficha_id": "sha256:d017258cb1c22631d568ce7a643eb7035439b8082ecbfd5479c92e8cdc10c6a8"
   },
   {
    "name": "passaporte-da-vacina-relacao-dos-estabelecimentos-com-descontos",
@@ -7885,7 +7893,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7911,7 +7919,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:0f64fcc4a426bc3dfabf998bb35a7efabfd53dc48ccce5af95a9d44645d51393"
+   "ficha_id": "sha256:c69a82da205913037f4b494c1c1923015f2f4ada80cf1ba6e4a3bf6842191a97"
   },
   {
    "name": "patinetes",
@@ -7923,7 +7931,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -7944,7 +7952,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -7960,7 +7968,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:2e2732a555c0134474f8911da2ccea5230cf49ffeb0e3e7b25a6c0d725b7e1dc"
+   "ficha_id": "sha256:1d3642e493f6a2238d70c877ba0109964032118b5f96aad49e21253d181832d2"
   },
   {
    "name": "pedidos-ao-portal-da-transparencia",
@@ -7993,7 +8001,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8017,7 +8025,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:df99ff53bb0c4f39c1a7870efa5f1c10a70e62e76ac6c5dbb4aaab159740ce7a"
+   "ficha_id": "sha256:714f2294698728a811ee01ebe77eaee056c67cdfd21903afff32053551f992ad"
   },
   {
    "name": "perfil-das-pessoas-vacinadas-covid-19",
@@ -8050,7 +8058,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8076,7 +8084,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:7c32f82e9904756f7f2cd12b63db9381d74abff7e8cfe0dde881167b8f6aee07"
+   "ficha_id": "sha256:fa46b70d596c6ff8cd7267e5abbb7db75a48840f14eba01c4ba08cb162967d68"
   },
   {
    "name": "perfil-de-profissionais",
@@ -8109,7 +8117,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8133,7 +8141,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:775a687f3deda4036bb7d89d0bdee5d3542df09b3fcb053ed140d621eaa89af2"
+   "ficha_id": "sha256:a61eb2e49599b9caec91ef50cb88ee7df02b7ebb6df9a89dd11167c02394c9d6"
   },
   {
    "name": "perfil-do-publico-atendido",
@@ -8166,7 +8174,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8190,7 +8198,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:d58353e75a98ebca0221ff0de416db69a35c4c5908ad246f4061cf0c3eb88b75"
+   "ficha_id": "sha256:db21357f64719e692e0ee745f0d1bed055252a19e71a974a87c1597e41103216"
   },
   {
    "name": "perimetro-do-porto-digital",
@@ -8202,7 +8210,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -8223,7 +8231,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8239,7 +8247,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:62bce39eb4ded7e7d2880f3e49c3cee5a0e8180985424109fec24b79eb7ffc93"
+   "ficha_id": "sha256:6d802bf2e45937843517e2c1171086165eb7a5fece1c584fb1156ef78bcbadb8"
   },
   {
    "name": "pesagem-de-coletas-de-residuos",
@@ -8272,7 +8280,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8298,7 +8306,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:adbacdace456d62a7ec2c113a5d065e12b2033269a91b45113d851967a91e441"
+   "ficha_id": "sha256:b4ee3927e56674954e23d72c6ee043c5e2adf0c557985cbd1d077a227eafd548"
   },
   {
    "name": "pesquisa-origem-destino",
@@ -8331,7 +8339,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8347,7 +8355,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:aeee973728fe7434de640b26388611c168a613045baa8c1a1479507f61a40d03"
+   "ficha_id": "sha256:88d03f416a9fe4363188a88e6b03370e6f5e9c12d2c62b2117447a45c9897336"
   },
   {
    "name": "pesquisa-origemdestino-metropolitana-2018",
@@ -8380,7 +8388,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8396,7 +8404,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:6e213a2b8959b6687a2504c85bec4f39c22103d7aa137f7f833b6a1fa3aa599b"
+   "ficha_id": "sha256:2ab20b201a4fe881ad1c234c750bfb9fe79f5d51ab5362ae0da1ade06b3d59f8"
   },
   {
    "name": "podas-e-extracoes",
@@ -8429,7 +8437,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8455,7 +8463,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:c9ae1f6878179b14bfd3551d80c78c5466bea02f9127dc0534fa3972c656a2fc"
+   "ficha_id": "sha256:164681facbae921b4ec0feb43f4dc4516b10fba63db667e8f79ea8cf0cfee1e5"
   },
   {
    "name": "policlinicas",
@@ -8488,7 +8496,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8514,7 +8522,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:ac281b0ae44c0ec0280c6cb2fecbfcd347af1f8ac596217f5978d6bcd80f8c83"
+   "ficha_id": "sha256:75c34d0118f03c125f066b8e0533195320288ab8d99d19d6d070dcb35591977f"
   },
   {
    "name": "pontos-de-coleta-seletiva",
@@ -8547,7 +8555,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8573,7 +8581,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:6deecf58122dbae3e28b7bfce79f5f4bab200683228a5e26123651d432d2c063"
+   "ficha_id": "sha256:ae3e40142172cc2a940d37557ec3b8960ed354c6526c7eac074650243bd45805"
   },
   {
    "name": "postes-iluminacao-publica-do-recife",
@@ -8582,11 +8590,11 @@
    "last_change": "2026-11-24T22:18:43+00:00",
    "layers": {
     "L1": {
-     "status": "out_of_scope",
+     "status": "valid",
      "rate": 0.0,
-     "reason": "structure_changed_after",
-     "evaluated_at": "2026-11-09T16:06:51+00:00",
-     "current": null
+     "reason": null,
+     "evaluated_at": "2026-11-30T14:45:48+00:00",
+     "current": true
     },
     "L2": {
      "status": "missing",
@@ -8604,20 +8612,28 @@
     },
     "L4": {
      "status": "valid",
-     "rate": 0.9642857142857143,
+     "rate": 0.9655172413793104,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
    "qs": {
-    "kind": "none",
+    "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.2,
+    "coverage": 0.5,
     "valid_layers": [
+     "L1",
      "L4"
     ],
-    "band": null,
+    "low": 0.1931034482758621,
+    "high": 0.6931034482758621,
+    "band": "critical",
+    "eligible": false,
+    "missing_layers": [
+     "L2",
+     "L3"
+    ],
     "integrity_open": false
    },
    "findings": 3,
@@ -8625,7 +8641,7 @@
     "scope",
     "signal"
    ],
-   "ficha_id": "sha256:aae237b69a1c0b99443062287725dd87e4f81460172d360ed4ddc21847d49bcf"
+   "ficha_id": "sha256:07aa299c15e2cc24c842441d5c48df9af78433cc64cc94e014d339cb9e9a71d5"
   },
   {
    "name": "postos-do-sistema-publico-de-emprego-trabalho-e-renda",
@@ -8658,7 +8674,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8684,7 +8700,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:e061b5489fd971a1634f0e7dc0575a19a2823940703b61f29a80cb8764e9153b"
+   "ficha_id": "sha256:3a46b41361700768a3c78673d1cd3bc61e6dfdab4de9ba424615a164211cd697"
   },
   {
    "name": "ppa-e-loa",
@@ -8717,7 +8733,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8741,7 +8757,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:c540fce341d373d0a2960ad2bab231ff88b692283185aae4661b40f99d510bba"
+   "ficha_id": "sha256:86a5e592cda3f6c942c039ad5eac49615e75d8fa0cbd3a395bfae7c0c65e95b5"
   },
   {
    "name": "prevencao-de-ist-aids",
@@ -8774,7 +8790,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8798,7 +8814,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:7c235ae9915f274905b887061e1bb88745038232f2adf85ed00bd11487cc0b46"
+   "ficha_id": "sha256:021ea04cf211d7fdb40a8b3f6aaf5c21542e21ceaabee9442993b9b1009c6974"
   },
   {
    "name": "processos-licitatorios",
@@ -8831,7 +8847,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8855,7 +8871,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:fc283f15366fd429f54635e8a964236df8108559e9a958ed124c55ad0d7a795f"
+   "ficha_id": "sha256:f02bbcc3bf51e531f88214b6cc03bf987ee80b951119e668385c957290c86c0c"
   },
   {
    "name": "programas-de-habitacao-popular",
@@ -8888,7 +8904,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8912,7 +8928,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:0a615f439ac3c6d8c1889163662a2da3416967c2b5ed5e65c0db0245e4438c30"
+   "ficha_id": "sha256:2da6a77bae9c131101d9aca01d5524be107152ab859f24fc6a98205bf1f9543a"
   },
   {
    "name": "projetos-fomentados",
@@ -8945,7 +8961,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -8969,7 +8985,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:e96d56428396320cc702d05e707c5e3929bb675e1090a565d2224363e9616a0f"
+   "ficha_id": "sha256:f24e90749fbf84d845bf0535d029a3cdf8a4780efa4488af14771c0fe4dd9c1d"
   },
   {
    "name": "proprios-municipais",
@@ -9002,7 +9018,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9028,7 +9044,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:8283f7b8f1b45de227975c5a59aa26c6b3cc92488f7aeeacf9bd2cf124153584"
+   "ficha_id": "sha256:d1bcf0125a24110dee970f4c52d7b12f5575c25f74cdf0a05739aef54f87215f"
   },
   {
    "name": "quadro-de-profissionais-necessarios",
@@ -9061,7 +9077,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9085,7 +9101,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:88cf78a132d3bc949501367e1df7853dae86951cb0e67370af0cbcfa14b49dcf"
+   "ficha_id": "sha256:73c6677f560a3b9af44b34a377a39a1c7ac16e076ffe970087957edfac700a88"
   },
   {
    "name": "receitas",
@@ -9118,7 +9134,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9144,7 +9160,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:ef6b24cf07a6fb95efdd8f309160199d6df742f0cb061eef9644ef99f18671c8"
+   "ficha_id": "sha256:880bd4bb580f9d323a9e86a1182ae95cc7285c0b639a854e60b1e97b7f18ce57"
   },
   {
    "name": "recife-bom-de-bola",
@@ -9177,7 +9193,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9203,7 +9219,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:3b8069df47b31fb3139e937e90081f1da21bf8de682040fe3ef8c1811551b797"
+   "ficha_id": "sha256:5cd14282cd32b0bed433fcd8fa85d7d7b42bb984f6b87acefed5e1268d7f37e8"
   },
   {
    "name": "rede-credenciada",
@@ -9236,7 +9252,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9260,7 +9276,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:30873512f2393211ae85d9c440b7c9965d4abeef5ab8aeeb451f811dd3e5a10d"
+   "ficha_id": "sha256:328d5f860c3cd80a533bd55e25e3d954ffb80161d29aebc502a1b098c33ddee6"
   },
   {
    "name": "rede-de-atencao-a-saude-no-recife",
@@ -9293,7 +9309,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9319,7 +9335,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:75e01f9d33ed695e18e1846da5a92ea8d1a2ecd5450aa76a38fe5d7cd61e74ce"
+   "ficha_id": "sha256:747ce29e3fa929eccb0d638ea3c114377566e120591cf68290e2f3e297e3890c"
   },
   {
    "name": "rede-de-bibliotecas-pela-paz",
@@ -9352,7 +9368,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9376,7 +9392,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:f728e9150b58126166d61e1ae3dba41fe4a26a4b3bdfe20c7c3817c6c79668fe"
+   "ficha_id": "sha256:84de3eafbf6a1ae7ef3b0e74ef14c65b6e5808a219df1cc162df1a863007dd0a"
   },
   {
    "name": "rede-de-educacao-municipal",
@@ -9409,7 +9425,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9433,7 +9449,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:408be26e9fdf95455cd39a4da93ebd48b0a08cc42bdb515ffd0a21d894273d1e"
+   "ficha_id": "sha256:19dfb5f7344ffac0d089b184aac9d75857349522c0c7f0d614c55b042c8fc1b5"
   },
   {
    "name": "rede-de-protecao-de-direitos-humanos",
@@ -9466,7 +9482,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9482,7 +9498,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:97a84c601ef9c1dc43021a5e3f8d894d6154dbca5a33117fa2f74b0dd938f721"
+   "ficha_id": "sha256:32029610d84c471981744f173a904d6c827fe897280f6b22e8236ce66bafe065"
   },
   {
    "name": "rede-de-saude-municipal",
@@ -9494,7 +9510,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -9515,7 +9531,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9531,7 +9547,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:e771beb7b79cf9cd1ec1fa1d4917721229aa3d8b3a599f0c8408843b7a7e8942"
+   "ficha_id": "sha256:4aa02935e697c7eba8643a276f685c208ee0ece7495bc957a406fbc4121a6ccd"
   },
   {
    "name": "registro-das-infracoes-de-transito",
@@ -9564,7 +9580,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9590,7 +9606,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:8159dfed9e9624307157d254e00b5db935207fcfb5a568be40bbe735111f08d3"
+   "ficha_id": "sha256:3886e2226bcb5dade87b5a0e17015cae457ce076ce06da94527a9263840d22df"
   },
   {
    "name": "registro-de-atendimentos-da-defesa-civil",
@@ -9623,7 +9639,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9649,7 +9665,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:a1eaafc06ed5ab0e97b0ee91309771121db9c65f3a46866eda7a2038fd3f4a05"
+   "ficha_id": "sha256:0156eb05d051b03545a388543676ade442b6f6827adbf00a2bf11ff97b8e2797"
   },
   {
    "name": "registro-de-chamados-atendidos-pela-cttu",
@@ -9682,7 +9698,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9708,7 +9724,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:31130814964da996e2d7913d37a5fe314e9a0fdd67f70f2e3caaec3794df2e59"
+   "ficha_id": "sha256:b37a884c45a6b310f8b843f3274a87c242ed81aa2cbb22f6d418ccfc86b72624"
   },
   {
    "name": "registro-de-velocidade-das-vias",
@@ -9741,7 +9757,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9767,7 +9783,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:d4070fdfc676453b747fb954635d5a299e440cbb5fc1a337eaedd18483f5dda4"
+   "ficha_id": "sha256:cbf208614ca865bd2cfdd1f3d907ce1a622638daccd36d98eb621245713e27a2"
   },
   {
    "name": "relacao-das-favelas-corticos-e-loteamentos-irregulares",
@@ -9779,7 +9795,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -9800,7 +9816,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9816,7 +9832,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:b73f859a72a1db5484fea9d60b0225b35c5dda026c1b18a2d1c9b10094a1d927"
+   "ficha_id": "sha256:1577f7f33a6a9085a6fd31eea12a72146c2416f1ed13cb2b630f8a4e4d42bccb"
   },
   {
    "name": "relacao-de-pessoas-vacinadas-covid-19",
@@ -9849,7 +9865,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9875,7 +9891,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:849d81351703e026e488aba890c458c00b20d60409c653ad873a013243f7b410"
+   "ficha_id": "sha256:1a977829d1cc7b9db324df4196b52313cae9b30729f2ea0adf6af32bb6146d80"
   },
   {
    "name": "roteiro-de-coleta",
@@ -9908,7 +9924,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9932,7 +9948,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:96147a470a76f2721f68b6114c051bf58059372fe66fefaa98e159d50da5c928"
+   "ficha_id": "sha256:13600d8ae062ed94769540a3f0f186ddd88a087a12e2a103a387e55c97cb638d"
   },
   {
    "name": "roteiros-culturais-turismo-e-lazer",
@@ -9965,7 +9981,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -9991,7 +10007,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:40de82bf17c212987d24ee9b0917f26f5385563dc7754e909e86584ee915e39e"
+   "ficha_id": "sha256:69bdca35902f42af596cabf19f74bb107f5df8e17f0bdb252bd97cb817b8f8c6"
   },
   {
    "name": "seduc-processos-de-aquisicoes-de-bens-e-servicos-oriundos-de-dispensas-ou-inexigibilidades-covid-19",
@@ -10024,7 +10040,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10048,7 +10064,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:8bea4ca8fedb09c35d609113e17d1284efd8d9b481c8266d0f9fbe83325db4fc"
+   "ficha_id": "sha256:dc3db088107feab7c3b6d1f43b3f85f798d4ebb80e4db393b969f4a6a49c8e0b"
   },
   {
    "name": "segov-processos-de-aquisicoes-de-bens-e-servicos-oriundos-de-dispensas-ou-inexigibilidades-covid-19",
@@ -10081,7 +10097,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10105,7 +10121,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:9ab1194f9de9db23e99c94f043899c90bc24c0cb5a4d99dff4dc9c648245fa1a"
+   "ficha_id": "sha256:4d9ac162603dfc4d6031571c283de2189413a41b8f7e64a228c566d042928c9d"
   },
   {
    "name": "seinfra-processos-de-aquisicoes-de-bens-e-servicos-oriundos-de-dispensas-ou-inexigibilidades",
@@ -10138,7 +10154,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10162,7 +10178,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:a8f020205d4592a2992a5a37111c7f12fde3c57c4ed3b31df3ec8c9e4f71cd71"
+   "ficha_id": "sha256:492b56f1ceb3fdc4cc063f802486b547f89e65182672ac88a983e67a16a03acc"
   },
   {
    "name": "servico-de-apoio-diagnostico-e-terapeutico-sadt",
@@ -10195,7 +10211,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10221,7 +10237,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:f8ad387bb65b58f791aa532331e127b12229f681c204fecb2993c8a699c058a5"
+   "ficha_id": "sha256:5d3db3c7a19299cacca3e72d86a7f61c0d5586670a71b1391481ea255b8dfdbd"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2011",
@@ -10254,7 +10270,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10280,7 +10296,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:61e2a16fb7367afee4e613eee5a32cf4aabb85a74f251b6947f41b99bb1702cb"
+   "ficha_id": "sha256:93b690f4f9dedad854ba9f5a69e023ae160e233fee5393ba6ac0d8912e483de7"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2012",
@@ -10313,7 +10329,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10339,7 +10355,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:c4a23320d39e624d2ce7a970f8681726d9542e09baa63efedfa1865b29a236e3"
+   "ficha_id": "sha256:b6a62152c360a27eb60b61f1bd9b89cb7a761b6e62d83eae68a667c11592b6fa"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2013",
@@ -10372,7 +10388,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10398,7 +10414,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:a49f80071ee0eed82d674dccb15874ff5c115d1dab6b09b442786e372c257c94"
+   "ficha_id": "sha256:7bfe944484520a739744334f252511a1948b6d63acda670f36eb49cd44987bdc"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2014",
@@ -10431,7 +10447,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10457,7 +10473,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:2d264f473fe58fd01acca2b82e666745efc6a1dd5a9d2e9a9e3a36335e61cdaa"
+   "ficha_id": "sha256:475f4442ef46a1dbf4df96891ffec312e228df256b00bfb32054b74e0a3cb698"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2015",
@@ -10490,7 +10506,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10516,7 +10532,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:8802618d28050c666360206a8341bab6091f3bfa9014538fa7d2a8ebf7cb59a3"
+   "ficha_id": "sha256:7a977466ff6ab142e3fd4710434514fd06847b5e2d740a4341ce25a5e8b51607"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2016",
@@ -10549,7 +10565,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10575,7 +10591,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:4430d7073239fd68f3a44d5fae5bb1f01a902e576a8e4f1c042d2ca6715d673d"
+   "ficha_id": "sha256:db265eb8430e9d1feaf956a3f3b9c37c42fa333a60a3eeb1d0660a24f99011e0"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2017",
@@ -10608,7 +10624,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10634,7 +10650,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:b784d7554f23910d4412b39c06eef5518925c2490c09f4e01dcf8eae6f2f75f6"
+   "ficha_id": "sha256:4d95606eb6b9ed4a743c948be8f9b9f11f6709dcc3a5296fc1deb2b4dd7eedca"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2018",
@@ -10667,7 +10683,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10693,7 +10709,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:fbeb4ccde858682d3e676d674acdf94c05e03a31e8f460b729ce52245edd7c8a"
+   "ficha_id": "sha256:bd6836d94eedb8ee0ce0394bf1d0052ddc3c3567a7ee6952a9c1865bee2fbd4c"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2019",
@@ -10726,7 +10742,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10752,7 +10768,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:18af94e7441293b1536683a55849a21e0b0bd2c10de169d1f8f7ea5ffc446fed"
+   "ficha_id": "sha256:84c06b4bbe86fae2eb0c60ae4a0617429c9a93d77569acd3bc805ac34a5f81d2"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2020",
@@ -10785,7 +10801,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10811,7 +10827,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:db7d18f385cbe9fa4fde67976d82ad3195260d2800bd4b3162463ce208afb98f"
+   "ficha_id": "sha256:c64da1674260c9bb3bf7b087172da2f1f4ab45356a65d853a84de613461fc166"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2021",
@@ -10844,7 +10860,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10870,7 +10886,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:4e90893ea9c46c55750c662028246fb3d135075f98b861e9e10bb8914ef869f9"
+   "ficha_id": "sha256:53b2db03d3f39ee402ff32d254f0f59e9424e52425c79e31ae2cb1c8d7200fcd"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2022",
@@ -10903,7 +10919,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10929,7 +10945,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:0223d30a932bc958a7d37f425c9fdc326ce70ca6c4809c4052abbd8c2a7c2cbc"
+   "ficha_id": "sha256:165dc9dec125096ff09f8bc0965a0048c1d0d4837c9bd154c84fe124f3aa73ca"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2023",
@@ -10962,7 +10978,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -10988,7 +11004,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:6e12c64eff47b3c68dc88534ac086fc56b35c7f917fe8b44b9059012dc59c098"
+   "ficha_id": "sha256:eef41a73c6502b59448dfe2bd854ca3d973ad77b1925c6e2f9bad88e8f63f584"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2024",
@@ -11021,7 +11037,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11047,7 +11063,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:800b290734ec39ec10ad2dbf51f84d5d9981d605af39324589e5906a1c56b63d"
+   "ficha_id": "sha256:cfc7f4fa8d16e58fa9fa050566cae104297c5c95ce45d90324ab870fc0ceb3b0"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2025",
@@ -11080,7 +11096,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11106,7 +11122,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:2a75f8dabb5ec123ba9832cfccf9923332d3f754a79e259ee6853226efa2708f"
+   "ficha_id": "sha256:6d628387e50f5d326712c4ecd36318cee82eeb58265fd6fbaa9556594e591b2a"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2026",
@@ -11139,7 +11155,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11165,7 +11181,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:7fc9009d715cd1c91cd6387b4370c207d1bfd21c7035b45ee53464bcecaa746e"
+   "ficha_id": "sha256:97ac2f82e972618c5fafb85e27447d9d911e9caeadbca1b0eb16961a6b2d9feb"
   },
   {
    "name": "servico-de-pronto-atendimento-spa",
@@ -11198,7 +11214,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11224,7 +11240,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:8f70bbe30eb486ef89a94300b44461614c67d4b4acd957385965d1c597d4d05d"
+   "ficha_id": "sha256:c5153b8557c1ce113a0912d895012d241ce06f286ec4d61f57963365258be4e8"
   },
   {
    "name": "servidores",
@@ -11236,8 +11252,8 @@
      "status": "valid",
      "rate": 0.0,
      "reason": null,
-     "evaluated_at": "2026-11-09T16:18:12+00:00",
-     "current": false
+     "evaluated_at": "2026-11-30T14:46:14+00:00",
+     "current": true
     },
     "L2": {
      "status": "missing",
@@ -11255,9 +11271,9 @@
     },
     "L4": {
      "status": "valid",
-     "rate": 0.9821428571428571,
+     "rate": 0.9827586206896551,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11269,8 +11285,8 @@
      "L1",
      "L4"
     ],
-    "low": 0.19642857142857142,
-    "high": 0.6964285714285714,
+    "low": 0.19655172413793104,
+    "high": 0.6965517241379311,
     "band": "critical",
     "eligible": false,
     "missing_layers": [
@@ -11284,7 +11300,7 @@
     "scope",
     "signal"
    ],
-   "ficha_id": "sha256:83499b63c9bddd1c9d317b124e246a95a854067af17d14bcd93e361d784f51d1"
+   "ficha_id": "sha256:97911d677bda59007597003cee92177b7713f03722b388de8a51843372cdca58"
   },
   {
    "name": "situacao-final-dos-alunos-por-periodo-letivo",
@@ -11315,9 +11331,9 @@
     },
     "L4": {
      "status": "valid",
-     "rate": 0.9821428571428571,
+     "rate": 0.9827586206896551,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11329,8 +11345,8 @@
      "L1",
      "L4"
     ],
-    "low": 0.49642857142857144,
-    "high": 0.9964285714285714,
+    "low": 0.496551724137931,
+    "high": 0.996551724137931,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
@@ -11343,7 +11359,7 @@
    "finding_kinds": [
     "scope"
    ],
-   "ficha_id": "sha256:c53151619bc0c5b99b7b735f3cb7e8dbd04597754032c46b4290cb2a461b7d46"
+   "ficha_id": "sha256:a0b8c4941a3854faa1c273a4bf0de14c3a74307f0c50ce21e43185b96a0cce9a"
   },
   {
    "name": "telecentros",
@@ -11376,7 +11392,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11400,7 +11416,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:14ed698b9076789a13860db8fdf28b5e877e4834eb4c49342bb2069ae1651506"
+   "ficha_id": "sha256:07e564cc4fd21a58ac1add33d93bbb7f712a85a35ecfc5acd9d043f0daad572a"
   },
   {
    "name": "transferencia-de-recursos",
@@ -11433,7 +11449,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11457,7 +11473,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:8fb779ffd38ac681e6bce8d592a1c7ff2edf082c3efcd5b450291f32595ca01b"
+   "ficha_id": "sha256:ccd8591c9d366399f76ff846e5d788a32f307e0bab2674a5b10a84d59033751a"
   },
   {
    "name": "transporte-escolar-gratuito",
@@ -11490,7 +11506,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11514,7 +11530,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:f522aaabbbb08ab33821df5beb14a38c95c9f9c387c2c82c8f1d2a3e335bac46"
+   "ficha_id": "sha256:5be459d638e22cfa8f231f118e6627deca73fa3c4dc9a8fdac8671e5b55f87df"
   },
   {
    "name": "unidade-conservacao-da-natureza",
@@ -11526,7 +11542,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -11547,7 +11563,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11563,7 +11579,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:b8f10bf08735cb1234fd8c5f984c984ec0f026deb382a539cb184097b0e21839"
+   "ficha_id": "sha256:9ed42f8dc0a8d832ca596bf4191c35274013a589edbcc2c8ddbcdf3f2ced6cbc"
   },
   {
    "name": "unidade-de-tratamento-soropositivo",
@@ -11596,7 +11612,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11622,7 +11638,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:d548c9be77c2e005f2a1c767f4b1591af64a6a7cd548ef02d70c03c7a983cc17"
+   "ficha_id": "sha256:a7dcb22386a72654a0515a7b80593c8291dffab08ae6b56314cef455fb6863cd"
   },
   {
    "name": "unidades-basica-de-saude",
@@ -11655,7 +11671,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11681,7 +11697,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:f141ff7fc5d90d4afeedda56c88567b0abc930b1fca46e3de7773d0cf57b7012"
+   "ficha_id": "sha256:a98b78a7c0de1b00c52155bd07c45013c7286544eacd16e735ce5e688886249a"
   },
   {
    "name": "unidades-de-distribuicao-de-preservativos",
@@ -11714,7 +11730,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11740,7 +11756,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:4581e4bd996eaec8f329e05f0454ed1572318fc7ba7caf70fc3438c6c4712014"
+   "ficha_id": "sha256:1c20adf01fe043e41139e62b26b26bda457df0e2ea9e5bbf097e780e3432c75f"
   },
   {
    "name": "unidades-de-recebimento-de-pequenos-volumes",
@@ -11773,7 +11789,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11797,7 +11813,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:57ff4d4684d08eab2f3c1d25527ad8a9738a4c9f7f6023e4dd8f5672efdaa804"
+   "ficha_id": "sha256:2f3b729db6f5e360d5c1cd48b71087c64d2682bdb7e5c6ebe2898c99c9fa75a4"
   },
   {
    "name": "unidades-de-saude",
@@ -11830,7 +11846,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11856,7 +11872,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:7dd16c1e04902ae1f1b60b9f4502d9248bc853a3f87cc0a1cc5a3c696d6bd3ae"
+   "ficha_id": "sha256:d86bfa93c39c1e81f0463e749dd667da91a22d3b40481dec801fbb9904c246b9"
   },
   {
    "name": "unidades-de-seguranca-publica-no-municipio",
@@ -11889,7 +11905,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11905,7 +11921,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:249b667d1eff3258f91823560f0e8436816d04e4792c78109ec807a9e97d1bf1"
+   "ficha_id": "sha256:4a739c54a0926cb9a4cb4381be7f1de7010ef76b4b6343fe8797b1295667d90d"
   },
   {
    "name": "unidades-educacionais-no-municipio",
@@ -11938,7 +11954,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -11962,7 +11978,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:1544865b46fd7b91169cd28d4b27ef0218ac9336da7a6eb5b3fbeaccf48bb47f"
+   "ficha_id": "sha256:e2ab9a6eeb5c965d1a118bda687519779c14cf8452f54da66ee040a1ffcdd096"
   },
   {
    "name": "unidades-especializadas",
@@ -11995,7 +12011,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12021,7 +12037,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:f87322ec7c89dad5277df87b9bdb7525befa1ab9e2e0330f2cd4ccb9575fffb8"
+   "ficha_id": "sha256:893ecb7ebb9ba51ebb27269b1a262bd8380a92e6b9f448a127ad6d268eaf8dda"
   },
   {
    "name": "unidades-protegidas-do-recife",
@@ -12033,7 +12049,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -12054,7 +12070,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12070,7 +12086,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:4f28c664fc5e7ea95788c4a84556651edebea466c249a003f1d40c72cf58a3d5"
+   "ficha_id": "sha256:10fe2fbc0d87eb4caeaadbe25035be4d9ded2af31814601f176640d12aaa644e"
   },
   {
    "name": "unidades-saude-da-familia-usf",
@@ -12103,7 +12119,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12129,7 +12145,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:8fb2f475f0e45e1c25dea888b5f4de185bf17ef0683905003b951a71ed6a9cda"
+   "ficha_id": "sha256:74c2f7d07f85123a5fd9f4f84d02351efb9cba1763f6779ff94deaa609489e38"
   },
   {
    "name": "unidades-ubt-e-usf-por-logradouro",
@@ -12162,7 +12178,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12186,7 +12202,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:405b460570eebd3ef7ebee284a72ae4ed783763d5ccd532b1a58a6ec488150ef"
+   "ficha_id": "sha256:72a6b87070a4c8d617cb1dac3235d51866bde1d48edaf5cbe2fc70861d092621"
   },
   {
    "name": "urbanismo-tatico",
@@ -12219,7 +12235,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12245,7 +12261,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:bd9a40e2b24d90a08b8091f028f69ce69081e456975379ea23c7a275d233409e"
+   "ficha_id": "sha256:71900a4027447594ca6488ca9322cf33e5a71e526228b5654f8783e0f3d007de"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media",
@@ -12278,7 +12294,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12304,7 +12320,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:6bf5f1860675d894fd86717eb8288c4c012c7b88880c1ef46f6e0d5107d7a6b8"
+   "ficha_id": "sha256:f46e82e663efd60f814b0231b9ee911dc6296f3998626f46a8c6e14cb0d6be34"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2016",
@@ -12337,7 +12353,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12363,7 +12379,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:47f5e811318fa889effc7fecd1698233d79bcd611d8ddfa7f915f67882fde497"
+   "ficha_id": "sha256:1c99928de475ee8506041e7dd70ad2cefdea07d2fdb15db30ffc0f4cb894372d"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2017",
@@ -12396,7 +12412,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12422,7 +12438,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:2c5865d1891999783643941784fa5a56f6ffc83db14c6369b9bad023550abfec"
+   "ficha_id": "sha256:2c9447b4e6b9aeb5144a1b164ca80d088524ae8fe3d124f7984f877a05bafc74"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2019",
@@ -12455,7 +12471,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12481,7 +12497,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:85be15b8c4e7bc33c0ac5b8666093ea7c6b03feb85e7b159f6003248709c79a6"
+   "ficha_id": "sha256:1e45a44f5c12f40a1dc082ff30f20a4d94d3088a867f3beebd370b102e5f2b74"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2020",
@@ -12514,7 +12530,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12540,7 +12556,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:26f34140d3829eb3d091fac45dda8aeeddff9698bdb6e79016966bb8cdb85923"
+   "ficha_id": "sha256:fbb60d5fc0b6580b08e4c2e9b15eb59452388002f1b81f28c06d61cf47e4449a"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2021",
@@ -12573,7 +12589,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12599,7 +12615,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:32928df676f34bf8f3b72a0c7fc0d0e948ae39ebdc9be2c1ed54a8e75ea86ce1"
+   "ficha_id": "sha256:f6520b25209e0bc4a5bea31884f9c1a85ebe78912c156b630b5df3570aa49777"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2022",
@@ -12632,7 +12648,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12658,7 +12674,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:7fab118051d2c875ce163eea9d1b1db7bb4b6ed6a106cacd1ddc5543a6fd0649"
+   "ficha_id": "sha256:6e9502501083bd8c7ccd93dc31c2595f762b954c382ab67083efb4d6a9563c33"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2023",
@@ -12691,7 +12707,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12717,7 +12733,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:e230416c19316faa790086ce0d373e0b3a560029da557d5b8a7de1d48b148b01"
+   "ficha_id": "sha256:1ad34c860ac62207de4f6ffd7cb3d922e30c522d86f85e5ece38bc02dd0e6db6"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2024",
@@ -12750,7 +12766,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12776,7 +12792,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:0effe13f33efb816ceb0d261abd4ead98f4bba772b1e05a4530e5afe2d0ffcd5"
+   "ficha_id": "sha256:a436e10d2cd19dba0f48f879884f49c18c9e585d021f28040f31eea23541e98d"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2025",
@@ -12809,7 +12825,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12835,7 +12851,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:8c55ed361ad04995fd15763bdb66a01bc3f8243ade99244a2dbcd3e194275786"
+   "ficha_id": "sha256:7d3636f40ecab8908674099acc52d3020cc7c3d1db0a9111a7a6ebec92a3000b"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2026",
@@ -12868,7 +12884,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12894,7 +12910,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:edf291eacb523d8066fb572ccc2e65a380db8396d5345cacfa1de59cde4c2a82"
+   "ficha_id": "sha256:bd3f8b019b8ae3ffd307bcd839c966ad7788d5ed42eb143a8c41a384fba39929"
   },
   {
    "name": "vigilancia-de-zoonoses",
@@ -12927,7 +12943,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -12953,7 +12969,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:7b217c10b49c8606501d635002a81a8e54bb9f39942dac1c6fc58c1d514d585b"
+   "ficha_id": "sha256:c10cc2b51c3cd4ed2b748c5da68b999f61a4b465ceba8bdf00dcdd597d1ba2b4"
   },
   {
    "name": "vigilancia-sanitaria",
@@ -12986,7 +13002,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -13012,7 +13028,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:d09ac4a7ca39b412ba755059db967eae2f03cc86131d86c55cbda7a0260b1d93"
+   "ficha_id": "sha256:6ae0ce1815b739ca4d968e16e4de60fed9754fe2ce9d9eb5c835a724980b3859"
   },
   {
    "name": "zona-azul-eletronico",
@@ -13045,7 +13061,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -13069,7 +13085,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:71c5698ae242d417da4981555a3701b543a7bcf4690ff7ab16561a4b51dd1e2a"
+   "ficha_id": "sha256:e703a8b66eb4245f3dd10076bc0083b2e67474bbe0b94e8d29820c0a5bc19a66"
   },
   {
    "name": "zoneamento",
@@ -13081,7 +13097,7 @@
      "status": "missing",
      "rate": null,
      "reason": "l1_nothing_verifiable",
-     "evaluated_at": "2026-11-23T14:09:55+00:00",
+     "evaluated_at": "2026-11-30T14:49:24+00:00",
      "current": null
     },
     "L2": {
@@ -13102,7 +13118,7 @@
      "status": "valid",
      "rate": 1.0,
      "reason": null,
-     "evaluated_at": "2026-11-28T19:54:46+00:00",
+     "evaluated_at": "2026-11-30T07:58:23+00:00",
      "current": true
     }
    },
@@ -13118,7 +13134,7 @@
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:11eeae4f40feeba8218c6082ebda256548445f75ffc1c2db80cfcf5d62b57ab2"
+   "ficha_id": "sha256:1b65ee1bcd0d2626fd2a7feb33058f0d1ca25e9adae225e5cecbd247b8030e21"
   }
  ]
 }
