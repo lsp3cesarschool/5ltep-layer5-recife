@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.5,
+  "low": 0.3,
   "high": 1.0,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -61,13 +61,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-11-30T07:58:23+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-01T01:48:44+00:00",
+   "current": null,
    "facts": {
-    "observations": 58,
+    "observations": 59,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/b73d052e-c7c5-4a28-ae25-e138fbe57718#07b7ff60c59f"
    },
@@ -155,30 +155,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-30T08:00:20.302404+00:00",
+   "generated_at": "2026-12-01T01:50:24.613718+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "0fa6cb60ae9d1609c9c2b4e04434dbce23db0b40",
-      "date": "2026-11-30T08:00:20Z"
+      "sha": "c8179ce7644da221de5507ae7e49fe9693d38845",
+      "date": "2026-12-01T01:50:25Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "060c68b96582afc51805b62872748f39dd154934",
-      "date": "2026-11-30T14:13:03Z"
+      "sha": "aee547ced200c8ec36d50c5f162131a888d2f606",
+      "date": "2026-12-01T21:44:40Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "0fa6cb60ae9d1609c9c2b4e04434dbce23db0b40",
-      "date": "2026-11-30T08:00:20Z"
+      "sha": "c8179ce7644da221de5507ae7e49fe9693d38845",
+      "date": "2026-12-01T01:50:25Z"
      }
     }
    ],
@@ -230,19 +230,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-11-30T16:49:31+00:00",
+ "generated_at": "2026-12-01T23:44:58+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "8cd0b66ab07e565dc0770051992df9a067364132",
-  "run_id": "46466297167"
+  "commit": "0436a383ab678e5621b1b9581f33d1f727660674",
+  "run_id": "46772669340"
  },
  "ficha": {
-  "id": "sha256:53a6836dcc389336d95ddfb5d727e158b1630f5e7cf082bfe29c5d4b2c48f3d7",
+  "id": "sha256:d39788b1b6b4f3c3c658e20882d954d08812b7181e18a320e23109e35abe24c6",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=oferta-de-alimentacao-escolar",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/oferta-de-alimentacao-escolar.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'oferta-de-alimentacao-escolar' (Recife), 2026-11-30, sha256:53a6836dcc389336…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=oferta-de-alimentacao-escolar",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'oferta-de-alimentacao-escolar' (Recife), 2026-11-30, sha256:53a6836dcc389336…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=oferta-de-alimentacao-escolar"
+   "en": "5L-TEP Layer 5 record of 'oferta-de-alimentacao-escolar' (Recife), 2026-12-01, sha256:d39788b1b6b4f3c3…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=oferta-de-alimentacao-escolar",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'oferta-de-alimentacao-escolar' (Recife), 2026-12-01, sha256:d39788b1b6b4f3c3…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=oferta-de-alimentacao-escolar"
   }
  }
 }
