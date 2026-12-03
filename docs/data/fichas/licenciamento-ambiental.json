@@ -46,7 +46,7 @@
    "status": "valid",
    "reason": null,
    "rate": 0.9998179459754682,
-   "evaluated_at": "2026-11-25T14:47:17+00:00",
+   "evaluated_at": "2026-12-03T04:07:47+00:00",
    "current": true,
    "facts": {
     "rules": [
@@ -80,10 +80,10 @@
    "status": "expired",
    "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-01T01:48:44+00:00",
+   "evaluated_at": "2026-12-02T02:04:25+00:00",
    "current": null,
    "facts": {
-    "observations": 59,
+    "observations": 60,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82#55534aa0def6"
    },
@@ -198,14 +198,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-25T14:47:20+00:00",
+   "generated_at": "2026-12-03T04:07:49+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2-recife/main/docs/data/layer2.json",
      "commit": {
-      "sha": "7e678d0de9cdd1cc830d562e79fad468ef5d9211",
-      "date": "2026-11-25T14:47:44Z"
+      "sha": "abc3adf9617cf4b6ed74480b4fe0fd1c703336b9",
+      "date": "2026-12-03T04:08:02Z"
      }
     }
    ],
@@ -246,14 +246,14 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-01T01:50:24.613718+00:00",
+   "generated_at": "2026-12-02T02:12:15.137271+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "c8179ce7644da221de5507ae7e49fe9693d38845",
-      "date": "2026-12-01T01:50:25Z"
+      "sha": "ecef08d1597c8fc4411b6dd6608666c4de279fa5",
+      "date": "2026-12-02T02:12:15Z"
      }
     },
     {
@@ -268,8 +268,8 @@
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "c8179ce7644da221de5507ae7e49fe9693d38845",
-      "date": "2026-12-01T01:50:25Z"
+      "sha": "ecef08d1597c8fc4411b6dd6608666c4de279fa5",
+      "date": "2026-12-02T02:12:15Z"
      }
     }
    ],
@@ -321,19 +321,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-01T23:44:58+00:00",
+ "generated_at": "2026-12-03T04:52:47+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "0436a383ab678e5621b1b9581f33d1f727660674",
-  "run_id": "46772669340"
+  "commit": "6ce7c7e624c76fe4308785dd4bb79a090de6d8cc",
+  "run_id": "47038451728"
  },
  "ficha": {
-  "id": "sha256:ad8b6d28616ab00958f7e1d505681c306e6a1072dbff47e8a1224fc4c8cd63ff",
+  "id": "sha256:70d3cc80bff1d64348765e35027d648fccad061bf9c73c498c8419f43c08a054",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-ambiental",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/licenciamento-ambiental.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'licenciamento-ambiental' (Recife), 2026-12-01, sha256:ad8b6d28616ab009…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-ambiental",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'licenciamento-ambiental' (Recife), 2026-12-01, sha256:ad8b6d28616ab009…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-ambiental"
+   "en": "5L-TEP Layer 5 record of 'licenciamento-ambiental' (Recife), 2026-12-03, sha256:70d3cc80bff1d643…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-ambiental",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'licenciamento-ambiental' (Recife), 2026-12-03, sha256:70d3cc80bff1d643…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-ambiental"
   }
  }
 }
