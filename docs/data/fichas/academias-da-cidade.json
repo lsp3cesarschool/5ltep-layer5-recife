@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.3,
+  "coverage": 0.5,
   "valid_layers": [
-   "L1"
+   "L1",
+   "L4"
   ],
   "integrity": [],
-  "low": 0.0,
+  "low": 0.2,
   "high": 0.7,
   "band": "alert",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3",
-   "L4"
+   "L3"
   ]
  },
  "layers": {
@@ -68,11 +68,11 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-03T06:58:56+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-05T07:29:52+00:00",
+   "current": true,
    "facts": {
     "observations": 60,
     "critical_in_window": 0,
@@ -186,30 +186,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-03T07:00:54.579685+00:00",
+   "generated_at": "2026-12-05T07:31:54.614846+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "4ee939cdfa7d3b6255b7e6e959d3f6e21916396b",
-      "date": "2026-12-03T07:00:55Z"
+      "sha": "7d429585d564e30de538abbfad478a89d32682df",
+      "date": "2026-12-05T07:31:55Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "790599c1f3db443b6948b9e20cc051d4b7b2873d",
-      "date": "2026-12-04T04:40:48Z"
+      "sha": "27f3892a143040b577de3544b8a97b4a756f177f",
+      "date": "2026-12-05T12:25:02Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "4ee939cdfa7d3b6255b7e6e959d3f6e21916396b",
-      "date": "2026-12-03T07:00:55Z"
+      "sha": "7d429585d564e30de538abbfad478a89d32682df",
+      "date": "2026-12-05T07:31:55Z"
      }
     }
    ],
@@ -261,19 +261,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-04T05:52:47+00:00",
+ "generated_at": "2026-12-05T14:15:43+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "c490594937c63e62eca9b0257666fc31f2eb9d4f",
-  "run_id": "47277079118"
+  "commit": "9cc3877724ac1017ef32774841c7066ed336bd67",
+  "run_id": "47529508338"
  },
  "ficha": {
-  "id": "sha256:7756e71f03b441f41015a38b28823a19f2ea992c7a2138d30850128ac8a8a684",
+  "id": "sha256:d2ef476b8fe21d9e78260972827733dbba56b89b030ba57debf1484fa4b96a2c",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=academias-da-cidade",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/academias-da-cidade.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'academias-da-cidade' (Recife), 2026-12-04, sha256:7756e71f03b441f4…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=academias-da-cidade",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'academias-da-cidade' (Recife), 2026-12-04, sha256:7756e71f03b441f4…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=academias-da-cidade"
+   "en": "5L-TEP Layer 5 record of 'academias-da-cidade' (Recife), 2026-12-05, sha256:d2ef476b8fe21d9e…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=academias-da-cidade",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'academias-da-cidade' (Recife), 2026-12-05, sha256:d2ef476b8fe21d9e…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=academias-da-cidade"
   }
  }
 }

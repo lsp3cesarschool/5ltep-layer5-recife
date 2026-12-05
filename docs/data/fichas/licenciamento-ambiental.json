@@ -4,27 +4,27 @@
   "title": "Licenciamento Ambiental",
   "id": "75869ab7-ccce-40d6-aed6-4afca4c8cc82",
   "resources": 2,
-  "last_change": "2026-11-19T20:27:26+00:00",
+  "last_change": "2026-12-04T20:41:31+00:00",
   "last_type": "CONTENT_MOD",
-  "entity": "https://dados.recife.pe.gov.br/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82#55534aa0def6",
+  "entity": "https://dados.recife.pe.gov.br/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82#898c41ea0be7",
   "portal_page": "https://dados.recife.pe.gov.br/dataset/licenciamento-ambiental"
  },
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.6,
+  "coverage": 0.8,
   "valid_layers": [
    "L1",
-   "L2"
+   "L2",
+   "L4"
   ],
   "integrity": [],
-  "low": 0.5999453837926405,
-  "high": 0.9999453837926405,
+  "low": 0.7999453837926405,
+  "high": 0.9999453837926404,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
-   "L3",
-   "L4"
+   "L3"
   ]
  },
  "layers": {
@@ -33,7 +33,7 @@
    "reason": null,
    "rate": 1.0,
    "evaluated_at": "2026-11-23T14:08:21+00:00",
-   "current": true,
+   "current": false,
    "facts": {
     "level": 4,
     "tables": 1,
@@ -47,7 +47,7 @@
    "reason": null,
    "rate": 0.9998179459754682,
    "evaluated_at": "2026-12-03T04:07:47+00:00",
-   "current": true,
+   "current": false,
    "facts": {
     "rules": [
      "enterprise-coordinates-outside-recife",
@@ -77,15 +77,15 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-03T06:58:56+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-05T07:29:52+00:00",
+   "current": true,
    "facts": {
     "observations": 60,
     "critical_in_window": 0,
-    "entity": "https://dados.recife.pe.gov.br/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82#55534aa0def6"
+    "entity": "https://dados.recife.pe.gov.br/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82#898c41ea0be7"
    },
    "signals": []
   }
@@ -99,6 +99,14 @@
    "when": null,
    "en": "16 signal(s) of rule 'Licence issued before the request was filed' in 20293 check(s)",
    "pt": "16 sinal(is) da regra 'Licença emitida antes da entrada do pedido' em 20293 verificação(ões)"
+  },
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-04T20:41:31+00:00",
+   "count": 4,
+   "en": "CONTENT_MOD in 4 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 4 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   },
   {
    "layer": "L4",
@@ -246,30 +254,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-03T07:00:54.579685+00:00",
+   "generated_at": "2026-12-05T07:31:54.614846+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "4ee939cdfa7d3b6255b7e6e959d3f6e21916396b",
-      "date": "2026-12-03T07:00:55Z"
+      "sha": "7d429585d564e30de538abbfad478a89d32682df",
+      "date": "2026-12-05T07:31:55Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "790599c1f3db443b6948b9e20cc051d4b7b2873d",
-      "date": "2026-12-04T04:40:48Z"
+      "sha": "27f3892a143040b577de3544b8a97b4a756f177f",
+      "date": "2026-12-05T12:25:02Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "4ee939cdfa7d3b6255b7e6e959d3f6e21916396b",
-      "date": "2026-12-03T07:00:55Z"
+      "sha": "7d429585d564e30de538abbfad478a89d32682df",
+      "date": "2026-12-05T07:31:55Z"
      }
     }
    ],
@@ -321,19 +329,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-04T05:52:47+00:00",
+ "generated_at": "2026-12-05T14:15:43+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "c490594937c63e62eca9b0257666fc31f2eb9d4f",
-  "run_id": "47277079118"
+  "commit": "9cc3877724ac1017ef32774841c7066ed336bd67",
+  "run_id": "47529508338"
  },
  "ficha": {
-  "id": "sha256:d2346cea9c1a54ed628c4fe6c89f586ebe5f6c7614f2ba3207cb2428285e56e3",
+  "id": "sha256:c1f92cd597e6beea27fb5b7aa036d9d6e88f87747f830203fd406a17b405a4c3",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-ambiental",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/licenciamento-ambiental.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'licenciamento-ambiental' (Recife), 2026-12-04, sha256:d2346cea9c1a54ed…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-ambiental",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'licenciamento-ambiental' (Recife), 2026-12-04, sha256:d2346cea9c1a54ed…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-ambiental"
+   "en": "5L-TEP Layer 5 record of 'licenciamento-ambiental' (Recife), 2026-12-05, sha256:c1f92cd597e6beea…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-ambiental",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'licenciamento-ambiental' (Recife), 2026-12-05, sha256:c1f92cd597e6beea…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-ambiental"
   }
  }
 }
