@@ -4,40 +4,48 @@
   "title": "Diário Oficial",
   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
   "resources": 54,
-  "last_change": "2026-12-05T20:20:22+00:00",
+  "last_change": "2026-12-06T20:21:22+00:00",
   "last_type": "CONTENT_MOD",
-  "entity": "https://dados.recife.pe.gov.br/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988#3b60ee06043d",
+  "entity": "https://dados.recife.pe.gov.br/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988#19d451fc9f96",
   "portal_page": "https://dados.recife.pe.gov.br/dataset/diario-oficial"
  },
  "qs": {
-  "kind": "none",
+  "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.2,
+  "coverage": 0.5,
   "valid_layers": [
+   "L1",
    "L4"
   ],
   "integrity": [],
-  "band": null
+  "low": 0.17,
+  "high": 0.67,
+  "band": "critical",
+  "eligible": false,
+  "missing_layers": [
+   "L2",
+   "L3"
+  ]
  },
  "layers": {
   "L1": {
-   "status": "out_of_scope",
-   "reason": "structure_changed_after",
+   "status": "valid",
+   "reason": null,
    "rate": 0.0,
-   "evaluated_at": "2026-11-30T14:47:06+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-07T15:39:06+00:00",
+   "current": true,
    "facts": {
     "level": 0,
     "tables": 35,
-    "verifiable": 33,
+    "verifiable": 34,
     "conformant": 0
    },
    "signals": [
     {
      "key": "L1:diario-oficial",
-     "count": 33,
-     "en": "33 of 33 verifiable file(s) do not conform to the declared schema",
-     "pt": "33 de 33 arquivo(s) verificável(is) fora do esquema declarado"
+     "count": 34,
+     "en": "34 of 34 verifiable file(s) do not conform to the declared schema",
+     "pt": "34 de 34 arquivo(s) verificável(is) fora do esquema declarado"
     }
    ]
   },
@@ -63,12 +71,12 @@
    "status": "valid",
    "reason": null,
    "rate": 0.85,
-   "evaluated_at": "2026-12-06T07:16:53+00:00",
+   "evaluated_at": "2026-12-07T07:51:33+00:00",
    "current": true,
    "facts": {
     "observations": 60,
     "critical_in_window": 9,
-    "entity": "https://dados.recife.pe.gov.br/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988#3b60ee06043d"
+    "entity": "https://dados.recife.pe.gov.br/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988#19d451fc9f96"
    },
    "signals": [
     {
@@ -92,10 +100,10 @@
    "layer": "L1",
    "kind": "signal",
    "key": "L1:diario-oficial",
-   "count": 33,
+   "count": 34,
    "when": null,
-   "en": "33 of 33 verifiable file(s) do not conform to the declared schema",
-   "pt": "33 de 33 arquivo(s) verificável(is) fora do esquema declarado"
+   "en": "34 of 34 verifiable file(s) do not conform to the declared schema",
+   "pt": "34 de 34 arquivo(s) verificável(is) fora do esquema declarado"
   },
   {
    "layer": "L4",
@@ -436,22 +444,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-11-30T14:49:24+00:00",
+   "generated_at": "2026-12-07T15:53:53+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/layer1_summary.json",
      "commit": {
-      "sha": "0169e40afaf3f34b48f994e278c90cf45b91a371",
-      "date": "2026-11-30T14:49:24Z"
+      "sha": "13eb189a699001d1cce50e393261e4da8f52cd27",
+      "date": "2026-12-07T15:53:54Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/validation.json",
      "commit": {
-      "sha": "5441c3b74315e127a0087728bb5bee5913852187",
-      "date": "2026-11-30T14:48:03Z"
+      "sha": "13eb189a699001d1cce50e393261e4da8f52cd27",
+      "date": "2026-12-07T15:53:54Z"
      }
     }
    ],
@@ -508,30 +516,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-06T07:27:04.255500+00:00",
+   "generated_at": "2026-12-07T07:53:03.543319+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "2fd5d008874617d36b41931ac008b08d2dbef289",
-      "date": "2026-12-06T07:27:04Z"
+      "sha": "bb57a1fc380a1f062c284f08ae50329badbe9865",
+      "date": "2026-12-07T07:53:03Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "27f3892a143040b577de3544b8a97b4a756f177f",
-      "date": "2026-12-05T12:25:02Z"
+      "sha": "1280732bb4e1c8a2bbabbf3d69af680dbd75445d",
+      "date": "2026-12-07T14:01:51Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "2fd5d008874617d36b41931ac008b08d2dbef289",
-      "date": "2026-12-06T07:27:04Z"
+      "sha": "bb57a1fc380a1f062c284f08ae50329badbe9865",
+      "date": "2026-12-07T07:53:03Z"
      }
     }
    ],
@@ -583,19 +591,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-06T14:20:19+00:00",
+ "generated_at": "2026-12-07T16:53:55+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "2c4badf3f3be0029c9eff870244740f425dee05e",
-  "run_id": "47660227215"
+  "commit": "076b7a8a25cbb60614d33f38407d88ce4b690c7e",
+  "run_id": "47872060722"
  },
  "ficha": {
-  "id": "sha256:921b351a81aa593c7bb0dddc5860dfb6ce27092468204cd0e29400655bf9d274",
+  "id": "sha256:e68fe00fc18ade1c15301f80a6f5c814bb73a7d29643d387c1077bd456bc9962",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=diario-oficial",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/diario-oficial.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'diario-oficial' (Recife), 2026-12-06, sha256:921b351a81aa593c…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=diario-oficial",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'diario-oficial' (Recife), 2026-12-06, sha256:921b351a81aa593c…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=diario-oficial"
+   "en": "5L-TEP Layer 5 record of 'diario-oficial' (Recife), 2026-12-07, sha256:e68fe00fc18ade1c…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=diario-oficial",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'diario-oficial' (Recife), 2026-12-07, sha256:e68fe00fc18ade1c…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=diario-oficial"
   }
  }
 }
