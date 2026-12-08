@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.2,
+  "low": 0.0,
   "high": 0.7,
   "band": "alert",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -68,13 +68,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-07T07:51:33+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-08T01:50:35+00:00",
+   "current": null,
    "facts": {
-    "observations": 60,
+    "observations": 58,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/b3a3a033-3611-485c-8d18-d02c5a42563d#4c543ab480e3"
    },
@@ -187,30 +187,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-07T07:53:03.543319+00:00",
+   "generated_at": "2026-12-08T01:51:43.317741+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "bb57a1fc380a1f062c284f08ae50329badbe9865",
-      "date": "2026-12-07T07:53:03Z"
+      "sha": "e5c9f5d41ff9344944644efafde3e0b4c38e9bcf",
+      "date": "2026-12-08T01:51:43Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "1280732bb4e1c8a2bbabbf3d69af680dbd75445d",
-      "date": "2026-12-07T14:01:51Z"
+      "sha": "8e536d634a408fa2556de36e1e3e4a234a3897fd",
+      "date": "2026-12-08T14:45:48Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "bb57a1fc380a1f062c284f08ae50329badbe9865",
-      "date": "2026-12-07T07:53:03Z"
+      "sha": "e5c9f5d41ff9344944644efafde3e0b4c38e9bcf",
+      "date": "2026-12-08T01:51:43Z"
      }
     }
    ],
@@ -262,19 +262,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-07T16:53:55+00:00",
+ "generated_at": "2026-12-08T16:35:31+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "076b7a8a25cbb60614d33f38407d88ce4b690c7e",
-  "run_id": "47872060722"
+  "commit": "55d762ef770ef5cc7f0315a187d373c0f7877013",
+  "run_id": "48107805554"
  },
  "ficha": {
-  "id": "sha256:dcccf6141f66fd66be9da9e660452335328abb3ae5de711d1a9e0cf681c960dc",
+  "id": "sha256:6541522fd4517a29c0805e27d469406e52211971d2cce346c1cf7d14157c6707",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=parques-e-pracas",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/parques-e-pracas.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'parques-e-pracas' (Recife), 2026-12-07, sha256:dcccf6141f66fd66…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=parques-e-pracas",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'parques-e-pracas' (Recife), 2026-12-07, sha256:dcccf6141f66fd66…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=parques-e-pracas"
+   "en": "5L-TEP Layer 5 record of 'parques-e-pracas' (Recife), 2026-12-08, sha256:6541522fd4517a29…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=parques-e-pracas",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'parques-e-pracas' (Recife), 2026-12-08, sha256:6541522fd4517a29…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=parques-e-pracas"
   }
  }
 }

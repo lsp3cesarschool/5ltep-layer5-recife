@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.464,
+  "low": 0.264,
   "high": 0.964,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -68,13 +68,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-07T07:51:33+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-08T01:50:35+00:00",
+   "current": null,
    "facts": {
-    "observations": 60,
+    "observations": 58,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/d620f79b-ab87-42ff-825c-0ce2a25694fe#a395660b1c9a"
    },
@@ -210,30 +210,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-07T07:53:03.543319+00:00",
+   "generated_at": "2026-12-08T01:51:43.317741+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "bb57a1fc380a1f062c284f08ae50329badbe9865",
-      "date": "2026-12-07T07:53:03Z"
+      "sha": "e5c9f5d41ff9344944644efafde3e0b4c38e9bcf",
+      "date": "2026-12-08T01:51:43Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "1280732bb4e1c8a2bbabbf3d69af680dbd75445d",
-      "date": "2026-12-07T14:01:51Z"
+      "sha": "8e536d634a408fa2556de36e1e3e4a234a3897fd",
+      "date": "2026-12-08T14:45:48Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "bb57a1fc380a1f062c284f08ae50329badbe9865",
-      "date": "2026-12-07T07:53:03Z"
+      "sha": "e5c9f5d41ff9344944644efafde3e0b4c38e9bcf",
+      "date": "2026-12-08T01:51:43Z"
      }
     }
    ],
@@ -285,19 +285,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-07T16:53:55+00:00",
+ "generated_at": "2026-12-08T16:35:31+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "076b7a8a25cbb60614d33f38407d88ce4b690c7e",
-  "run_id": "47872060722"
+  "commit": "55d762ef770ef5cc7f0315a187d373c0f7877013",
+  "run_id": "48107805554"
  },
  "ficha": {
-  "id": "sha256:ec387f8f83c1d876d17d97945d196ef33f11449bea16e111e136c10f1ad10760",
+  "id": "sha256:4d5d030f56ed8b584f0743a7838c3abf290a01ce3a9950b8c5c489ba302d2b53",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=receitas",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/receitas.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'receitas' (Recife), 2026-12-07, sha256:ec387f8f83c1d876…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=receitas",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'receitas' (Recife), 2026-12-07, sha256:ec387f8f83c1d876…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=receitas"
+   "en": "5L-TEP Layer 5 record of 'receitas' (Recife), 2026-12-08, sha256:4d5d030f56ed8b58…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=receitas",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'receitas' (Recife), 2026-12-08, sha256:4d5d030f56ed8b58…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=receitas"
   }
  }
 }

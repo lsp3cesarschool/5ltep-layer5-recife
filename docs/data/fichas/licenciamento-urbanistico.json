@@ -4,27 +4,27 @@
   "title": "Licenciamento Urbanístico",
   "id": "f79dbcdf-ec99-4f4c-9b84-b33175c35528",
   "resources": 2,
-  "last_change": "2026-12-04T20:41:31+00:00",
+  "last_change": "2026-12-08T01:50:35+00:00",
   "last_type": "CONTENT_MOD",
-  "entity": "https://dados.recife.pe.gov.br/dataset/f79dbcdf-ec99-4f4c-9b84-b33175c35528#d202c3973eb2",
+  "entity": "https://dados.recife.pe.gov.br/dataset/f79dbcdf-ec99-4f4c-9b84-b33175c35528#eec4fd2ac586",
   "portal_page": "https://dados.recife.pe.gov.br/dataset/licenciamento-urbanistico"
  },
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.5,
+  "low": 0.3,
   "high": 1.0,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -33,7 +33,7 @@
    "reason": null,
    "rate": 1.0,
    "evaluated_at": "2026-12-07T15:39:18+00:00",
-   "current": true,
+   "current": false,
    "facts": {
     "level": 4,
     "tables": 1,
@@ -61,20 +61,28 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-07T07:51:33+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-08T01:50:35+00:00",
+   "current": null,
    "facts": {
-    "observations": 60,
+    "observations": 58,
     "critical_in_window": 0,
-    "entity": "https://dados.recife.pe.gov.br/dataset/f79dbcdf-ec99-4f4c-9b84-b33175c35528#d202c3973eb2"
+    "entity": "https://dados.recife.pe.gov.br/dataset/f79dbcdf-ec99-4f4c-9b84-b33175c35528#eec4fd2ac586"
    },
    "signals": []
   }
  },
  "findings": [
+  {
+   "layer": "L4",
+   "kind": "simultaneous",
+   "when": "2026-12-08T01:50:35+00:00",
+   "count": 5,
+   "en": "CONTENT_MOD in 5 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 5 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+  },
   {
    "layer": "L4",
    "kind": "simultaneous",
@@ -196,30 +204,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-07T07:53:03.543319+00:00",
+   "generated_at": "2026-12-08T01:51:43.317741+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "bb57a1fc380a1f062c284f08ae50329badbe9865",
-      "date": "2026-12-07T07:53:03Z"
+      "sha": "e5c9f5d41ff9344944644efafde3e0b4c38e9bcf",
+      "date": "2026-12-08T01:51:43Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "1280732bb4e1c8a2bbabbf3d69af680dbd75445d",
-      "date": "2026-12-07T14:01:51Z"
+      "sha": "8e536d634a408fa2556de36e1e3e4a234a3897fd",
+      "date": "2026-12-08T14:45:48Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "bb57a1fc380a1f062c284f08ae50329badbe9865",
-      "date": "2026-12-07T07:53:03Z"
+      "sha": "e5c9f5d41ff9344944644efafde3e0b4c38e9bcf",
+      "date": "2026-12-08T01:51:43Z"
      }
     }
    ],
@@ -271,19 +279,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-07T16:53:55+00:00",
+ "generated_at": "2026-12-08T16:35:31+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "076b7a8a25cbb60614d33f38407d88ce4b690c7e",
-  "run_id": "47872060722"
+  "commit": "55d762ef770ef5cc7f0315a187d373c0f7877013",
+  "run_id": "48107805554"
  },
  "ficha": {
-  "id": "sha256:5e4ab0d80de3fc5acee2392363d7d03e9a2e1747144ccfb5d911839d02b02970",
+  "id": "sha256:0fac68f80a5dc263acf3a8e7c8ff2630ec0bfa109fe33fe64f728dc99b655818",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-urbanistico",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/licenciamento-urbanistico.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'licenciamento-urbanistico' (Recife), 2026-12-07, sha256:5e4ab0d80de3fc5a…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-urbanistico",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'licenciamento-urbanistico' (Recife), 2026-12-07, sha256:5e4ab0d80de3fc5a…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-urbanistico"
+   "en": "5L-TEP Layer 5 record of 'licenciamento-urbanistico' (Recife), 2026-12-08, sha256:0fac68f80a5dc263…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-urbanistico",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'licenciamento-urbanistico' (Recife), 2026-12-08, sha256:0fac68f80a5dc263…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-urbanistico"
   }
  }
 }

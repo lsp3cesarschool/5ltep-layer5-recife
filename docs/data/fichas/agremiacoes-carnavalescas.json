@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.2,
+  "low": 0.0,
   "high": 0.7,
   "band": "alert",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -68,13 +68,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-07T07:51:33+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-08T01:50:35+00:00",
+   "current": null,
    "facts": {
-    "observations": 3,
+    "observations": 4,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/9557d115-3793-42a0-97a2-0e783c190549#9360fb263733"
    },
@@ -100,7 +100,7 @@
     "first_reported": "2026-12-07T16:53:55+00:00",
     "count": 1,
     "evaluated_at": "2026-12-07T15:39:49+00:00",
-    "status": "reported",
+    "status": "not_reassessed",
     "en": "1 of 1 verifiable file(s) do not conform to the declared schema",
     "pt": "1 de 1 arquivo(s) verificável(is) fora do esquema declarado",
     "digests": {
@@ -203,30 +203,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-07T07:53:03.543319+00:00",
+   "generated_at": "2026-12-08T01:51:43.317741+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "bb57a1fc380a1f062c284f08ae50329badbe9865",
-      "date": "2026-12-07T07:53:03Z"
+      "sha": "e5c9f5d41ff9344944644efafde3e0b4c38e9bcf",
+      "date": "2026-12-08T01:51:43Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "1280732bb4e1c8a2bbabbf3d69af680dbd75445d",
-      "date": "2026-12-07T14:01:51Z"
+      "sha": "8e536d634a408fa2556de36e1e3e4a234a3897fd",
+      "date": "2026-12-08T14:45:48Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "bb57a1fc380a1f062c284f08ae50329badbe9865",
-      "date": "2026-12-07T07:53:03Z"
+      "sha": "e5c9f5d41ff9344944644efafde3e0b4c38e9bcf",
+      "date": "2026-12-08T01:51:43Z"
      }
     }
    ],
@@ -278,19 +278,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-07T16:53:55+00:00",
+ "generated_at": "2026-12-08T16:35:31+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "076b7a8a25cbb60614d33f38407d88ce4b690c7e",
-  "run_id": "47872060722"
+  "commit": "55d762ef770ef5cc7f0315a187d373c0f7877013",
+  "run_id": "48107805554"
  },
  "ficha": {
-  "id": "sha256:27a33ad9833b3c25b3b7e5dd58208182a43201bc79435ad53f490ea4c5a598d4",
+  "id": "sha256:0c5ccfa563f4d1cbdab9e6d2496106923e9108076b9670ef02e21206137a07c1",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=agremiacoes-carnavalescas",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/agremiacoes-carnavalescas.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'agremiacoes-carnavalescas' (Recife), 2026-12-07, sha256:27a33ad9833b3c25…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=agremiacoes-carnavalescas",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'agremiacoes-carnavalescas' (Recife), 2026-12-07, sha256:27a33ad9833b3c25…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=agremiacoes-carnavalescas"
+   "en": "5L-TEP Layer 5 record of 'agremiacoes-carnavalescas' (Recife), 2026-12-08, sha256:0c5ccfa563f4d1cb…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=agremiacoes-carnavalescas",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'agremiacoes-carnavalescas' (Recife), 2026-12-08, sha256:0c5ccfa563f4d1cb…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=agremiacoes-carnavalescas"
   }
  }
 }

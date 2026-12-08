@@ -4,27 +4,27 @@
   "title": "Empresas da Cidade do Recife",
   "id": "3442510c-c85a-4271-bd2d-49cdff392459",
   "resources": 3,
-  "last_change": "2026-12-03T06:58:56+00:00",
-  "last_type": "CONTENT_MOD",
+  "last_change": "2026-12-08T01:50:35+00:00",
+  "last_type": "NOT_FINGERPRINTED",
   "entity": "https://dados.recife.pe.gov.br/dataset/3442510c-c85a-4271-bd2d-49cdff392459#4fb5a10a9b11",
   "portal_page": "https://dados.recife.pe.gov.br/dataset/empresas-da-cidade-do-recife"
  },
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.2,
+  "low": 0.0,
   "high": 0.7,
   "band": "alert",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -33,7 +33,7 @@
    "reason": null,
    "rate": 0.0,
    "evaluated_at": "2026-12-07T15:38:40+00:00",
-   "current": true,
+   "current": false,
    "facts": {
     "level": 3,
     "tables": 2,
@@ -68,13 +68,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-07T07:51:33+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-08T01:50:35+00:00",
+   "current": null,
    "facts": {
-    "observations": 60,
+    "observations": 58,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/3442510c-c85a-4271-bd2d-49cdff392459#4fb5a10a9b11"
    },
@@ -212,30 +212,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-07T07:53:03.543319+00:00",
+   "generated_at": "2026-12-08T01:51:43.317741+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "bb57a1fc380a1f062c284f08ae50329badbe9865",
-      "date": "2026-12-07T07:53:03Z"
+      "sha": "e5c9f5d41ff9344944644efafde3e0b4c38e9bcf",
+      "date": "2026-12-08T01:51:43Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "1280732bb4e1c8a2bbabbf3d69af680dbd75445d",
-      "date": "2026-12-07T14:01:51Z"
+      "sha": "8e536d634a408fa2556de36e1e3e4a234a3897fd",
+      "date": "2026-12-08T14:45:48Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "bb57a1fc380a1f062c284f08ae50329badbe9865",
-      "date": "2026-12-07T07:53:03Z"
+      "sha": "e5c9f5d41ff9344944644efafde3e0b4c38e9bcf",
+      "date": "2026-12-08T01:51:43Z"
      }
     }
    ],
@@ -287,19 +287,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-07T16:53:55+00:00",
+ "generated_at": "2026-12-08T16:35:31+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "076b7a8a25cbb60614d33f38407d88ce4b690c7e",
-  "run_id": "47872060722"
+  "commit": "55d762ef770ef5cc7f0315a187d373c0f7877013",
+  "run_id": "48107805554"
  },
  "ficha": {
-  "id": "sha256:a53924f7da83cfad2db366f64549076c0d5af7b189fcf74421cf43f1469293cc",
+  "id": "sha256:3cd2a3e8803c3ac80b73a882a48ad6e539109db8a1e8e5edf9dff5e8f2ff6ff2",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=empresas-da-cidade-do-recife",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/empresas-da-cidade-do-recife.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'empresas-da-cidade-do-recife' (Recife), 2026-12-07, sha256:a53924f7da83cfad…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=empresas-da-cidade-do-recife",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'empresas-da-cidade-do-recife' (Recife), 2026-12-07, sha256:a53924f7da83cfad…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=empresas-da-cidade-do-recife"
+   "en": "5L-TEP Layer 5 record of 'empresas-da-cidade-do-recife' (Recife), 2026-12-08, sha256:3cd2a3e8803c3ac8…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=empresas-da-cidade-do-recife",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'empresas-da-cidade-do-recife' (Recife), 2026-12-08, sha256:3cd2a3e8803c3ac8…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=empresas-da-cidade-do-recife"
   }
  }
 }
