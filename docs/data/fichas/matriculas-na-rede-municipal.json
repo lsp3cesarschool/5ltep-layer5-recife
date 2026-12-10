@@ -12,8 +12,10 @@
  "qs": {
   "kind": "none",
   "factor": 1.0,
-  "coverage": 0,
-  "valid_layers": [],
+  "coverage": 0.2,
+  "valid_layers": [
+   "L4"
+  ],
   "integrity": [],
   "band": null
  },
@@ -51,11 +53,11 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-09T03:38:28+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-10T14:16:57+00:00",
+   "current": true,
    "facts": {
     "observations": 57,
     "critical_in_window": 0,
@@ -145,30 +147,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-09T03:39:43.100542+00:00",
+   "generated_at": "2026-12-10T14:18:16.002744+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "e683f82791ffa9e7303791a12bbc6b856f7f530d",
-      "date": "2026-12-09T03:39:43Z"
+      "sha": "985703c75fd2fb351388bc99f64d0ba05bbd4dfd",
+      "date": "2026-12-10T14:18:16Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "d57414369a5d2801b30ad62b882d9d5107148e77",
-      "date": "2026-12-09T17:09:55Z"
+      "sha": "fb8e88f651b3091b4688fe5fed58565b985074ee",
+      "date": "2026-12-10T18:42:32Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "e683f82791ffa9e7303791a12bbc6b856f7f530d",
-      "date": "2026-12-09T03:39:43Z"
+      "sha": "985703c75fd2fb351388bc99f64d0ba05bbd4dfd",
+      "date": "2026-12-10T14:18:16Z"
      }
     }
    ],
@@ -220,19 +222,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-09T18:52:15+00:00",
+ "generated_at": "2026-12-10T20:47:09+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "657d38d6e3a1bba7a5ff2d47d8e08594f7b66365",
-  "run_id": "48379015489"
+  "commit": "555759a20c958a6e8a53c9b9766aae24cb2e9598",
+  "run_id": "48643894386"
  },
  "ficha": {
-  "id": "sha256:909015d9e3a761ec93f0f4b23022e6bce9adaddc9c6a0d81a4fa19056a28c0f0",
+  "id": "sha256:8254478db914462f5a845ca13ef23350003b715184a16ddef730d5da031e7c66",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=matriculas-na-rede-municipal",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/matriculas-na-rede-municipal.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'matriculas-na-rede-municipal' (Recife), 2026-12-09, sha256:909015d9e3a761ec…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=matriculas-na-rede-municipal",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'matriculas-na-rede-municipal' (Recife), 2026-12-09, sha256:909015d9e3a761ec…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=matriculas-na-rede-municipal"
+   "en": "5L-TEP Layer 5 record of 'matriculas-na-rede-municipal' (Recife), 2026-12-10, sha256:8254478db914462f…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=matriculas-na-rede-municipal",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'matriculas-na-rede-municipal' (Recife), 2026-12-10, sha256:8254478db914462f…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=matriculas-na-rede-municipal"
   }
  }
 }

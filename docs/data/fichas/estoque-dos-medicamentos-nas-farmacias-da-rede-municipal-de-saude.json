@@ -4,27 +4,27 @@
   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
   "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
   "resources": 9,
-  "last_change": "2026-12-08T18:06:37+00:00",
+  "last_change": "2026-12-10T14:16:57+00:00",
   "last_type": "CONTENT_MOD",
-  "entity": "https://dados.recife.pe.gov.br/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37#e8dbbd514100",
+  "entity": "https://dados.recife.pe.gov.br/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37#f8c1f118a5e8",
   "portal_page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude"
  },
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.3,
+  "coverage": 0.5,
   "valid_layers": [
-   "L1"
+   "L1",
+   "L4"
   ],
   "integrity": [],
-  "low": 0.0,
+  "low": 0.2,
   "high": 0.7,
   "band": "alert",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3",
-   "L4"
+   "L3"
   ]
  },
  "layers": {
@@ -68,24 +68,17 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-09T03:38:28+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-10T14:16:57+00:00",
+   "current": true,
    "facts": {
     "observations": 57,
     "critical_in_window": 0,
-    "entity": "https://dados.recife.pe.gov.br/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37#e8dbbd514100"
+    "entity": "https://dados.recife.pe.gov.br/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37#f8c1f118a5e8"
    },
-   "signals": [
-    {
-     "key": "L4:cross_check:estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-     "count": 1,
-     "en": "unreconciled divergence in the independent cross-check",
-     "pt": "divergência não reconciliada no cross-check independente"
-    }
-   ]
+   "signals": []
   }
  },
  "findings": [
@@ -100,12 +93,11 @@
   },
   {
    "layer": "L4",
-   "kind": "signal",
-   "key": "L4:cross_check:estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-   "count": 1,
-   "when": null,
-   "en": "unreconciled divergence in the independent cross-check",
-   "pt": "divergência não reconciliada no cross-check independente"
+   "kind": "simultaneous",
+   "when": "2026-12-10T14:16:57+00:00",
+   "count": 5,
+   "en": "CONTENT_MOD in 5 datasets in the same monitoring cycle (probably one operational event)",
+   "pt": "CONTENT_MOD em 5 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   },
   {
    "layer": "L4",
@@ -170,27 +162,6 @@
      "2e411ebc-0bef-4e03-ae34-2b792b5468c2": "bdf4e5e9d6dff1ee296b06a1d2dcf71ed56cb44678a20b678640782c30016962"
     },
     "first_change_seen": "2026-10-21T10:04:26+00:00"
-   },
-   {
-    "key": "L4:cross_check:estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-    "layer": "L4",
-    "first_reported": "2026-12-07T16:53:55+00:00",
-    "count": 1,
-    "evaluated_at": "2026-12-07T07:51:33+00:00",
-    "status": "changed_signal_persists",
-    "en": "unreconciled divergence in the independent cross-check",
-    "pt": "divergência não reconciliada no cross-check independente",
-    "digests": {
-     "537f0b95-4eb7-4912-9d7c-32caf9fd68ac": "8a225aa2e035b9bbbe7a54f06248bc30d3bdc6f111c24bfca1c679a7640824d1",
-     "30e87813-b5a3-4cbd-b35e-b09156f52698": "de47bd94825289d7fe98ec87a3ec063899e633ddd311e9902d4a7220efd31f61",
-     "832ae42d-0163-45e8-82c1-a4e00a5ec1b6": "e9828b396d6a50fe8a185f82efed41fb102db5ded3d1adaa17325c0644a4b241",
-     "a4d419a8-4355-4ae9-b116-9cc35b914f50": "e6e48cfcd8f3bd678942e8a82788b67180a8badfc53c505f5a55d31b18833932",
-     "77040c32-2a39-4416-ba93-5c7386b46dcb": "822cb81c41fb8d8ea2d2a5014a81ab69666ac0596b31c666eecce78d2f94b898",
-     "ac869f94-a655-4388-871b-9957b0a642a4": "82f05ab737df8a537fffed61ff4b8bff0e97d7a9737703b25c38842cbd833447",
-     "97109f18-a189-4084-acaf-b3aff6e65d51": "27035e20fe7a0f1ec3250fe1b24faa92314ccbb7e367b3db770a17f15d02e175",
-     "2e411ebc-0bef-4e03-ae34-2b792b5468c2": "d5e2e1d97e7299a90263d0685b56971dd3d1031f58363d6220675d1bee7f1828"
-    },
-    "first_change_seen": "2026-12-08T16:35:31+00:00"
    }
   ],
   "closed": [
@@ -313,6 +284,30 @@
     "dataset": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
     "outcome": "remediated_observed",
     "at": "2026-12-05T14:15:43+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2026-12-07T16:53:55+00:00",
+    "count": 1,
+    "evaluated_at": "2026-12-07T07:51:33+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "537f0b95-4eb7-4912-9d7c-32caf9fd68ac": "8a225aa2e035b9bbbe7a54f06248bc30d3bdc6f111c24bfca1c679a7640824d1",
+     "30e87813-b5a3-4cbd-b35e-b09156f52698": "de47bd94825289d7fe98ec87a3ec063899e633ddd311e9902d4a7220efd31f61",
+     "832ae42d-0163-45e8-82c1-a4e00a5ec1b6": "e9828b396d6a50fe8a185f82efed41fb102db5ded3d1adaa17325c0644a4b241",
+     "a4d419a8-4355-4ae9-b116-9cc35b914f50": "e6e48cfcd8f3bd678942e8a82788b67180a8badfc53c505f5a55d31b18833932",
+     "77040c32-2a39-4416-ba93-5c7386b46dcb": "822cb81c41fb8d8ea2d2a5014a81ab69666ac0596b31c666eecce78d2f94b898",
+     "ac869f94-a655-4388-871b-9957b0a642a4": "82f05ab737df8a537fffed61ff4b8bff0e97d7a9737703b25c38842cbd833447",
+     "97109f18-a189-4084-acaf-b3aff6e65d51": "27035e20fe7a0f1ec3250fe1b24faa92314ccbb7e367b3db770a17f15d02e175",
+     "2e411ebc-0bef-4e03-ae34-2b792b5468c2": "d5e2e1d97e7299a90263d0685b56971dd3d1031f58363d6220675d1bee7f1828"
+    },
+    "first_change_seen": "2026-12-08T16:35:31+00:00",
+    "key": "L4:cross_check:estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+    "dataset": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+    "outcome": "remediated_observed",
+    "at": "2026-12-10T20:47:09+00:00"
    }
   ]
  },
@@ -392,30 +387,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-09T03:39:43.100542+00:00",
+   "generated_at": "2026-12-10T14:18:16.002744+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "e683f82791ffa9e7303791a12bbc6b856f7f530d",
-      "date": "2026-12-09T03:39:43Z"
+      "sha": "985703c75fd2fb351388bc99f64d0ba05bbd4dfd",
+      "date": "2026-12-10T14:18:16Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "d57414369a5d2801b30ad62b882d9d5107148e77",
-      "date": "2026-12-09T17:09:55Z"
+      "sha": "fb8e88f651b3091b4688fe5fed58565b985074ee",
+      "date": "2026-12-10T18:42:32Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "e683f82791ffa9e7303791a12bbc6b856f7f530d",
-      "date": "2026-12-09T03:39:43Z"
+      "sha": "985703c75fd2fb351388bc99f64d0ba05bbd4dfd",
+      "date": "2026-12-10T14:18:16Z"
      }
     }
    ],
@@ -467,19 +462,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-09T18:52:15+00:00",
+ "generated_at": "2026-12-10T20:47:09+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "657d38d6e3a1bba7a5ff2d47d8e08594f7b66365",
-  "run_id": "48379015489"
+  "commit": "555759a20c958a6e8a53c9b9766aae24cb2e9598",
+  "run_id": "48643894386"
  },
  "ficha": {
-  "id": "sha256:a59f37c491feefed9f07068b93e13685cf355c266e5ca8e096c42bdcf89000fd",
+  "id": "sha256:8525958438da9d92f5ba0c57091f87b486498fb8dbef849c0213ba939a3d41e2",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude' (Recife), 2026-12-09, sha256:a59f37c491feefed…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude' (Recife), 2026-12-09, sha256:a59f37c491feefed…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude"
+   "en": "5L-TEP Layer 5 record of 'estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude' (Recife), 2026-12-10, sha256:8525958438da9d92…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude' (Recife), 2026-12-10, sha256:8525958438da9d92…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude"
   }
  }
 }
