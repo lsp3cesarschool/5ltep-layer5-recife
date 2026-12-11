@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.5,
+  "low": 0.3,
   "high": 1.0,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -61,13 +61,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-10T14:16:57+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-11T09:06:53+00:00",
+   "current": null,
    "facts": {
-    "observations": 57,
+    "observations": 55,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/1702c764-ec7a-4ef0-9861-8acd0e40c819#3b9644bde0f8"
    },
@@ -155,30 +155,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-10T14:18:16.002744+00:00",
+   "generated_at": "2026-12-11T09:13:45.573259+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "985703c75fd2fb351388bc99f64d0ba05bbd4dfd",
-      "date": "2026-12-10T14:18:16Z"
+      "sha": "2bfc05ec6c6b58245da7ef60580d161e9b919898",
+      "date": "2026-12-11T09:13:46Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "fb8e88f651b3091b4688fe5fed58565b985074ee",
-      "date": "2026-12-10T18:42:32Z"
+      "sha": "5df61368ebaebbb8c57443278c74e9c6b09019ec",
+      "date": "2026-12-11T20:13:28Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "985703c75fd2fb351388bc99f64d0ba05bbd4dfd",
-      "date": "2026-12-10T14:18:16Z"
+      "sha": "2bfc05ec6c6b58245da7ef60580d161e9b919898",
+      "date": "2026-12-11T09:13:46Z"
      }
     }
    ],
@@ -230,19 +230,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-10T20:47:09+00:00",
+ "generated_at": "2026-12-11T21:54:22+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "555759a20c958a6e8a53c9b9766aae24cb2e9598",
-  "run_id": "48643894386"
+  "commit": "232b83cb788c5b6e8230618128687c14fe7ec2fb",
+  "run_id": "48883827953"
  },
  "ficha": {
-  "id": "sha256:4ac40d4f43d942f04e8ebe764798a3d0985b3df5d6905f03dba8917588a4d79f",
+  "id": "sha256:a80dc0e5feba9c4ac96d744805885a622aa08337a61dc6804dbc19409087af72",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=area-urbana",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/area-urbana.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'area-urbana' (Recife), 2026-12-10, sha256:4ac40d4f43d942f0…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=area-urbana",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'area-urbana' (Recife), 2026-12-10, sha256:4ac40d4f43d942f0…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=area-urbana"
+   "en": "5L-TEP Layer 5 record of 'area-urbana' (Recife), 2026-12-11, sha256:a80dc0e5feba9c4a…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=area-urbana",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'area-urbana' (Recife), 2026-12-11, sha256:a80dc0e5feba9c4a…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=area-urbana"
   }
  }
 }

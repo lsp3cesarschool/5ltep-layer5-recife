@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.2,
+  "low": 0.0,
   "high": 0.7,
   "band": "alert",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -68,13 +68,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-10T14:16:57+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-11T09:06:53+00:00",
+   "current": null,
    "facts": {
-    "observations": 57,
+    "observations": 55,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/c1d733d9-5867-481e-9c18-5fe572300ab2#c081ae2c7f3a"
    },
@@ -186,30 +186,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-10T14:18:16.002744+00:00",
+   "generated_at": "2026-12-11T09:13:45.573259+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "985703c75fd2fb351388bc99f64d0ba05bbd4dfd",
-      "date": "2026-12-10T14:18:16Z"
+      "sha": "2bfc05ec6c6b58245da7ef60580d161e9b919898",
+      "date": "2026-12-11T09:13:46Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "fb8e88f651b3091b4688fe5fed58565b985074ee",
-      "date": "2026-12-10T18:42:32Z"
+      "sha": "5df61368ebaebbb8c57443278c74e9c6b09019ec",
+      "date": "2026-12-11T20:13:28Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "985703c75fd2fb351388bc99f64d0ba05bbd4dfd",
-      "date": "2026-12-10T14:18:16Z"
+      "sha": "2bfc05ec6c6b58245da7ef60580d161e9b919898",
+      "date": "2026-12-11T09:13:46Z"
      }
     }
    ],
@@ -261,19 +261,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-10T20:47:09+00:00",
+ "generated_at": "2026-12-11T21:54:22+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "555759a20c958a6e8a53c9b9766aae24cb2e9598",
-  "run_id": "48643894386"
+  "commit": "232b83cb788c5b6e8230618128687c14fe7ec2fb",
+  "run_id": "48883827953"
  },
  "ficha": {
-  "id": "sha256:7497b36064d87bb6621c0dcf3dfd17d9a866ecee6d403caf5c3e1d38461d375f",
+  "id": "sha256:d32ff896451bc3569d42f4f7b4546db3d6c00b7cec754d327d71f905c52d645f",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=defesa-civil",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/defesa-civil.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'defesa-civil' (Recife), 2026-12-10, sha256:7497b36064d87bb6…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=defesa-civil",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'defesa-civil' (Recife), 2026-12-10, sha256:7497b36064d87bb6…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=defesa-civil"
+   "en": "5L-TEP Layer 5 record of 'defesa-civil' (Recife), 2026-12-11, sha256:d32ff896451bc356…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=defesa-civil",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'defesa-civil' (Recife), 2026-12-11, sha256:d32ff896451bc356…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=defesa-civil"
   }
  }
 }
