@@ -3255,5 +3255,59 @@
    }
   },
   "integrity_open": 0
+ },
+ {
+  "at": "2026-12-12T20:40:01+00:00",
+  "commit": "f68f795aa66576ff4c0190599356379430674f6e",
+  "run_id": "49023597984",
+  "totals": {
+   "datasets": 222,
+   "complete": 0,
+   "partial": 192,
+   "no_content": 30,
+   "eligible": 0,
+   "bands": {
+    "partial:undetermined": 85,
+    "partial:alert": 107,
+    "none:None": 30
+   }
+  },
+  "coverage": {
+   "L1": {
+    "reached": 192,
+    "valid": 192
+   },
+   "L2": {
+    "reached": 5,
+    "valid": 5
+   },
+   "L3": {
+    "reached": 2,
+    "valid": 2
+   },
+   "L4": {
+    "reached": 222,
+    "valid": 0
+   }
+  },
+  "layers": {
+   "L1": {
+    "status": "ok",
+    "generated_at": "2026-12-07T15:53:53+00:00"
+   },
+   "L2": {
+    "status": "ok",
+    "generated_at": "2026-12-09T18:13:31+00:00"
+   },
+   "L3": {
+    "status": "ok",
+    "generated_at": "2026-12-05T15:00:42+00:00"
+   },
+   "L4": {
+    "status": "ok",
+    "generated_at": "2026-12-12T06:08:23.014884+00:00"
+   }
+  },
+  "integrity_open": 0
  }
 ]
