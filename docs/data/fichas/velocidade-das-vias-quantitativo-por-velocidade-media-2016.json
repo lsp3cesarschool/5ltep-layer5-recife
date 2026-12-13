@@ -1,51 +1,51 @@
 {
  "dataset": {
-  "name": "empresas-da-cidade-do-recife",
-  "title": "Empresas da Cidade do Recife",
-  "id": "3442510c-c85a-4271-bd2d-49cdff392459",
-  "resources": 3,
-  "last_change": "2026-12-08T01:50:35+00:00",
-  "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dados.recife.pe.gov.br/dataset/3442510c-c85a-4271-bd2d-49cdff392459#4fb5a10a9b11",
-  "portal_page": "https://dados.recife.pe.gov.br/dataset/empresas-da-cidade-do-recife"
+  "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2016",
+  "title": "Velocidade das Vias - Quantitativo por Velocidade Média - 2016",
+  "id": "0f28d7b8-bf6e-438a-932f-5da04d477c5d",
+  "resources": 4,
+  "last_change": "2026-12-12T05:45:18+00:00",
+  "last_type": "REMOVED",
+  "entity": "https://dados.recife.pe.gov.br/dataset/0f28d7b8-bf6e-438a-932f-5da04d477c5d#2fd497e05b02",
+  "portal_page": "https://dados.recife.pe.gov.br/dataset/velocidade-das-vias-quantitativo-por-velocidade-media-2016"
  },
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.3,
+  "coverage": 0.5,
   "valid_layers": [
-   "L1"
+   "L1",
+   "L4"
   ],
   "integrity": [],
-  "low": 0.0,
-  "high": 0.7,
-  "band": "alert",
+  "low": 0.35,
+  "high": 0.85,
+  "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3",
-   "L4"
+   "L3"
   ]
  },
  "layers": {
   "L1": {
    "status": "valid",
    "reason": null,
-   "rate": 0.0,
-   "evaluated_at": "2026-12-07T15:38:40+00:00",
+   "rate": 0.5,
+   "evaluated_at": "2026-11-09T16:19:35+00:00",
    "current": false,
    "facts": {
-    "level": 3,
+    "level": 2,
     "tables": 2,
     "verifiable": 2,
-    "conformant": 0
+    "conformant": 1
    },
    "signals": [
     {
-     "key": "L1:empresas-da-cidade-do-recife",
-     "count": 2,
-     "en": "2 of 2 verifiable file(s) do not conform to the declared schema",
-     "pt": "2 de 2 arquivo(s) verificável(is) fora do esquema declarado"
+     "key": "L1:velocidade-das-vias-quantitativo-por-velocidade-media-2016",
+     "count": 1,
+     "en": "1 of 2 verifiable file(s) do not conform to the declared schema",
+     "pt": "1 de 2 arquivo(s) verificável(is) fora do esquema declarado"
     }
    ]
   },
@@ -68,15 +68,15 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-12T05:45:18+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-13T13:12:28+00:00",
+   "current": true,
    "facts": {
-    "observations": 54,
+    "observations": 1,
     "critical_in_window": 0,
-    "entity": "https://dados.recife.pe.gov.br/dataset/3442510c-c85a-4271-bd2d-49cdff392459#4fb5a10a9b11"
+    "entity": "https://dados.recife.pe.gov.br/dataset/0f28d7b8-bf6e-438a-932f-5da04d477c5d#2fd497e05b02"
    },
    "signals": []
   }
@@ -85,56 +85,49 @@
   {
    "layer": "L1",
    "kind": "signal",
-   "key": "L1:empresas-da-cidade-do-recife",
-   "count": 2,
+   "key": "L1:velocidade-das-vias-quantitativo-por-velocidade-media-2016",
+   "count": 1,
    "when": null,
-   "en": "2 of 2 verifiable file(s) do not conform to the declared schema",
-   "pt": "2 de 2 arquivo(s) verificável(is) fora do esquema declarado"
-  },
-  {
-   "layer": "L4",
-   "kind": "simultaneous",
-   "when": "2026-12-03T06:58:56+00:00",
-   "count": 6,
-   "en": "CONTENT_MOD in 6 datasets in the same monitoring cycle (probably one operational event)",
-   "pt": "CONTENT_MOD em 6 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
-  },
-  {
-   "layer": "L4",
-   "kind": "simultaneous",
-   "when": "2026-11-03T23:13:29+00:00",
-   "count": 7,
-   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
-   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
-  },
-  {
-   "layer": "L4",
-   "kind": "simultaneous",
-   "when": "2026-10-03T05:08:54+00:00",
-   "count": 3,
-   "en": "CONTENT_MOD in 3 datasets in the same monitoring cycle (probably one operational event)",
-   "pt": "CONTENT_MOD em 3 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
+   "en": "1 of 2 verifiable file(s) do not conform to the declared schema",
+   "pt": "1 de 2 arquivo(s) verificável(is) fora do esquema declarado"
   }
  ],
  "outcomes": {
   "open": [
    {
-    "key": "L1:empresas-da-cidade-do-recife",
+    "key": "L1:velocidade-das-vias-quantitativo-por-velocidade-media-2016",
     "layer": "L1",
-    "first_reported": "2026-10-13T19:19:31+00:00",
-    "count": 2,
-    "evaluated_at": "2026-10-03T16:17:37+00:00",
-    "status": "changed_signal_persists",
-    "en": "2 of 2 verifiable file(s) do not conform to the declared schema",
-    "pt": "2 de 2 arquivo(s) verificável(is) fora do esquema declarado",
+    "first_reported": "2026-12-13T19:52:25+00:00",
+    "count": 1,
+    "evaluated_at": "2026-11-09T16:19:35+00:00",
+    "status": "reported",
+    "en": "1 of 2 verifiable file(s) do not conform to the declared schema",
+    "pt": "1 de 2 arquivo(s) verificável(is) fora do esquema declarado",
     "digests": {
-     "e080550e-7238-444b-a821-8f5acfd82df2": "192659f6ce23f28370606d05f9ea077283be1fdcf38aaa8df7564036ccbef157",
-     "6d5e72aa-3f4b-4dc3-817c-0e0305cef538": "c9c9234af5d3f456de7284780d75959421df18f446ce82f8211d755c5b36ae94"
-    },
-    "first_change_seen": "2026-11-04T12:57:01+00:00"
+     "f11bc729-a1da-4bde-880f-82f455993fcd": "a57a29dc97eadc996b457f2146aefa38f689eaef86c0b61bb7f4db298517d2f9",
+     "dc1e5a74-c053-4205-8c51-e5d7874b8b4f": "f9e77a743743c6eef571a1f9a1d14e13074e3cc7bdfe5de9b800f3aeadf08438"
+    }
    }
   ],
-  "closed": []
+  "closed": [
+   {
+    "layer": "L1",
+    "first_reported": "2026-10-13T19:19:31+00:00",
+    "count": 1,
+    "evaluated_at": "2026-10-03T17:28:24+00:00",
+    "status": "unchanged",
+    "en": "1 of 2 verifiable file(s) do not conform to the declared schema",
+    "pt": "1 de 2 arquivo(s) verificável(is) fora do esquema declarado",
+    "digests": {
+     "f11bc729-a1da-4bde-880f-82f455993fcd": "a57a29dc97eadc996b457f2146aefa38f689eaef86c0b61bb7f4db298517d2f9",
+     "dc1e5a74-c053-4205-8c51-e5d7874b8b4f": "f9e77a743743c6eef571a1f9a1d14e13074e3cc7bdfe5de9b800f3aeadf08438"
+    },
+    "key": "L1:velocidade-das-vias-quantitativo-por-velocidade-media-2016",
+    "dataset": "velocidade-das-vias-quantitativo-por-velocidade-media-2016",
+    "outcome": "withdrawn_observed",
+    "at": "2026-12-12T20:40:01+00:00"
+   }
+  ]
  },
  "sources": {
   "L1": {
@@ -212,14 +205,14 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-12T06:08:23.014884+00:00",
+   "generated_at": "2026-12-13T13:41:08.719879+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "b84b946499253a677023782ac3ff49320572dc4c",
-      "date": "2026-12-12T06:08:23Z"
+      "sha": "d50ee7f7b34b72d0812dd9101ecfef8695f8b58c",
+      "date": "2026-12-13T13:41:09Z"
      }
     },
     {
@@ -234,8 +227,8 @@
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "b84b946499253a677023782ac3ff49320572dc4c",
-      "date": "2026-12-12T06:08:23Z"
+      "sha": "d50ee7f7b34b72d0812dd9101ecfef8695f8b58c",
+      "date": "2026-12-13T13:41:09Z"
      }
     }
    ],
@@ -287,19 +280,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-12T20:40:01+00:00",
+ "generated_at": "2026-12-13T19:52:25+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "f68f795aa66576ff4c0190599356379430674f6e",
-  "run_id": "49023597984"
+  "commit": "eb2c7bb47b3e5676d698ded899c6946fd9869a9d",
+  "run_id": "49155938164"
  },
  "ficha": {
-  "id": "sha256:a55e7e47149a3c2202090c2644916aedff0379177023c261f76e38dbaf68ca37",
-  "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=empresas-da-cidade-do-recife",
-  "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/empresas-da-cidade-do-recife.json",
+  "id": "sha256:5b767e7c4ea1efa300b94b00cd1aa0eca007923d71711399aa4d0f9b3a43bc46",
+  "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=velocidade-das-vias-quantitativo-por-velocidade-media-2016",
+  "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/velocidade-das-vias-quantitativo-por-velocidade-media-2016.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'empresas-da-cidade-do-recife' (Recife), 2026-12-12, sha256:a55e7e47149a3c22…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=empresas-da-cidade-do-recife",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'empresas-da-cidade-do-recife' (Recife), 2026-12-12, sha256:a55e7e47149a3c22…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=empresas-da-cidade-do-recife"
+   "en": "5L-TEP Layer 5 record of 'velocidade-das-vias-quantitativo-por-velocidade-media-2016' (Recife), 2026-12-13, sha256:5b767e7c4ea1efa3…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=velocidade-das-vias-quantitativo-por-velocidade-media-2016",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'velocidade-das-vias-quantitativo-por-velocidade-media-2016' (Recife), 2026-12-13, sha256:5b767e7c4ea1efa3…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=velocidade-das-vias-quantitativo-por-velocidade-media-2016"
   }
  }
 }

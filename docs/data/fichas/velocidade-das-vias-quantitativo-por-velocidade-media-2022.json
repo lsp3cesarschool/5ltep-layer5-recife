@@ -4,27 +4,27 @@
   "title": "Velocidade das Vias - Quantitativo por Velocidade Média - 2022",
   "id": "e6a6b669-ba47-40d6-adb6-dd2c63547a48",
   "resources": 25,
-  "last_change": null,
-  "last_type": null,
+  "last_change": "2026-12-12T21:58:12+00:00",
+  "last_type": "REMOVED",
   "entity": "https://dados.recife.pe.gov.br/dataset/e6a6b669-ba47-40d6-adb6-dd2c63547a48#6b4ef2a87947",
   "portal_page": "https://dados.recife.pe.gov.br/dataset/velocidade-das-vias-quantitativo-por-velocidade-media-2022"
  },
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.3,
+  "coverage": 0.5,
   "valid_layers": [
-   "L1"
+   "L1",
+   "L4"
   ],
   "integrity": [],
-  "low": 0.13749,
-  "high": 0.83749,
+  "low": 0.33749,
+  "high": 0.8374900000000001,
   "band": "alert",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3",
-   "L4"
+   "L3"
   ]
  },
  "layers": {
@@ -33,7 +33,7 @@
    "reason": null,
    "rate": 0.4583,
    "evaluated_at": "2026-11-09T16:24:13+00:00",
-   "current": true,
+   "current": false,
    "facts": {
     "level": 2,
     "tables": 24,
@@ -68,13 +68,13 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-12T05:45:18+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-13T13:12:28+00:00",
+   "current": true,
    "facts": {
-    "observations": 54,
+    "observations": 1,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/e6a6b669-ba47-40d6-adb6-dd2c63547a48#6b4ef2a87947"
    },
@@ -100,7 +100,7 @@
     "first_reported": "2026-10-13T19:19:31+00:00",
     "count": 13,
     "evaluated_at": "2026-10-03T17:35:48+00:00",
-    "status": "unchanged",
+    "status": "changed_signal_persists",
     "en": "13 of 24 verifiable file(s) do not conform to the declared schema",
     "pt": "13 de 24 arquivo(s) verificável(is) fora do esquema declarado",
     "digests": {
@@ -128,7 +128,8 @@
      "e919534b-6abc-4192-8cbf-aea47845ae06": "a0773825b5bd31ab6a036a70ff6d01f992c1c9ff9773a8dd7f879d958ec6f850",
      "ae5b66e0-7b28-4c4a-b833-c61c84a60776": "4d2969f61451e1b14c1013bc6e35d6873c1041291701d8d975f1268cca084df7",
      "5962267f-2f2c-457b-8aff-67b2f35b9551": "ecaebbc17c10d29f3c255fe2325ed788d0e5adb7d838b6d2c3b10458809f9df5"
-    }
+    },
+    "first_change_seen": "2026-12-13T19:52:25+00:00"
    }
   ],
   "closed": []
@@ -209,14 +210,14 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-12T06:08:23.014884+00:00",
+   "generated_at": "2026-12-13T13:41:08.719879+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "b84b946499253a677023782ac3ff49320572dc4c",
-      "date": "2026-12-12T06:08:23Z"
+      "sha": "d50ee7f7b34b72d0812dd9101ecfef8695f8b58c",
+      "date": "2026-12-13T13:41:09Z"
      }
     },
     {
@@ -231,8 +232,8 @@
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "b84b946499253a677023782ac3ff49320572dc4c",
-      "date": "2026-12-12T06:08:23Z"
+      "sha": "d50ee7f7b34b72d0812dd9101ecfef8695f8b58c",
+      "date": "2026-12-13T13:41:09Z"
      }
     }
    ],
@@ -284,19 +285,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-12T20:40:01+00:00",
+ "generated_at": "2026-12-13T19:52:25+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "f68f795aa66576ff4c0190599356379430674f6e",
-  "run_id": "49023597984"
+  "commit": "eb2c7bb47b3e5676d698ded899c6946fd9869a9d",
+  "run_id": "49155938164"
  },
  "ficha": {
-  "id": "sha256:00f9c2c171b8a65152bd50a3c6b9f6a493f14b00bd7459a85fb9cc3082691197",
+  "id": "sha256:29fcff1b883ff71003bb13d542f3e939123ae7eefb23ffee0c85527b1a35d432",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=velocidade-das-vias-quantitativo-por-velocidade-media-2022",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/velocidade-das-vias-quantitativo-por-velocidade-media-2022.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'velocidade-das-vias-quantitativo-por-velocidade-media-2022' (Recife), 2026-12-12, sha256:00f9c2c171b8a651…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=velocidade-das-vias-quantitativo-por-velocidade-media-2022",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'velocidade-das-vias-quantitativo-por-velocidade-media-2022' (Recife), 2026-12-12, sha256:00f9c2c171b8a651…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=velocidade-das-vias-quantitativo-por-velocidade-media-2022"
+   "en": "5L-TEP Layer 5 record of 'velocidade-das-vias-quantitativo-por-velocidade-media-2022' (Recife), 2026-12-13, sha256:29fcff1b883ff710…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=velocidade-das-vias-quantitativo-por-velocidade-media-2022",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'velocidade-das-vias-quantitativo-por-velocidade-media-2022' (Recife), 2026-12-13, sha256:29fcff1b883ff710…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=velocidade-das-vias-quantitativo-por-velocidade-media-2022"
   }
  }
 }

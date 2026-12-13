@@ -4,27 +4,27 @@
   "title": "Censo Socioassistencial 2024",
   "id": "7343b5c4-36ac-4947-be60-b56fd7228618",
   "resources": 41,
-  "last_change": null,
-  "last_type": null,
+  "last_change": "2026-12-12T21:58:12+00:00",
+  "last_type": "REMOVED",
   "entity": "https://dados.recife.pe.gov.br/dataset/7343b5c4-36ac-4947-be60-b56fd7228618#8a77761f0f69",
   "portal_page": "https://dados.recife.pe.gov.br/dataset/censo-socioassistencial-2024"
  },
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.3,
+  "coverage": 0.5,
   "valid_layers": [
-   "L1"
+   "L1",
+   "L4"
   ],
   "integrity": [],
-  "low": 0.16668,
-  "high": 0.8666799999999999,
+  "low": 0.36668,
+  "high": 0.86668,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3",
-   "L4"
+   "L3"
   ]
  },
  "layers": {
@@ -33,7 +33,7 @@
    "reason": null,
    "rate": 0.5556,
    "evaluated_at": "2026-12-07T15:47:04+00:00",
-   "current": true,
+   "current": false,
    "facts": {
     "level": 1,
     "tables": 19,
@@ -68,13 +68,13 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-12T05:45:18+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-13T13:12:28+00:00",
+   "current": true,
    "facts": {
-    "observations": 54,
+    "observations": 1,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/7343b5c4-36ac-4947-be60-b56fd7228618#8a77761f0f69"
    },
@@ -100,7 +100,7 @@
     "first_reported": "2026-10-13T19:19:31+00:00",
     "count": 8,
     "evaluated_at": "2026-10-03T16:04:42+00:00",
-    "status": "unchanged",
+    "status": "changed_signal_persists",
     "en": "8 of 18 verifiable file(s) do not conform to the declared schema",
     "pt": "8 de 18 arquivo(s) verificável(is) fora do esquema declarado",
     "digests": {
@@ -123,7 +123,8 @@
      "b70532d9-99e8-46b8-b0e7-c070bc195533": "20f6dc4076316d9868a9912abca1eb076eb01d8298ffe96d0e2c046739eeb79d",
      "a8d0af07-ca8c-42c7-8f7f-f3293ddd4157": "65f0f26a66605d5a2887aeeca8ef1bdd61cbfe48d481b234affa87590c63233f",
      "246bc09e-197f-4b94-b005-3134f95a4f75": "036e211103e7aaeefbd4e471809ea93fbdbef34cdabce3c35a5e540bd91ac9e5"
-    }
+    },
+    "first_change_seen": "2026-12-13T19:52:25+00:00"
    }
   ],
   "closed": []
@@ -204,14 +205,14 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-12T06:08:23.014884+00:00",
+   "generated_at": "2026-12-13T13:41:08.719879+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "b84b946499253a677023782ac3ff49320572dc4c",
-      "date": "2026-12-12T06:08:23Z"
+      "sha": "d50ee7f7b34b72d0812dd9101ecfef8695f8b58c",
+      "date": "2026-12-13T13:41:09Z"
      }
     },
     {
@@ -226,8 +227,8 @@
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "b84b946499253a677023782ac3ff49320572dc4c",
-      "date": "2026-12-12T06:08:23Z"
+      "sha": "d50ee7f7b34b72d0812dd9101ecfef8695f8b58c",
+      "date": "2026-12-13T13:41:09Z"
      }
     }
    ],
@@ -279,19 +280,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-12T20:40:01+00:00",
+ "generated_at": "2026-12-13T19:52:25+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "f68f795aa66576ff4c0190599356379430674f6e",
-  "run_id": "49023597984"
+  "commit": "eb2c7bb47b3e5676d698ded899c6946fd9869a9d",
+  "run_id": "49155938164"
  },
  "ficha": {
-  "id": "sha256:328cd22faf741287414cef176cfd07066f08e77acf7460696588608079941ae5",
+  "id": "sha256:2ef50badd07448cfdbf586191dcf47b195158cc95202bd21bd415c71379902c5",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=censo-socioassistencial-2024",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/censo-socioassistencial-2024.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'censo-socioassistencial-2024' (Recife), 2026-12-12, sha256:328cd22faf741287…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=censo-socioassistencial-2024",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'censo-socioassistencial-2024' (Recife), 2026-12-12, sha256:328cd22faf741287…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=censo-socioassistencial-2024"
+   "en": "5L-TEP Layer 5 record of 'censo-socioassistencial-2024' (Recife), 2026-12-13, sha256:2ef50badd07448cf…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=censo-socioassistencial-2024",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'censo-socioassistencial-2024' (Recife), 2026-12-13, sha256:2ef50badd07448cf…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=censo-socioassistencial-2024"
   }
  }
 }

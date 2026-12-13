@@ -4,27 +4,27 @@
   "title": "Serviço de Atendimento Móvel de Urgência - SAMU - 2013",
   "id": "9d58e9ab-6640-442e-b0fc-3429d0f8b2d2",
   "resources": 15,
-  "last_change": null,
-  "last_type": null,
+  "last_change": "2026-12-12T21:58:12+00:00",
+  "last_type": "REMOVED",
   "entity": "https://dados.recife.pe.gov.br/dataset/9d58e9ab-6640-442e-b0fc-3429d0f8b2d2#f1c911e12eb2",
   "portal_page": "https://dados.recife.pe.gov.br/dataset/servico-de-atendimento-movel-de-urgencia-samu-2013"
  },
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.3,
+  "coverage": 0.5,
   "valid_layers": [
-   "L1"
+   "L1",
+   "L4"
   ],
   "integrity": [],
-  "low": 0.21429,
-  "high": 0.9142899999999999,
+  "low": 0.41429000000000005,
+  "high": 0.91429,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3",
-   "L4"
+   "L3"
   ]
  },
  "layers": {
@@ -33,7 +33,7 @@
    "reason": null,
    "rate": 0.7143,
    "evaluated_at": "2026-11-09T16:13:50+00:00",
-   "current": true,
+   "current": false,
    "facts": {
     "level": 3,
     "tables": 7,
@@ -68,13 +68,13 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-12T05:45:18+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-13T13:12:28+00:00",
+   "current": true,
    "facts": {
-    "observations": 54,
+    "observations": 1,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/9d58e9ab-6640-442e-b0fc-3429d0f8b2d2#f1c911e12eb2"
    },
@@ -100,7 +100,7 @@
     "first_reported": "2026-10-13T19:19:31+00:00",
     "count": 2,
     "evaluated_at": "2026-10-03T17:21:48+00:00",
-    "status": "unchanged",
+    "status": "changed_signal_persists",
     "en": "2 of 7 verifiable file(s) do not conform to the declared schema",
     "pt": "2 de 7 arquivo(s) verificável(is) fora do esquema declarado",
     "digests": {
@@ -111,7 +111,8 @@
      "59a71e29-6d4f-4729-8c74-833f4c3d515b": "fd1229471f32ebdcfc4eecc2a7899a18840a5c6b46d049c42fb1b96a4e2a3ba0",
      "111458f4-553b-4248-9f11-0e42cd0475de": "8d4bb43fc81a319baf95d87dd1020315b66172336e911b1312a970acdc964a8b",
      "b8588358-8c3b-4cb1-80fd-533c3c87f691": "c933b4de3e35c6d13db1fc2f1f0514f75832f1e882312f61181114824e1ea0ff"
-    }
+    },
+    "first_change_seen": "2026-12-13T19:52:25+00:00"
    }
   ],
   "closed": []
@@ -192,14 +193,14 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-12T06:08:23.014884+00:00",
+   "generated_at": "2026-12-13T13:41:08.719879+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "b84b946499253a677023782ac3ff49320572dc4c",
-      "date": "2026-12-12T06:08:23Z"
+      "sha": "d50ee7f7b34b72d0812dd9101ecfef8695f8b58c",
+      "date": "2026-12-13T13:41:09Z"
      }
     },
     {
@@ -214,8 +215,8 @@
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "b84b946499253a677023782ac3ff49320572dc4c",
-      "date": "2026-12-12T06:08:23Z"
+      "sha": "d50ee7f7b34b72d0812dd9101ecfef8695f8b58c",
+      "date": "2026-12-13T13:41:09Z"
      }
     }
    ],
@@ -267,19 +268,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-12T20:40:01+00:00",
+ "generated_at": "2026-12-13T19:52:25+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "f68f795aa66576ff4c0190599356379430674f6e",
-  "run_id": "49023597984"
+  "commit": "eb2c7bb47b3e5676d698ded899c6946fd9869a9d",
+  "run_id": "49155938164"
  },
  "ficha": {
-  "id": "sha256:d578d47dca630cbd97c449a5b4bb12391ecaf3c460321ce4d2448f33edf48025",
+  "id": "sha256:e13550b45d49a12c249937bfb72a3d68a1332b1354f7c2c1e5a29de83f989ed8",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=servico-de-atendimento-movel-de-urgencia-samu-2013",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/servico-de-atendimento-movel-de-urgencia-samu-2013.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'servico-de-atendimento-movel-de-urgencia-samu-2013' (Recife), 2026-12-12, sha256:d578d47dca630cbd…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=servico-de-atendimento-movel-de-urgencia-samu-2013",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'servico-de-atendimento-movel-de-urgencia-samu-2013' (Recife), 2026-12-12, sha256:d578d47dca630cbd…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=servico-de-atendimento-movel-de-urgencia-samu-2013"
+   "en": "5L-TEP Layer 5 record of 'servico-de-atendimento-movel-de-urgencia-samu-2013' (Recife), 2026-12-13, sha256:e13550b45d49a12c…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=servico-de-atendimento-movel-de-urgencia-samu-2013",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'servico-de-atendimento-movel-de-urgencia-samu-2013' (Recife), 2026-12-13, sha256:e13550b45d49a12c…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=servico-de-atendimento-movel-de-urgencia-samu-2013"
   }
  }
 }

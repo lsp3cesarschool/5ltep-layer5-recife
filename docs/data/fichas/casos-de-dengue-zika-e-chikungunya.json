@@ -4,27 +4,27 @@
   "title": "Casos de Dengue, Zika e Chikungunya",
   "id": "3c990c15-29ad-46e5-8fd2-1b83289bb9f5",
   "resources": 49,
-  "last_change": null,
-  "last_type": null,
+  "last_change": "2026-12-12T21:58:12+00:00",
+  "last_type": "REMOVED",
   "entity": "https://dados.recife.pe.gov.br/dataset/3c990c15-29ad-46e5-8fd2-1b83289bb9f5#3eb8418a72fa",
   "portal_page": "https://dados.recife.pe.gov.br/dataset/casos-de-dengue-zika-e-chikungunya"
  },
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.6,
+  "coverage": 0.8,
   "valid_layers": [
    "L1",
-   "L2"
+   "L2",
+   "L4"
   ],
   "integrity": [],
-  "low": 0.315,
+  "low": 0.515,
   "high": 0.7150000000000001,
   "band": "alert",
   "eligible": false,
   "missing_layers": [
-   "L3",
-   "L4"
+   "L3"
   ]
  },
  "layers": {
@@ -33,7 +33,7 @@
    "reason": null,
    "rate": 0.05,
    "evaluated_at": "2026-12-07T15:41:34+00:00",
-   "current": true,
+   "current": false,
    "facts": {
     "level": 2,
     "tables": 40,
@@ -54,7 +54,7 @@
    "reason": null,
    "rate": 1.0,
    "evaluated_at": "2026-12-09T18:13:29+00:00",
-   "current": true,
+   "current": false,
    "facts": {
     "rules": [
      "dengue-birth-after-notification",
@@ -76,13 +76,13 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-12T05:45:18+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-13T13:12:28+00:00",
+   "current": true,
    "facts": {
-    "observations": 54,
+    "observations": 1,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/3c990c15-29ad-46e5-8fd2-1b83289bb9f5#3eb8418a72fa"
    },
@@ -108,7 +108,7 @@
     "first_reported": "2026-10-13T19:19:31+00:00",
     "count": 38,
     "evaluated_at": "2026-10-03T15:52:11+00:00",
-    "status": "unchanged",
+    "status": "changed_signal_persists",
     "en": "38 of 40 verifiable file(s) do not conform to the declared schema",
     "pt": "38 de 40 arquivo(s) verificável(is) fora do esquema declarado",
     "digests": {
@@ -152,7 +152,8 @@
      "e23ef98a-7361-47de-8419-fc3b35e60a5e": "448b7435ac3a2ae7e7f625ddaa446962e2027403c1a50e406c278fc0c001fa67",
      "66acaf24-e9bd-4096-bd5c-2a9fa53b4057": "38ec411e1f935ca5c9ae9d77aaad3e57abcdc1335655fa4d775ec9c808d5f34f",
      "36b3cc67-8b06-4297-b7e4-db5a1abefaa6": "0df13da4c1848aac2548bae2823522c9a78a1810150bc5ec6e13c3f9c095cf05"
-    }
+    },
+    "first_change_seen": "2026-12-13T19:52:25+00:00"
    }
   ],
   "closed": []
@@ -233,14 +234,14 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-12T06:08:23.014884+00:00",
+   "generated_at": "2026-12-13T13:41:08.719879+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "b84b946499253a677023782ac3ff49320572dc4c",
-      "date": "2026-12-12T06:08:23Z"
+      "sha": "d50ee7f7b34b72d0812dd9101ecfef8695f8b58c",
+      "date": "2026-12-13T13:41:09Z"
      }
     },
     {
@@ -255,8 +256,8 @@
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "b84b946499253a677023782ac3ff49320572dc4c",
-      "date": "2026-12-12T06:08:23Z"
+      "sha": "d50ee7f7b34b72d0812dd9101ecfef8695f8b58c",
+      "date": "2026-12-13T13:41:09Z"
      }
     }
    ],
@@ -308,19 +309,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-12T20:40:01+00:00",
+ "generated_at": "2026-12-13T19:52:25+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "f68f795aa66576ff4c0190599356379430674f6e",
-  "run_id": "49023597984"
+  "commit": "eb2c7bb47b3e5676d698ded899c6946fd9869a9d",
+  "run_id": "49155938164"
  },
  "ficha": {
-  "id": "sha256:271c02ce587c885ab4ebb8bbf0e5a76a224b4d8e75a6d2280b2f9e4617b2f0ab",
+  "id": "sha256:a3e5494058701cb041fcd2d892f334c45f075c5f2f3b56c66c1de306d147c329",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=casos-de-dengue-zika-e-chikungunya",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/casos-de-dengue-zika-e-chikungunya.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'casos-de-dengue-zika-e-chikungunya' (Recife), 2026-12-12, sha256:271c02ce587c885a…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=casos-de-dengue-zika-e-chikungunya",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'casos-de-dengue-zika-e-chikungunya' (Recife), 2026-12-12, sha256:271c02ce587c885a…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=casos-de-dengue-zika-e-chikungunya"
+   "en": "5L-TEP Layer 5 record of 'casos-de-dengue-zika-e-chikungunya' (Recife), 2026-12-13, sha256:a3e5494058701cb0…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=casos-de-dengue-zika-e-chikungunya",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'casos-de-dengue-zika-e-chikungunya' (Recife), 2026-12-13, sha256:a3e5494058701cb0…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=casos-de-dengue-zika-e-chikungunya"
   }
  }
 }

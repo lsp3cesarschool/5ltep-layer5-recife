@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.3,
+  "coverage": 0.5,
   "valid_layers": [
-   "L1"
+   "L1",
+   "L4"
   ],
   "integrity": [],
-  "low": 0.3,
+  "low": 0.5,
   "high": 1.0,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3",
-   "L4"
+   "L3"
   ]
  },
  "layers": {
@@ -61,13 +61,13 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
+   "status": "valid",
+   "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-12T05:45:18+00:00",
-   "current": null,
+   "evaluated_at": "2026-12-13T13:12:28+00:00",
+   "current": true,
    "facts": {
-    "observations": 54,
+    "observations": 53,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/c8ed8006-f623-4946-8ec4-b39fec21a0ba#ca70636f92b0"
    },
@@ -155,14 +155,14 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-12T06:08:23.014884+00:00",
+   "generated_at": "2026-12-13T13:41:08.719879+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "b84b946499253a677023782ac3ff49320572dc4c",
-      "date": "2026-12-12T06:08:23Z"
+      "sha": "d50ee7f7b34b72d0812dd9101ecfef8695f8b58c",
+      "date": "2026-12-13T13:41:09Z"
      }
     },
     {
@@ -177,8 +177,8 @@
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "b84b946499253a677023782ac3ff49320572dc4c",
-      "date": "2026-12-12T06:08:23Z"
+      "sha": "d50ee7f7b34b72d0812dd9101ecfef8695f8b58c",
+      "date": "2026-12-13T13:41:09Z"
      }
     }
    ],
@@ -230,19 +230,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-12T20:40:01+00:00",
+ "generated_at": "2026-12-13T19:52:25+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "f68f795aa66576ff4c0190599356379430674f6e",
-  "run_id": "49023597984"
+  "commit": "eb2c7bb47b3e5676d698ded899c6946fd9869a9d",
+  "run_id": "49155938164"
  },
  "ficha": {
-  "id": "sha256:7e61dbeb16080db578456fe70d0c675e3004ffdeaa357a2880249af1bfcad512",
+  "id": "sha256:05bd09e8d926c5073a740e4628acec129c9c7bd2358c4f09dd186994f46b7d8f",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=equipamentos-culturais",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/equipamentos-culturais.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'equipamentos-culturais' (Recife), 2026-12-12, sha256:7e61dbeb16080db5…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=equipamentos-culturais",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'equipamentos-culturais' (Recife), 2026-12-12, sha256:7e61dbeb16080db5…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=equipamentos-culturais"
+   "en": "5L-TEP Layer 5 record of 'equipamentos-culturais' (Recife), 2026-12-13, sha256:05bd09e8d926c507…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=equipamentos-culturais",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'equipamentos-culturais' (Recife), 2026-12-13, sha256:05bd09e8d926c507…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=equipamentos-culturais"
   }
  }
 }
