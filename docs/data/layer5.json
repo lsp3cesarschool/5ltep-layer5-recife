@@ -1,11 +1,11 @@
 {
  "layer": 5,
  "run": {
-  "generated_at": "2026-12-13T19:52:25+00:00",
+  "generated_at": "2026-12-14T22:24:45+00:00",
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
   "version": "0.1.0",
-  "commit": "eb2c7bb47b3e5676d698ded899c6946fd9869a9d",
-  "run_id": "49155938164"
+  "commit": "b85ab22a8ba4fc58d800bf668dfca9d6cbc98e80",
+  "run_id": "49408170135"
  },
  "portal": {
   "portal_url": "https://dados.recife.pe.gov.br",
@@ -59,7 +59,7 @@
    "reason": null,
    "detail": null,
    "generated_at": "2026-12-07T15:53:53+00:00",
-   "age_days": 6.17,
+   "age_days": 7.27,
    "validity_days": 14.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer1-recife",
@@ -102,7 +102,7 @@
    "reason": null,
    "detail": null,
    "generated_at": "2026-12-09T18:13:31+00:00",
-   "age_days": 4.07,
+   "age_days": 5.17,
    "validity_days": 14.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer2-recife",
@@ -132,7 +132,7 @@
    "reason": null,
    "detail": null,
    "generated_at": "2026-12-05T15:00:42+00:00",
-   "age_days": 8.2,
+   "age_days": 9.31,
    "validity_days": 62.0,
    "expired": false,
    "repository": "lsp3cesarschool/5ltep-layer3-recife",
@@ -171,10 +171,10 @@
    "status": "ok",
    "reason": null,
    "detail": null,
-   "generated_at": "2026-12-13T13:41:08.719879+00:00",
-   "age_days": 0.26,
+   "generated_at": "2026-12-14T07:42:37.593242+00:00",
+   "age_days": 0.61,
    "validity_days": 0.5,
-   "expired": false,
+   "expired": true,
    "repository": "lsp3cesarschool/5ltep-layer4-recife",
    "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer4-recife/",
    "workflow": "https://github.com/lsp3cesarschool/5ltep-layer4-recife/actions/workflows/monitor.yml",
@@ -183,8 +183,8 @@
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "d50ee7f7b34b72d0812dd9101ecfef8695f8b58c",
-      "date": "2026-12-13T13:41:09Z"
+      "sha": "7e3cb299855f4499998b26780a7d7d39ea2f1296",
+      "date": "2026-12-14T07:42:38Z"
      }
     },
     {
@@ -236,9 +236,8 @@
   "eligible": 0,
   "bands": {
    "partial:undetermined": 66,
-   "partial:alert": 72,
-   "none:None": 20,
-   "partial:critical": 2
+   "partial:alert": 74,
+   "none:None": 20
   }
  },
  "coverage": {
@@ -256,28 +255,24 @@
   },
   "L4": {
    "reached": 160,
-   "valid": 160
+   "valid": 0
   }
  },
  "combinations": [
   {
    "layers": [
-    "L1",
-    "L4"
+    "L1"
    ],
    "datasets": 137
   },
   {
-   "layers": [
-    "L4"
-   ],
+   "layers": [],
    "datasets": 20
   },
   {
    "layers": [
     "L1",
-    "L2",
-    "L4"
+    "L2"
    ],
    "datasets": 3
   }
@@ -431,11 +426,11 @@
   "open_by_status": {
    "unchanged": 60,
    "changed_signal_persists": 37,
-   "not_reassessed": 1,
-   "reported": 1
+   "not_reassessed": 2,
+   "reported": 0
   },
   "median_days_to_first_change": 1.0,
-  "rounds_observed": 62
+  "rounds_observed": 63
  },
  "datasets": [
   {
@@ -466,34 +461,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:69f13da0dfc7d86d4097a6edf58ca3c9cc737644b6dc5744c31eb1e88ad3eeff"
+   "ficha_id": "sha256:b9fca623ca5ef1bd31a248e0ba77c0adcad44f94cd6a26a39793a5a23089967a"
   },
   {
    "name": "acidentes-de-transito-c-vitimas-2016",
@@ -523,28 +518,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -552,7 +547,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:77fb7f6c909d3fbb082cc6bb040bd9f2c9370c45a70e54bb7ae3c9a61b68436f"
+   "ficha_id": "sha256:bb93d0fdc01139835a7a4813e05b72e4305d7e452054e496d64ebfd09939a23c"
   },
   {
    "name": "acidentes-de-transito-com-vitimas-2014",
@@ -582,26 +577,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:9cbf0571061ff0167dedcf9a50eb781af271834758c83b143a351b1ded9eb2f4"
+   "ficha_id": "sha256:cc5e4b964e87f4a519081d9aaadeb88e8f80aa403699a9d8a5967e9aa2e1eb13"
   },
   {
    "name": "acidentes-de-transito-com-vitimas-2015",
@@ -631,28 +624,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.40001,
+    "low": 0.20001,
     "high": 0.90001,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -660,7 +653,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:b03593d71b1a175cba8f842dcdb6eda23471ff82344f4a7df079a194cf87a8c7"
+   "ficha_id": "sha256:79e917125d4e7c8b1c4bd2b5a1a27c05521aabae15d5ef191f0cda925f55ac0e"
   },
   {
    "name": "acoes-e-programas-para-emprego-e-renda",
@@ -690,34 +683,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:24ac4be70e1e128b2f174f0870d147c1b6810bc7649dc04eeb9deb32047e7d22"
+   "ficha_id": "sha256:48f44955cb00822d57e1ee1f34c2a702b45c3336b231e3b1fac82287b1dac506"
   },
   {
    "name": "agremiacoes-carnavalescas",
@@ -747,28 +740,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -776,7 +769,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:587f8942b3766c249bc3ba90ff39e8332694a66100f3e1a776b48c98e5a65ece"
+   "ficha_id": "sha256:6c33be81c28e8d7aab3b0fa17efb5233ca32dd70649486f8ba69782a58fa5f28"
   },
   {
    "name": "ambulatorios",
@@ -806,28 +799,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -835,7 +828,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:b7ac6a910bc101a08f14347e20ebd0585f6dc43b24ef9a47605d016619b30c32"
+   "ficha_id": "sha256:91b37e9262274a3815e8feb9b4db14321b5ee8c032d94611f8baf0f4c760abc4"
   },
   {
    "name": "amostra-de-fluxo-de-veiculos-a-cada-15-minutos",
@@ -865,28 +858,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -894,7 +887,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:d388fc23989e918dd218035eaa41823d76c066bef810801f7bee0bd3715d1e1f"
+   "ficha_id": "sha256:4ec265010542a99a91bcf688ae22cc498b43b3dae9184366f867cc95ac02e48a"
   },
   {
    "name": "arvores-tombadas",
@@ -924,28 +917,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -953,7 +946,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:5c1cc86cab8eff6d6acee8727dee48457a653d08038e8965966dc76efdeecfe4"
+   "ficha_id": "sha256:cf630a58e69a2ad695549e74500b2f6a55ce899472da811809a736fb1411f11e"
   },
   {
    "name": "atendimentos_cultura",
@@ -983,34 +976,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:b3b976e42c7cd60dc91c9857d231fb69f6ee7e6f642c5e9dc2753ca7ffc21093"
+   "ficha_id": "sha256:0d05bfc4d2b724685f170bf8689a467d6303a307842c6493f4ac2c5fe4537275"
   },
   {
    "name": "atendimentos_turismo",
@@ -1040,26 +1033,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:8a3ff25899f1d78d7f47269006c9e9665a60f0d8bccc5ed2621a62dd211b3848"
+   "ficha_id": "sha256:018dbfa1eddfe011c348a6e8edb3da9d1d7a9d11784c13e2ec8c55cf0782be2c"
   },
   {
    "name": "bares-e-restaurantes",
@@ -1089,34 +1080,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:7460f1aa67178dbf132d15d3ea808a290ccda2efe13000dea3fd268c9001f240"
+   "ficha_id": "sha256:375aeaebe66b4e5dace1790631ce605316ab73a5314f310856babc39c651c7b7"
   },
   {
    "name": "bens-moveis",
@@ -1146,26 +1137,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:b7ea1d9e5d323d9032d1bdff0b53e890e34e46de94683dc5c04183489c212d0c"
+   "ficha_id": "sha256:44620c895d089ed0de1f821e3bf181919297ff4e25315ef67c67955b22cfc96b"
   },
   {
    "name": "cadastro-unico-para-programas-sociais",
@@ -1195,26 +1184,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:f0f441c9788eefeb2acc12fc0bbb79566f061c5cc6e04543323b2829421c8f17"
+   "ficha_id": "sha256:ace9969498f8d9c080be6250cfe55d8ab3adc19344cc0b71ec246ab314162b31"
   },
   {
    "name": "calcadas",
@@ -1244,26 +1231,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:b2163cb69a4d875a06f20a4f4f2c56679060aaa17e5390ace917f10490d314b5"
+   "ficha_id": "sha256:a2b312ec2a2a911fb8c122be036b9e63aa6fd5ab2fd4d818ad988c3edf8a83b9"
   },
   {
    "name": "calcadas-dos-corredores-de-transporte-metropolitano",
@@ -1293,34 +1278,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:a22e8a9ee4bc958d0ba8cb65e2057e3f572bd88a26341b30799b4c7808a85447"
+   "ficha_id": "sha256:fd567bc172d69496417e56b4620d7a55269ae2bf0b1846701a8655739a7886eb"
   },
   {
    "name": "calcadas-recuperadas-da-cidade-do-recife",
@@ -1350,34 +1335,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:76109a8b965295cc56ab8d30f89d9a0f51fc6c2e5e57d91f066354560ed80a4f"
+   "ficha_id": "sha256:66ec8c4f8d71804ba0e8342d366ccd11feb9212c79a0998e49fcfb0d60e9394e"
   },
   {
    "name": "calendario-de-vacinacao",
@@ -1407,28 +1392,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.26,
+    "low": 0.06,
     "high": 0.76,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -1436,7 +1421,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:d6a69a1d1df76c4e44ebc39f6d0634edbdc8852c5af4b8e289d05c989d98ea61"
+   "ficha_id": "sha256:62967d65856aa5b454748aa7e8a6cc401e0c7667924b2594cb133aade6058eeb"
   },
   {
    "name": "campanha-de-vacinacao-covid-19",
@@ -1466,28 +1451,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -1495,7 +1480,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:d1ede09ae761a9511975d30a0837740cdae1c929a0d824f40e42ebb878cf310d"
+   "ficha_id": "sha256:de59d2c4a5ec79c7312cec7c29c1f72e8022594ff9dc368725fd62f000122a72"
   },
   {
    "name": "canais-de-atendimento",
@@ -1525,28 +1510,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -1554,7 +1539,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:d1272a816d6ac94ea3e6757edceeda0595466c52b7c30494e958db3459720d6c"
+   "ficha_id": "sha256:a7e0d79d55630f116b1cc2af5e1f336ec031b990c74718ec234b84f107030a15"
   },
   {
    "name": "casos-de-dengue-zika-e-chikungunya",
@@ -1584,28 +1569,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.8,
+    "coverage": 0.6,
     "valid_layers": [
      "L1",
-     "L2",
-     "L4"
+     "L2"
     ],
-    "low": 0.515,
+    "low": 0.315,
     "high": 0.7150000000000001,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -1613,7 +1598,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:a3e5494058701cb041fcd2d892f334c45f075c5f2f3b56c66c1de306d147c329"
+   "ficha_id": "sha256:33db6274c1109833aa40115cbc5e4ccc9f56f521bfbf71a5aab800ba140cb653"
   },
   {
    "name": "casos-graves-covid-19",
@@ -1643,34 +1628,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:61c981e0e777d62293bdd3a5991b9e8345f681f46e9a4ac853d42b72b148f92d"
+   "ficha_id": "sha256:5c28ed72dc217e483ae6c43d60e12b6bd0dc936976b63155817ecfdd11e793b7"
   },
   {
    "name": "casos-leves-covid-19",
@@ -1700,34 +1685,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:73730a8ca0a93f1d87b3ae28a3f361c08cc8654487a7dcd0694a2431f264f12e"
+   "ficha_id": "sha256:450dc4107780491daaa5e897eb230fccb709ec2e246a03c8e3c4a3e607deb7a6"
   },
   {
    "name": "cemiterios",
@@ -1757,34 +1742,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:2ba09748ae5079ac1de04493f09b2234de3da0f016efb5dad13fd0bba8e4b83d"
+   "ficha_id": "sha256:cc893e0ebcba65a5121277ba3f46a59e9fbdc04ee9868a0b7be73c5c615881fa"
   },
   {
    "name": "censo-escolar-2009",
@@ -1814,28 +1799,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.26,
+    "low": 0.06,
     "high": 0.76,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -1843,7 +1828,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:67c7287e8e823ff164c5c8c0af58bce21a63649b581cb8455bbf456c7a7d328c"
+   "ficha_id": "sha256:407ca439a8c61fc1938ceef3d9af7ea5fda4d1ae439d5723cf7ded3c62123868"
   },
   {
    "name": "censo-escolar-2010",
@@ -1873,28 +1858,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.26,
+    "low": 0.06,
     "high": 0.76,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -1902,7 +1887,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:91b6dd539733fc70ecdb24e9bacafd097a4a3a251d2f68d9d8fd6605483b41f2"
+   "ficha_id": "sha256:cf0bc1d41ebc6f3c420c87aa150fd2568971c5dc28b4f98c1423516cbb0bb22d"
   },
   {
    "name": "censo-escolar-2011",
@@ -1932,28 +1917,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.26,
+    "low": 0.06,
     "high": 0.76,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -1961,7 +1946,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:75d4b3e1061c75e718d0d83d42a3934162f1b73c500e2bd27d45ed089f983330"
+   "ficha_id": "sha256:67a776ebd4ec3e65bfd4a0e8cc4e7f8813e084e7951f9144a995c820326fc88d"
   },
   {
    "name": "censo-escolar-2012",
@@ -1991,28 +1976,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.26,
+    "low": 0.06,
     "high": 0.76,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2020,7 +2005,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:51119d7d264da4e40786c2a96b4d6e2df0c4e1dc254fb75377b99c938dfc9ab8"
+   "ficha_id": "sha256:fc28781b14c16dfd6bfb74f5574c5ba9ecbb1b4a6c64a82552c94925a9e15f40"
   },
   {
    "name": "censo-escolar-2015",
@@ -2050,28 +2035,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.22727,
+    "low": 0.02727,
     "high": 0.72727,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2079,7 +2064,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:7b283ddadc846f332327ace8d92e018e1d6a7475d5e8e89dc7806d2fb58d893e"
+   "ficha_id": "sha256:4cc58ef9bb073ef388e6615fcf0feb36fa0e5157dd6ea9ddbabddb923f68af27"
   },
   {
    "name": "censo-escolar-2016",
@@ -2109,34 +2094,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:198a3ab8019f103b1dba62998604ba93971c0670e52e610ab7b89a814b87ca13"
+   "ficha_id": "sha256:fc2161aecc33053b02dcde4c1503c6402264cd3428d3d8b814bdbda3db17dd32"
   },
   {
    "name": "censo-escolar-2018",
@@ -2166,28 +2151,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.425,
-    "high": 0.925,
+    "low": 0.22499999999999998,
+    "high": 0.9249999999999999,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2195,7 +2180,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:b54f3e4c39a0baa58b4d5c2f3988fdf3a4d0cb168f91ca28635bd74bfa49c48f"
+   "ficha_id": "sha256:3ca06408f1db831dbb21fd66a1eeb6088fd32185cac16244433631afc32e7d4c"
   },
   {
    "name": "censo-escolar-2019",
@@ -2225,28 +2210,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2254,7 +2239,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:8b7c69c082f56d704c4daa31676eebf6e80937e7a65143958023148b8ba274a9"
+   "ficha_id": "sha256:a23aa2fd0855fe20f83097c0d84dbbf884d8cd7cd946112b53b01120923a033f"
   },
   {
    "name": "censo-escolar-2020",
@@ -2284,28 +2269,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.32858,
+    "low": 0.12858,
     "high": 0.82858,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2313,7 +2298,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:3a51a521323e47b48d29e0116d2ed34572729e5485600bd8ee90e53aa6f8e85a"
+   "ficha_id": "sha256:6326e6966af1e086de7f1d26d263e10ec8cb7e828bf38fa734d61dca3ff1fcca"
   },
   {
    "name": "censo-socioassistencial-2024",
@@ -2343,28 +2328,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.36668,
-    "high": 0.86668,
+    "low": 0.16668,
+    "high": 0.8666799999999999,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2372,7 +2357,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:2ef50badd07448cfdbf586191dcf47b195158cc95202bd21bd415c71379902c5"
+   "ficha_id": "sha256:970d385b1350463ba1921b3d368f31e0e5a3eb6f4e92677df2b80745f27b039f"
   },
   {
    "name": "central-de-atendimento-de-servicos-da-emlurb-156",
@@ -2402,28 +2387,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2431,7 +2416,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:b88db3959f1e4994125809229bb5d34fd21cf22600749af0fc35ead08b104d53"
+   "ficha_id": "sha256:a79d25917afe4fecbc9a3ced80d6fa40fdccc90ea9ba3caee2e1bd39231e7595"
   },
   {
    "name": "centro-comunitario-da-paz-compaz",
@@ -2461,34 +2446,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:8d554458d75d3fa29e76c8350a364b4d7b6139e44023f44efeca97cc40aa3faa"
+   "ficha_id": "sha256:ad4a16d36ce9ef9896ae36cb8a79d42f9eb35ed6a1025b6287e9deecdb33ee14"
   },
   {
    "name": "centros-de-especialidades-odontologicas",
@@ -2518,28 +2503,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2547,7 +2532,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:bf1c8ef7038537cb7a1ae4fec1034c1934123d313b0a77417384602cc7fbdab8"
+   "ficha_id": "sha256:e6ceed50707e874c598ab12a84d4f9a2db668aebb91c0859a97e09ce730b81a3"
   },
   {
    "name": "ciclovias-ciclofaixas-estacoes-de-aluguel-de-bikes-e-rotas",
@@ -2577,28 +2562,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2606,7 +2591,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:083514f4eddd44151b14889ee682058feb72c4c807db64765ec0db266ad5e9fc"
+   "ficha_id": "sha256:8b843291493543c40b6d4c6bb774d47a257e2371ac7d3e8c165e4016ea7eddda"
   },
   {
    "name": "conecta-recife",
@@ -2636,28 +2621,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.425,
-    "high": 0.925,
+    "low": 0.22499999999999998,
+    "high": 0.9249999999999999,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2666,7 +2651,7 @@
     "scope",
     "signal"
    ],
-   "ficha_id": "sha256:402c0ca55f5b3e28d85ec7d10e35f41d29d21432ca6f922aced2ca76e3cb84c7"
+   "ficha_id": "sha256:8c157b6c7fb9fcb2a689727bc143b61e247df2d0fe4b4d9b7f417dc0df348c8d"
   },
   {
    "name": "conjuntos-habitacionais",
@@ -2696,34 +2681,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:6800f23dfaadb1e7d475630a306ea1550952cf1dd3915b20295639bef08c8065"
+   "ficha_id": "sha256:d8a9b3e5fa4f2c5349b7d50ba00802f539ba61c4366c07f37930f7c8eff708b7"
   },
   {
    "name": "consultas-e-procedimentos-de-saude",
@@ -2753,34 +2738,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:d16340a660de62ee42a859c317806f18ebb2dc843727996c85393230a873222f"
+   "ficha_id": "sha256:86219b2817fbf1ec58664e1e70dac4194f3887dfacd559bf38c5c51476655b1f"
   },
   {
    "name": "consultorio-na-rua",
@@ -2810,28 +2795,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2839,7 +2824,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:a52283dba9a139b722f1b1c1efe214494b0899438b7b173457c1f0642affce27"
+   "ficha_id": "sha256:547b1928288334b093786375d9ec8f7821f15983e6bf6dfdfec43bc12677e7d2"
   },
   {
    "name": "contratos",
@@ -2869,28 +2854,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.8,
+    "coverage": 0.6,
     "valid_layers": [
      "L1",
-     "L2",
-     "L4"
+     "L2"
     ],
-    "low": 0.5995739614109135,
-    "high": 0.7995739614109134,
+    "low": 0.3995739614109135,
+    "high": 0.7995739614109135,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2898,7 +2883,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:5c8f095a8bd0423dae912678ef36b0e07f38e5d6e1e50015046a249e79cb4f24"
+   "ficha_id": "sha256:cadadaa734c4e2c1148bf88a3c09c0c0c9c86aba8a6501e660a6bf9dfab15799"
   },
   {
    "name": "contratos-de-gestao",
@@ -2928,28 +2913,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -2957,7 +2942,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:77f312dcd62ce7a59cb748bc1119a32df19f499bb5e3dc6585c8d8d9dcf75b02"
+   "ficha_id": "sha256:a28e4c92a3054b26f4fffde341c52eb084d2eb5f945f286901884885a43bdf67"
   },
   {
    "name": "conviva-feiras-e-mercados",
@@ -2987,28 +2972,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.35,
+    "low": 0.15,
     "high": 0.85,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -3016,7 +3001,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:16ca86a306073be0b5ef8727e077eb5c241c345acb7c5ab1d4b980546f9289f7"
+   "ficha_id": "sha256:5784be1b56f33a6e0179cbea30704c46b323834224a9942b12461835cf3710f7"
   },
   {
    "name": "cuidados-integra",
@@ -3046,28 +3031,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -3075,7 +3060,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:9830e66eb59ced2fcb2ca75b448591d0c200878404e81f388f99c24ae460013b"
+   "ficha_id": "sha256:709b8963b60f817e69bfe5cde6518b02985b910a9e5ece774bb6bed2bcfc9da5"
   },
   {
    "name": "defesa-civil",
@@ -3105,28 +3090,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -3134,7 +3119,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:0aef6128c830e65bae794a5338a6bdcf9c7b684cc40b94fa64b864b6f8346b29"
+   "ficha_id": "sha256:e3922a366af4323210fbd9928e81b01a1c897f4850cb3473404facaf5cf6ce38"
   },
   {
    "name": "demanda-na-educacao-infantil-0-a-3-anos-e-de-jovens-e-adultos-eja",
@@ -3164,34 +3149,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:fe9bc679a018e20a0ffba02fe8bf337ae029239569b4ec5a283b59c6ff173da6"
+   "ficha_id": "sha256:01b58337d4f022e6d831ff4e1ef663c93baf53653b66591f4fb878f40da692e4"
   },
   {
    "name": "demandas-dos-cidadaos-e-servicos-dados-vivos-recife",
@@ -3221,28 +3206,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -3250,7 +3235,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:1c374363d9c6ad468c3299e68fa1b640981bcbbbcfa9e3ff3b3f92ca67ec3292"
+   "ficha_id": "sha256:7b4d5c440f6e0850f7e48a9f10b9d6a88be5f2bff89cfb166fc7848da3875b65"
   },
   {
    "name": "despesas-orcamentarias",
@@ -3280,28 +3265,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.25001,
-    "high": 0.7500100000000001,
+    "low": 0.05000999999999999,
+    "high": 0.75001,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -3309,7 +3294,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:a349d2fa7653a295622cdd7e0be0f7035c5a022fe9ba205689472c2c73cfd49c"
+   "ficha_id": "sha256:9eb3b363337a4f999e2ef6e63441808c1f9496cf235ca921390deed83000b901"
   },
   {
    "name": "diario-oficial",
@@ -3339,28 +3324,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
-     "rate": 0.9056603773584906,
-     "reason": null,
+     "status": "expired",
+     "rate": 0.9019607843137255,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.18113207547169813,
-    "high": 0.6811320754716981,
-    "band": "critical",
+    "low": 0.0,
+    "high": 0.7,
+    "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -3370,7 +3355,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:307da9a37b3fb1442f0d74ff1fdb3e81c023b5010c9b19aa7f336351f42354c6"
+   "ficha_id": "sha256:c3cec4f9473306fbcb2da93c4b26d6c26abc4f5711fdde565d33351b8c4ce524"
   },
   {
    "name": "efetivo",
@@ -3400,34 +3385,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:58e127c1eb78c73407b857a0e5968bc5df769b1c38b310b566a0009cceb033b0"
+   "ficha_id": "sha256:5420f07b5bb815959137124b46a4c9e621905d2cba67ba2b5c76776bb91784bf"
   },
   {
    "name": "efetivo-da-defesa-civil",
@@ -3457,34 +3442,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:b075d2dad42d89020dc1c4868e35c4eed8a9426ec9c64591fe2fcaa89590ab5e"
+   "ficha_id": "sha256:fae96f9b0c8bdf40a72b84cd2da8931512ddfa16a76bc06decd1ef2a5bedf53f"
   },
   {
    "name": "eleicao-do-conselho-tutelar-2023",
@@ -3514,34 +3499,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:afdfa28a89efe365171977b3cb35e7149b8a8b9df71fd055dd11cc83b1b4c48e"
+   "ficha_id": "sha256:950834595942efcd73792e904aff148e23204721ea3434be4eeb0fd2fda0b7e3"
   },
   {
    "name": "equipamentos-culturais",
@@ -3571,34 +3556,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:05bd09e8d926c5073a740e4628acec129c9c7bd2358c4f09dd186994f46b7d8f"
+   "ficha_id": "sha256:0615f37e48df31e56762847a26fab7179f2d0f403459824a39a5509596db7c0f"
   },
   {
    "name": "equipamentos-de-monitoramento-e-fiscalizacao-de-transito",
@@ -3628,28 +3613,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.35,
+    "low": 0.15,
     "high": 0.85,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -3657,7 +3642,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:8844b3252077511e6dd67656ca0460ee48e6c567af5a46d5589ea950aaf0b057"
+   "ficha_id": "sha256:2cc7cfe4767c36663f2872040e3ff306269f4db1a4c246cd941ba1206019a6f5"
   },
   {
    "name": "equipamentos-esportivos",
@@ -3687,28 +3672,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -3716,7 +3701,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:48e7f0af5942ea9ddd390751da9ce11b60bcaa7a943f2ee36774d7399adc56e0"
+   "ficha_id": "sha256:6febf0dbbc11ee61fef81b270ba3ca245fca78a7c4be6494242a2510f52087c1"
   },
   {
    "name": "especies-de-aves-presentes-no-recife",
@@ -3746,26 +3731,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:8a15d361837447f2c253695f9fb6fd193acc80b74c0fc3e61ca4bed7d16e09d7"
+   "ficha_id": "sha256:978204b9e7f091dba3ff64d911ff47bb542413bd2242ea349d8dc05ac4a359c5"
   },
   {
    "name": "estacoes-de-reparo-de-bike-projeto-salva-bike",
@@ -3795,28 +3778,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -3824,7 +3807,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:5a35b285e11fb18932ea25c2deb94e1a563aa2b729aa1ef751c5854119a889b1"
+   "ficha_id": "sha256:0f612457a5e4a6c65333e147da22c467a89414fb91def5934eb1a61f4ae8221b"
   },
   {
    "name": "estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
@@ -3854,28 +3837,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -3884,7 +3867,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:a56ae9db1ea4c3d893afabe6fa7df3c274329bbda61d320d84ccb04a1c4a7b5d"
+   "ficha_id": "sha256:060f6c6bc7d14cc6dffc0654e8592f4b99a861ca6a339fa7489bfc2dfbbe1000"
   },
   {
    "name": "farmacias-da-familia",
@@ -3914,28 +3897,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -3943,7 +3926,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:cfa664d469ac3d698c78c294690db2bb540723f1760a3c04112d4ba875f232ad"
+   "ficha_id": "sha256:58282efc25ab8e5b2b1afb7f5094bffaca7b3f0ebddbcc6b4d258079aac76ed1"
   },
   {
    "name": "fluxo-de-veiculo-por-hora",
@@ -3973,28 +3956,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4002,7 +3985,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:7f2ad24bf41f9fb2a8a7cf27d730298b0629f30467531953d494c2979b1fd7c4"
+   "ficha_id": "sha256:7a9d51998a44b125d89e773e60c81cc524b2c3f86ac34b59de212b737b68ab00"
   },
   {
    "name": "fms-processos-de-aquisicoes-de-bens-e-servicos-oriundos-de-dispensas-ou-inexigibilidades",
@@ -4032,34 +4015,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:e356cb9c2fefce764675fd80c76b474812d8f3192e4f269eebcd8e4cd044c15f"
+   "ficha_id": "sha256:4dc586c0ba1408a753cc0b0ccf0a95ace81651a2190c536e910cd2ca3857c5e0"
   },
   {
    "name": "gerencia-de-promocao-e-defesa-dos-direitos-humanos-divisao-da-pessoa-com-deficiencia",
@@ -4089,28 +4072,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.35,
+    "low": 0.15,
     "high": 0.85,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4118,7 +4101,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:0c4dc9117b82f2c092090a7c422a79cefd58522ff9a34f88aca69bc9dd29a606"
+   "ficha_id": "sha256:4edf26ba7f502595770401d8d6690f122558657dd4c3797288860ac9abbf93f2"
   },
   {
    "name": "gestao-de-dados-abertos",
@@ -4148,26 +4131,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:d1f2c4212635be4d58eea7912efaae9018cc6aee7dcc934a13bb40d3b18bf5f4"
+   "ficha_id": "sha256:fb124e0df5b0cf45bdac9abedc46b86fcb477b0df2108873a7e410585eac5dc5"
   },
   {
    "name": "hospitais",
@@ -4197,28 +4178,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4226,7 +4207,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:f052f91f3fc43ef5a5bf0d12b213b270166ab1e7a16eae65cf57abe4a4a88b86"
+   "ficha_id": "sha256:2ddf29c1edd827d89b3e3f32dc95fcdfcf291289d636cd752ea799e4a8acbeba"
   },
   {
    "name": "hoteis",
@@ -4256,34 +4237,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:2028eea5cc0591670a43ad642d8dfa2eb5865cc5a86be5b0e1d4d02f8d4c147e"
+   "ficha_id": "sha256:290e8bdf702698b8db7253e85dad742094df4a11bddce372573a44ebf8d629ed"
   },
   {
    "name": "imovel-de-protecao-de-area-verde-ipav",
@@ -4313,26 +4294,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:72140a6ceb9cea6c14ccda9535ea12d6c62da65b9439ac65f4035d1d261853f7"
+   "ficha_id": "sha256:d22419db06db9a2371b934e6522e00cee4620c95ea8a3cea320a71b1df3262fc"
   },
   {
    "name": "imposto-predial-e-territorial-urbano-iptu",
@@ -4362,28 +4341,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4392,7 +4371,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:929efb0d6fb8556dc9b66a0d043adab1fc50f72df34eb6d4fe1f2570ea39a501"
+   "ficha_id": "sha256:5117efe0ddc68766fb8ff2a9695ef6a480cc0232633f67702a75daac1071811c"
   },
   {
    "name": "informacoes-contratuais-e-de-execucao",
@@ -4422,34 +4401,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:a2d44fed8337ba6a676f34bdab0be4196828fbb8928b1f0bf92b481ee148f5f2"
+   "ficha_id": "sha256:b824d9d1ddfd49505cdf8ca4be50bd06828ebaebc7f3ddc7c3b019934b96ecfc"
   },
   {
    "name": "ldo-lei-das-diretrizes-orcamentarias",
@@ -4479,26 +4458,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:8d3d5093041cb153736d68ad6e1c2ee1c07a914beadb3c3230407950c0eb51ae"
+   "ficha_id": "sha256:90c7238633340ac3f03aa9fb510e0a40f578c52a6dc5ed79db90a8f7181b6a4a"
   },
   {
    "name": "licenciamento-ambiental",
@@ -4528,28 +4505,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.8,
+    "coverage": 0.6,
     "valid_layers": [
      "L1",
-     "L2",
-     "L4"
+     "L2"
     ],
-    "low": 0.799945672472921,
-    "high": 0.999945672472921,
+    "low": 0.5999456724729211,
+    "high": 0.9999456724729211,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4558,7 +4535,7 @@
     "signal",
     "simultaneous"
    ],
-   "ficha_id": "sha256:cc9eed44b92503e234863a62a3e6d3e9f2fb04ac92cf32a54056f600bed2390a"
+   "ficha_id": "sha256:883e3bcb4ea6c6f32b1a10b2ac83712ba85c9da859907fa6d7e4710b41dc9a26"
   },
   {
    "name": "licenciamento-sanitario",
@@ -4588,28 +4565,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4617,7 +4594,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:6d776c7bcd5bd5dbce8b49b6b84d8723f1b0fdd2b61aa0443c13eec1627eca3f"
+   "ficha_id": "sha256:d8af3127451a1fd7008b6988f21b260db25b316c26c9343e70caeb9231d20140"
   },
   {
    "name": "licenciamento-urbanistico",
@@ -4647,28 +4624,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4676,7 +4653,7 @@
    "finding_kinds": [
     "simultaneous"
    ],
-   "ficha_id": "sha256:cb44ef116b22f6581347735193f3b47a957dcb3160d2ff92d32df60c0bd4ba3e"
+   "ficha_id": "sha256:0bb593006f962f480ec10063a22916820e30fe40bc60dfa4fe3023f4b8e983ed"
   },
   {
    "name": "licitacoes",
@@ -4706,28 +4683,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4735,7 +4712,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:b565587c9a9d467add743887d012d07364379c273c7f136871d2f234b017aad4"
+   "ficha_id": "sha256:3fa9009153cf8d3fdf148723a37dd7ee9edd18784978f1bdde2bbb471cdb2e21"
   },
   {
    "name": "localizacao-dos-semaforos",
@@ -4765,28 +4742,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4794,7 +4771,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:7c3496b48840da718874e5b2aaae669640885957f48a358939d4fb691753888c"
+   "ficha_id": "sha256:a57f117101813d422a92a77319c9a599bee0ac2d3ae5a4f9e8eaa143b8eea86e"
   },
   {
    "name": "malha-viaria-de-trens-do-grande-recife",
@@ -4824,26 +4801,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:c2cfcab1e02454b87fd6275ee9a639d3daf7eba5c2f5084f07b3a432c538b523"
+   "ficha_id": "sha256:1ddac86242b532bd7fbaff7b662bb405ca196f5d28be5a945c12f57f5b76690e"
   },
   {
    "name": "mapas-de-limites-e-divisoes-territoriais",
@@ -4873,26 +4848,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:6107ae825eed6e725fb9d4603b622562b4aaa06b0f8e2de848235f7f539a4466"
+   "ficha_id": "sha256:6cf9a1d325a82095343a45db69d8ba6521535c76d4dc9079c9fb0260b6e3a40e"
   },
   {
    "name": "maternidades",
@@ -4922,28 +4895,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -4951,7 +4924,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:a98b981c70e67fe8e8ce4111eb30ecf17dce90234274b3a745c59241a3d900e0"
+   "ficha_id": "sha256:f354fabbed2ecff289ba07e26cf2e929e4b7c1bf04ce28212e3115f7d3f29c13"
   },
   {
    "name": "naufragios-do-recife",
@@ -4981,28 +4954,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -5010,7 +4983,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:59a8c734057ab1b619873e5c76f5b63d11e4d3853f4b22a803db7db3c7a9781d"
+   "ficha_id": "sha256:ab7854c0db46a195b816914506f96d223b57ca4d2ca8956d3f199f9814942b01"
   },
   {
    "name": "nucleos-urbanizados",
@@ -5040,26 +5013,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:3c8b481984e187e528841e06152a4cf64b2e6e29fff101db54e72a160740f8d0"
+   "ficha_id": "sha256:173b78e3a7a519685f0e2f34d605e3043f8677eef155265b82117105591fb432"
   },
   {
    "name": "obras-publicas",
@@ -5089,28 +5060,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.365,
+    "low": 0.165,
     "high": 0.865,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -5118,7 +5089,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:cc98f44b7099c58a31315420eca5756e98ca6beef8ae0ea70cf25febfd6b9e19"
+   "ficha_id": "sha256:d5684053af41cb8055e2afcadbf7636b587b06f198d71c1cfa2141de8f963135"
   },
   {
    "name": "oferta-de-alimentacao-escolar",
@@ -5148,34 +5119,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:b8b2db02b397eb4d200455eb7dd24921498b94e14b6377d2f57380570ee68a20"
+   "ficha_id": "sha256:528837a21ea1a2f2e73b8086c782ec2decaa9dd6cc4760dd53d4b388992a5c2f"
   },
   {
    "name": "operacoes",
@@ -5205,28 +5176,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -5234,7 +5205,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:3f64e1d4d2b939ce6ae04c03edfe3b9afe8118e4a8140d2ce108923590e319df"
+   "ficha_id": "sha256:dd3371517ca43cc07fe884ee1c077a7936c667008b9eb3dbb8bae3b19efa0c69"
   },
   {
    "name": "orientacao-ao-viajante",
@@ -5264,28 +5235,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -5293,7 +5264,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:9b98ae7ba4e5d935e7c9392f37d7586709db948f2087d0af477a73390263c0f1"
+   "ficha_id": "sha256:b6e94e768e955042e1286e1d0e8c0055690d59efad066f299c57ca997c678a9f"
   },
   {
    "name": "outorga-onerosa-do-direito-de-construir",
@@ -5323,28 +5294,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -5352,7 +5323,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:3d73a2b34d58966dedf94fe94a75487dd18b41d05a5bd2bd6a1096678c4e8637"
+   "ficha_id": "sha256:f8d788384017c67b01651a65a487bc7853d728cd974b2fd80da3c195a9434c7b"
   },
   {
    "name": "paraciclos-do-recife",
@@ -5382,34 +5353,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:1acc7e0450fa15c13539703a7e9e31e994ddf10bf89209a12bc1eee3ca77a105"
+   "ficha_id": "sha256:5c86e56185bc66c2b40f2faf95b62d9e66cc567be2f591909c6242a06b5fb027"
   },
   {
    "name": "parcerias-e-informacoes-contratuais",
@@ -5439,34 +5410,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:460fc7365295a6e152555aa3e869f739b6e156d74b6bf906125524258837ae7b"
+   "ficha_id": "sha256:d55dfa1b8944d50ae5a760e3bbb886f160388f6e070d52a6bd0f4b02b20b6dec"
   },
   {
    "name": "parcerias-publico-privadas-e-concessoes",
@@ -5496,34 +5467,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:aa0dba2c810bcca54ae2d3c9051f055915f98342d987f1e3cf76f1759247137f"
+   "ficha_id": "sha256:5932332d579611cc92aa68f559f969a488e9053f57f71120b6da6038859d2f53"
   },
   {
    "name": "parques-e-pracas",
@@ -5553,28 +5524,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -5582,7 +5553,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:77dce0928685c086f0bdfa24c989cc54b2900cd65be002ee237b4299b28cbb4a"
+   "ficha_id": "sha256:a2f6160e325f37ed38839b0c2095db3b541c55e8176232026f5970e96b36b6ba"
   },
   {
    "name": "patinetes",
@@ -5612,26 +5583,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:416a78390e55c01789ec905911f09575657ec5df47d1f44ecca9266992dcdec1"
+   "ficha_id": "sha256:1e1af308ed00a620790881bf185aaa91edbf9a710a1fbc6226df730c4bfec5af"
   },
   {
    "name": "pedidos-ao-portal-da-transparencia",
@@ -5661,34 +5630,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:559a8f898179f0d642cd17e6bd47f42f8b0b4d01f44a81ed79601e7f19fce305"
+   "ficha_id": "sha256:f88f98b2769b389084875ae5b82a653202a3ed8e06e2a7f3469b2c3599182dda"
   },
   {
    "name": "perfil-das-pessoas-vacinadas-covid-19",
@@ -5718,28 +5687,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -5747,7 +5716,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:12b43dbab13832ec839d2a272366790bef689c4b1826a345d12072ab8d3195ab"
+   "ficha_id": "sha256:00e3b609a833427f5bee6b57fcee141f1b3108748bcd86d65698cd5c39427792"
   },
   {
    "name": "perfil-de-profissionais",
@@ -5777,34 +5746,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:6f239c0cc3ab35f89e454820e2944c115cf08a220411c16ddb5ae84edb979458"
+   "ficha_id": "sha256:9f747bc8ea026720d07edd3fe82dccb9cb29a95d96ba0b1e8c6ddd395e556eda"
   },
   {
    "name": "perfil-do-publico-atendido",
@@ -5834,34 +5803,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:63e32863b03ed6bf10ce3d544c000c88fcee3bc8921cb6f54d3bbdfbac23ef5a"
+   "ficha_id": "sha256:6f53fe4e752a74b3a2944af1b39eda3e1f0fcc37f04a6d599e81a644703d0f42"
   },
   {
    "name": "perimetro-do-porto-digital",
@@ -5891,26 +5860,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:48be75e788383bcd70f59dbadd86b34290db06498eff50e19caa969928c76d99"
+   "ficha_id": "sha256:e4cc76ba4be312557cfb003d5f0d47d7ddb0f72e6e3a6b0083b297dfe94c9e31"
   },
   {
    "name": "pesquisa-origemdestino-metropolitana-2018",
@@ -5940,26 +5907,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:48f6267d147f1a37103051f38725be9fbd91cd1c5753b1a2431d61312044be9e"
+   "ficha_id": "sha256:90966bcd11dca9352ba45830433e40405324a4cca571fb2a3f1d8a98895790f4"
   },
   {
    "name": "podas-e-extracoes",
@@ -5989,28 +5954,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -6018,7 +5983,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:f047359250ad9bc89a17bfa6f593504a8809169cf2536e9de51484b24fc5a16c"
+   "ficha_id": "sha256:4a118c8cd5d5ac8e19bc67b8b755bff23f0d7c146147d05bb0c9fddf5a21a725"
   },
   {
    "name": "postes-iluminacao-publica-do-recife",
@@ -6048,28 +6013,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
-     "rate": 0.9622641509433962,
-     "reason": null,
+     "status": "expired",
+     "rate": 0.9607843137254902,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.19245283018867926,
-    "high": 0.6924528301886792,
-    "band": "critical",
+    "low": 0.0,
+    "high": 0.7,
+    "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -6078,7 +6043,7 @@
     "scope",
     "signal"
    ],
-   "ficha_id": "sha256:55f2fe9397e67c33b6cec598afee3e8691fb99012af032d958e6f7563b200cf0"
+   "ficha_id": "sha256:c53e74d7647eecd68b3864938140c201645e7d163f2be943410332f23d4a1c87"
   },
   {
    "name": "postos-do-sistema-publico-de-emprego-trabalho-e-renda",
@@ -6108,28 +6073,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.35,
+    "low": 0.15,
     "high": 0.85,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -6137,7 +6102,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:5019bf183387f3ee822a623fee3584c298a205bdcd14a257ff5eb42a3b9ed589"
+   "ficha_id": "sha256:80ef4e27c93e3c824ea3fd84ce570e969243d65b2dafd672d90b97d6c1b6b4a5"
   },
   {
    "name": "processos-licitatorios",
@@ -6167,34 +6132,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:37f2ec3a4565afb8a17646e2fdc7fd2491a89d0555365108177a321df494c687"
+   "ficha_id": "sha256:31ffb22940ea5a7dca33d042d211c190a0abde7a375a7e2d620ba24f28ff3171"
   },
   {
    "name": "programas-de-habitacao-popular",
@@ -6224,34 +6189,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:a89b4245840ddb538f59fe0d826259273a24c577705532086a80aca3b64bb6a3"
+   "ficha_id": "sha256:2e39fcd57265a8b03ddf6231a12746e3f2d7de4c03d0abb0a19f0b3ed51b5e3b"
   },
   {
    "name": "projetos-fomentados",
@@ -6281,34 +6246,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:518b9b7421badcc96ac02b367a0fcb828c892dcb0dc978800ca0ffa9fa6b386d"
+   "ficha_id": "sha256:f6140392e58a0376b646d7b1e5a9516d306690e60805c74acce791d502fe7129"
   },
   {
    "name": "proprios-municipais",
@@ -6338,28 +6303,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -6367,7 +6332,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:deb795888abc1121a7e0110116bc4362fe79be6b9c0eb4d81fb30aa36231585f"
+   "ficha_id": "sha256:84405214d591eaa099d9e5546190ac1bda1f126bf993c36cd1367601c8ab320b"
   },
   {
    "name": "quadro-de-profissionais-necessarios",
@@ -6397,34 +6362,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:4f5336849a918fc190f48093b81a69c4b49a7c51ccbcb915937be41439199bdb"
+   "ficha_id": "sha256:bc6ffedfd1c64b2aaa53d7dc87d0ff2ce98b67626e2c93d2cb9bfe6be7b8bd2e"
   },
   {
    "name": "receitas",
@@ -6454,28 +6419,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.464,
+    "low": 0.264,
     "high": 0.964,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -6483,7 +6448,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:c20b5f392c2501e1a532794aa39f993dca1c7db8116e504613796bc1faf36ca6"
+   "ficha_id": "sha256:21fed91354a50753cedc4f19543d73ffafde9f55047b071ded9616bed90ae847"
   },
   {
    "name": "rede-credenciada",
@@ -6513,34 +6478,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:42f24986fcec220083303da3b76dc553a6e895de521a238868489352affa6d3a"
+   "ficha_id": "sha256:012bda4d39b706e3838033eb3e82853feff6ad565a34ce685e7a2b7ca29cc305"
   },
   {
    "name": "rede-de-bibliotecas-pela-paz",
@@ -6570,34 +6535,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:bafe598f14e8269c12a36c0cc04051d2d3924eecf160fda6a8eeade42bbf80ad"
+   "ficha_id": "sha256:27b291a20fc666c76b44c322093008291f8c2118c1d81ce8755cf1b5e7d6f338"
   },
   {
    "name": "rede-de-educacao-municipal",
@@ -6627,34 +6592,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:7b4d6c9f5ff6cf7e12661bfe12e07335436ecf589dceb59781451a6e0501a764"
+   "ficha_id": "sha256:aa607f0d71a10ae106c730d4673e8f8d8bb84efb16c151013675bc5f5b55ee65"
   },
   {
    "name": "rede-de-protecao-de-direitos-humanos",
@@ -6684,26 +6649,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:49c5172c1220f4cdc5720f8407c8cfd1bf60bb708b0749a4a7e643a4d73aa4e6"
+   "ficha_id": "sha256:a194b5073605ad986f667050cd89be5e47be8b8fc02996735e8fb98a729a6316"
   },
   {
    "name": "rede-de-saude-municipal",
@@ -6733,26 +6696,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:f5b3270a1cd4d50b0981af393c9ce136dc602100c142f1e84ec103aef29227bf"
+   "ficha_id": "sha256:75ec0e563a7229fe71d8b63d9464f9d34e269a613344585aa26a77c2a4f36b36"
   },
   {
    "name": "registro-de-atendimentos-da-defesa-civil",
@@ -6782,28 +6743,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.33635000000000004,
-    "high": 0.83635,
+    "low": 0.13635,
+    "high": 0.8363499999999999,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -6811,7 +6772,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:0524edd1eff60f5f3e627adf580e322e0d3f8b92cf3761f74b32644ef249ee3d"
+   "ficha_id": "sha256:9523bbc6553a2093d3b467b0f49a64ac7f9eddfd0f378c53b0fcc58367ac6e65"
   },
   {
    "name": "registro-de-chamados-atendidos-pela-cttu",
@@ -6841,28 +6802,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -6870,7 +6831,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:a76d3c93977d7308143dfc6f7baea156e2e1de980999fe82a65788aaf77020a2"
+   "ficha_id": "sha256:4e66ecf2114352e8a0b3e5d528e18b275a1f43db5d1b93ab0c444c125b3be485"
   },
   {
    "name": "registro-de-velocidade-das-vias",
@@ -6900,28 +6861,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.26,
+    "low": 0.06,
     "high": 0.76,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -6929,7 +6890,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:e1384501f5b830c1ef5a4d8991ac893b550eebe632351d5d218598f95cce76d2"
+   "ficha_id": "sha256:799f9394be11aefff924c08d68da414c80ecb688a440336fc9399bb867bb737f"
   },
   {
    "name": "relacao-das-favelas-corticos-e-loteamentos-irregulares",
@@ -6959,26 +6920,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:8ccda2302eeee176dc64e428881039d5d3622477888c618bf8f6ee2da6466f50"
+   "ficha_id": "sha256:32bd8324dcd88065a58c5916c81cefe08806f8310ab9a694d432be670fdef0a7"
   },
   {
    "name": "relacao-de-pessoas-vacinadas-covid-19",
@@ -7008,28 +6967,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -7037,7 +6996,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:d66838f3c595b4921ae5d2ef22ceae1c7ec4718b115434f13710b16b8c6e6851"
+   "ficha_id": "sha256:e2caf5a0f13c9b36ffcfe2c6e5df44cccc615f685543558cf3617fc1737141c5"
   },
   {
    "name": "roteiro-de-coleta",
@@ -7067,34 +7026,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:6414942c52472c82218b1170e4c991c9d4ae8e6c0e9d142816e8b8384080c4d9"
+   "ficha_id": "sha256:e0c720841314c40c3f38594346b47cf85b7365a708a0e3caff0d8fadac2eb589"
   },
   {
    "name": "roteiros-culturais-turismo-e-lazer",
@@ -7124,28 +7083,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.275,
-    "high": 0.775,
+    "low": 0.075,
+    "high": 0.7749999999999999,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -7153,7 +7112,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:1e5cce40dd960f0a3b47afc80b0c540b89a8ab9f6c0b1853338ada43bd64bf2d"
+   "ficha_id": "sha256:e190eb0094b8650c09d1d77685b1a383c647a5967e74603badf261067aa0477e"
   },
   {
    "name": "seduc-processos-de-aquisicoes-de-bens-e-servicos-oriundos-de-dispensas-ou-inexigibilidades-covid-19",
@@ -7183,34 +7142,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:0120b7b0d6d3fb36a6553b6eaeb3925520e4a86994f9b17f779b57bcc7ab63de"
+   "ficha_id": "sha256:4c1df55099c49721300b406ad66368cc00373a11dd47aa03f322f42b3b655284"
   },
   {
    "name": "segov-processos-de-aquisicoes-de-bens-e-servicos-oriundos-de-dispensas-ou-inexigibilidades-covid-19",
@@ -7240,34 +7199,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:f9646b11013e7db4fc0e7f890e96e832f27dd2ef54b96fcbf3bd491a68453c1c"
+   "ficha_id": "sha256:d05421d07812b791f123525d0dadea8b13a91dae7ed2d2368ef5ead575873a9f"
   },
   {
    "name": "seinfra-processos-de-aquisicoes-de-bens-e-servicos-oriundos-de-dispensas-ou-inexigibilidades",
@@ -7297,34 +7256,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:56af64eacf66fec806e4720abc000301057632e43de747cb7e357fd5a850451d"
+   "ficha_id": "sha256:11f4d0e660fc6f7dd57aadb4bc73a0c0aa6c104bcd929972d595d229351d4f5c"
   },
   {
    "name": "servico-de-apoio-diagnostico-e-terapeutico-sadt",
@@ -7354,28 +7313,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -7383,7 +7342,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:839c5f62a072f35a75565f636489ea426a58e15e101aacec24035aab9d43c553"
+   "ficha_id": "sha256:e7bbffdeb62cee938dfff761347b112f2c68f7586ac6f58ddad9c889a8f05e4f"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2011",
@@ -7413,28 +7372,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.41429000000000005,
-    "high": 0.91429,
+    "low": 0.21429,
+    "high": 0.9142899999999999,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -7442,7 +7401,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:9a8fbb3754246ab4b070bcd1e8ed273e8a929caccffbf9de9992e663dd8657f2"
+   "ficha_id": "sha256:5d3b51551c01128e4e4dc783d6e96a11ca93b66db22825e7a2fc55e773106944"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2012",
@@ -7472,28 +7431,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.41429000000000005,
-    "high": 0.91429,
+    "low": 0.21429,
+    "high": 0.9142899999999999,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -7501,7 +7460,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:a304b21188022fe552df27a75309638ae68975cdb20a79a983aef3e334f96830"
+   "ficha_id": "sha256:293cef5079f2ed01758cd6e0995cf6e69c1fa8f2d63bd636f8e22538043f3269"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2013",
@@ -7531,28 +7490,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.41429000000000005,
-    "high": 0.91429,
+    "low": 0.21429,
+    "high": 0.9142899999999999,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -7560,7 +7519,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:e13550b45d49a12c249937bfb72a3d68a1332b1354f7c2c1e5a29de83f989ed8"
+   "ficha_id": "sha256:1e6b295612f1a70ab4bf6dcd65084cc17f6b4859205e6a6bf7219f6a36668bb9"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2016",
@@ -7590,28 +7549,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -7619,7 +7578,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:ae4f8201583d8d8755685885e6804f2f79ab85a77401455fbbd3601efd9e8f6d"
+   "ficha_id": "sha256:3704250695070eb68205a2d8fe0e7fdedd691f964fe51386c36d0fec79dbb250"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2017",
@@ -7649,28 +7608,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -7678,7 +7637,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:fb402877387027a7625fd1a7127b1118bfd9286036a8054fa620b47a165ab189"
+   "ficha_id": "sha256:431e0ddbff38327482bbdb6bd552d0b940fdf0d587af922ac2ab2e69889909bf"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2018",
@@ -7708,28 +7667,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -7737,7 +7696,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:3461c6600f1a32da5387aa7c637c8abe4b37a59e9c1ea08fa9f3fc8faec9edf6"
+   "ficha_id": "sha256:10a8ae650e36cdb8b264145cf0fb000599d205194f95fcea919a3d342d9359b0"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2019",
@@ -7767,28 +7726,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -7796,7 +7755,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:cc1fb32d46361e01d94b41ce571cdc4374c7e9056f4d88a0f9b59797ac69232d"
+   "ficha_id": "sha256:a720115b4596cdd1f38349e27d51a161978180f0caf0f0c99731256054ec8fb6"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2021",
@@ -7826,28 +7785,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -7855,7 +7814,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:6249209b057bc7d61e50dcb3ac6585e78d01522a0fc99379f393025ab781a6b3"
+   "ficha_id": "sha256:ee54d22e9eae63898c2774ed68397f6da4cbdb6901382765746366052de085f1"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2022",
@@ -7885,28 +7844,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -7914,7 +7873,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:3f2a791b79176444a516441b914d381da6e26ecc37ea7f8de2ed411068c3b0fa"
+   "ficha_id": "sha256:27e20e1910b2a08b4b6099f3e2a7e9b4ce69cd12aa2338668d296b3f4e249ec2"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2023",
@@ -7944,28 +7903,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -7973,7 +7932,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:802cacdcb4fc9f8e4bc5f8abb216cf5a04091366e2a1f45cf6514ab94234c8a6"
+   "ficha_id": "sha256:edd8d5265e278e9b6740e1933ce5cb473202aea5c7199452d4034988a251eda0"
   },
   {
    "name": "servico-de-atendimento-movel-de-urgencia-samu-2024",
@@ -8003,28 +7962,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -8032,7 +7991,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:97eb3753fd0dd65b254c23cbce5547ae53da2268831cd424deb10880087c1c0f"
+   "ficha_id": "sha256:b3eb167048720cd29c84598c4b5f0c12de8ad5b2b26168619a35be99f5f83988"
   },
   {
    "name": "servico-de-pronto-atendimento-spa",
@@ -8062,28 +8021,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -8091,7 +8050,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:9b6ae4a26f7ca57173cf114a930c991e2f2ddea3fc4b42b257d4222bd2214dad"
+   "ficha_id": "sha256:b2b25afec3a994b8749b068b56402555740825897273817c4840143f1d534026"
   },
   {
    "name": "servidores",
@@ -8121,28 +8080,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -8151,7 +8110,7 @@
     "scope",
     "signal"
    ],
-   "ficha_id": "sha256:f38fbc59bce5937fca08ffaab03cb0c051fcfde2933e9aabb2fd41dea6dd5594"
+   "ficha_id": "sha256:19ee6f9483f00a71411a52d75db5189115849f2e6a016eaf83d7523a17fa01b3"
   },
   {
    "name": "telecentros",
@@ -8181,34 +8140,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:1bb7e673efe5f8973157c2227dd7bf2edfbd3a99dba49af19a86cd33d1c6e154"
+   "ficha_id": "sha256:7b0e0307129e40d136c8acdb91015871ecbc800d9c3d2426744e991be7ec3d8b"
   },
   {
    "name": "transferencia-de-recursos",
@@ -8238,34 +8197,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:b3840a00a0581012a60f1a9dc861eaada2a4dd3638cf1be3a832b345a0799ccb"
+   "ficha_id": "sha256:2898488b1f393c46f31e31b8ee2ee7e8591b34b1847bfb8e233f5b7f5a75baf4"
   },
   {
    "name": "transporte-escolar-gratuito",
@@ -8295,34 +8254,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:048ab1443e7451e417d3565dffbf059992370cfeee53cd333ce06f40dc026eec"
+   "ficha_id": "sha256:7b07f6f108f4cc007ffab865b1c005fe88501327a5ac79039d0eb7e6561dfb1c"
   },
   {
    "name": "unidade-conservacao-da-natureza",
@@ -8352,26 +8311,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:60411d02f7fe696ebb144c88e67cd03b81db8075e7a9e3fbc99c419dc1e06058"
+   "ficha_id": "sha256:6d8358ac77e3b52d746a2cbd5e0fe047c9cfe1560be5e4f8b9b80cb41e059f88"
   },
   {
    "name": "unidade-de-tratamento-soropositivo",
@@ -8401,28 +8358,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -8430,7 +8387,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:7c3ea7473820a4951cf13df454fb004c166d952069dcfdbfe106d6e10db1e726"
+   "ficha_id": "sha256:9bc22fddfac8bcd25b7cc24ad1dddfae08e9b015530c349b6fde1b818045846d"
   },
   {
    "name": "unidades-basica-de-saude",
@@ -8460,28 +8417,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -8489,7 +8446,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:ae77ed59e04b4b9f4e410c6b4319981370b80dbc58a2e2cb75a3e1792d62c63f"
+   "ficha_id": "sha256:a6287b7dfaf7ab314afe1c6ec6b6c365a9a930d9c68ed9f67f5461f24e696369"
   },
   {
    "name": "unidades-de-distribuicao-de-preservativos",
@@ -8519,28 +8476,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -8548,7 +8505,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:faf242146823b0ad0b6ca9da084ecf512b81978ccd1aac3d1815673b785791c6"
+   "ficha_id": "sha256:d61083613239553e6f3bc09cbc6df4e3215ac6ef4864019403966c8c3cdf0752"
   },
   {
    "name": "unidades-de-recebimento-de-pequenos-volumes",
@@ -8578,34 +8535,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:87d6f3b6d0bd784653c8959814c99663d535def47d09f7d28c767e7cccc64b10"
+   "ficha_id": "sha256:0db2f7e62cefee34f13e6905e844039ce0cfbf66b480586153df1bed3b5dd3b7"
   },
   {
    "name": "unidades-de-saude",
@@ -8635,28 +8592,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -8664,7 +8621,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:7addad9e259e52170814cad2a5962b0b60187674db8610c54738a3307ad1f344"
+   "ficha_id": "sha256:322fc6096d31865cfd4e22d95cd6c438260c62dd3d48f6c3db4420c8616d0e67"
   },
   {
    "name": "unidades-educacionais-no-municipio",
@@ -8694,34 +8651,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:885148000b60e36fdb4305554541c3251b29bfa3952fc721ee4927760cf49401"
+   "ficha_id": "sha256:51bf2ce14eb26f82ae9c867d1d6c30ba7a4cc10908268359174a26542f4c3955"
   },
   {
    "name": "unidades-especializadas",
@@ -8751,28 +8708,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -8780,7 +8737,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:684096a77d3b5c80d6b7b193de0805d5a00fd3cf37adb20286678f9defdc6163"
+   "ficha_id": "sha256:65af5ab169eed9b991429b42e21225a37177f01278e291dbf3e5d70912d43290"
   },
   {
    "name": "unidades-saude-da-familia-usf",
@@ -8810,28 +8767,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -8839,7 +8796,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:bbff4fb780348ed1c45314764f7f4c4d1e414934b7cc9f6eba8bee9c0c407bcc"
+   "ficha_id": "sha256:ac47fa2fb3406615880feb1dab4e28e19a79636556968b7bb5855c402867f1ca"
   },
   {
    "name": "unidades-ubt-e-usf-por-logradouro",
@@ -8869,34 +8826,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:971dbec40316b8711082bc3055db5221f40578defd0eac0578e48a52d29f7c6c"
+   "ficha_id": "sha256:55ba7d31c68e98dd1e4b74cf42e2f4eabc9ee50272dd4a66bfd444dcaaa049ac"
   },
   {
    "name": "urbanismo-tatico",
@@ -8926,28 +8883,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -8955,7 +8912,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:4ef139f54a7fb9710b5512c2e1cdf8775ea0bfdef71d7cb645d088fb14cd13cb"
+   "ficha_id": "sha256:7cdd8ce951e1888232542f35935d85c57d4a0cbac537ea9e4f3375d75485d3d4"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media",
@@ -8985,28 +8942,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.35,
+    "low": 0.15,
     "high": 0.85,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -9014,7 +8971,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:a657f2658e2b9116c975c6789a03f79258d59b449c53f19e12ce8f958bf647c6"
+   "ficha_id": "sha256:f33b08178b9f6c8a6455818e6a3a693d851b8d9d85025a8e84fee6a7f64a8ae4"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2016",
@@ -9044,28 +9001,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.35,
+    "low": 0.15,
     "high": 0.85,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -9073,7 +9030,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:5b767e7c4ea1efa300b94b00cd1aa0eca007923d71711399aa4d0f9b3a43bc46"
+   "ficha_id": "sha256:0404729fe8816ed6fc582871b521cd9fd04cccc202ab7e1222db056eb6a85f8c"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2017",
@@ -9103,28 +9060,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.35,
+    "low": 0.15,
     "high": 0.85,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -9132,7 +9089,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:9737e643238570fbbdf40bd1b63d1ec73cc692f90a29126c364b60bd08ca88d7"
+   "ficha_id": "sha256:701baf495a4fec09f8ee1b09ac4d67b90f74966ec35ac3a8f78c3faa0148e0f5"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2021",
@@ -9162,28 +9119,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.344,
+    "low": 0.144,
     "high": 0.844,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -9191,7 +9148,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:f94f486bfc38afe541ddf8cc492adb08cd34e2562c4e9be7db56c63298115e18"
+   "ficha_id": "sha256:7c5859bff79703df43f07f09ed093bf0a6eb67529380fd8b46538f7e3e2322f2"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2022",
@@ -9221,28 +9178,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.33749,
-    "high": 0.8374900000000001,
+    "low": 0.13749,
+    "high": 0.83749,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -9250,7 +9207,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:29fcff1b883ff71003bb13d542f3e939123ae7eefb23ffee0c85527b1a35d432"
+   "ficha_id": "sha256:a878a771c22d044983d3a1ab8562af9af76ecb3d19c7b941abf58282717cdf20"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2024",
@@ -9280,28 +9237,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.40625,
+    "low": 0.20625,
     "high": 0.90625,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -9309,7 +9266,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:ded9e7dbdda433b75352bcad757b94fbd11bb1e5af4f0d1af360a0d6435682a5"
+   "ficha_id": "sha256:a476f4992ea7afa12fe27e456630099534baa31af14dd036693353b73f3a5b50"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2025",
@@ -9339,28 +9296,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.34571,
+    "low": 0.14571,
     "high": 0.84571,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -9368,7 +9325,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:40eed647bb7d0474df393716691368c2af0b5ee3ae30c4a3f9dc93ddf1c4abf8"
+   "ficha_id": "sha256:0c7ca4505ea5f580311b3da14f7158edd8194f0158d56ce5b89d57821e2ce8d0"
   },
   {
    "name": "velocidade-das-vias-quantitativo-por-velocidade-media-2026",
@@ -9398,28 +9355,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -9427,7 +9384,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:269b04b9e7864cc3eada2fe3ecc012aa96eeddcddce82f0e3275a2d9e268dab0"
+   "ficha_id": "sha256:0711036bfde835cca0d89142482cc2b275a88b98331072ac29068c6ef898f1b3"
   },
   {
    "name": "vigilancia-de-zoonoses",
@@ -9457,28 +9414,28 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.2,
+    "low": 0.0,
     "high": 0.7,
     "band": "alert",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
@@ -9486,7 +9443,7 @@
    "finding_kinds": [
     "signal"
    ],
-   "ficha_id": "sha256:ca890788bdf392422c4c2ef1642d4d342a505bcfa09df361a7e39275ad78dc68"
+   "ficha_id": "sha256:c8e7cac963a84550ef6cc0ef505d60e4f4886ac546c3561e3eb7af92209aa961"
   },
   {
    "name": "zona-azul-eletronico",
@@ -9516,34 +9473,34 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "partial",
     "factor": 1.0,
-    "coverage": 0.5,
+    "coverage": 0.3,
     "valid_layers": [
-     "L1",
-     "L4"
+     "L1"
     ],
-    "low": 0.5,
+    "low": 0.3,
     "high": 1.0,
     "band": "undetermined",
     "eligible": false,
     "missing_layers": [
      "L2",
-     "L3"
+     "L3",
+     "L4"
     ],
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:2fb774b086eb6198811ea7e8248bb0e25d5a8ab3b91053aabd5c4f779ef61dda"
+   "ficha_id": "sha256:ceefe07414a55154a1ebcd2fd83da9b46771c6e973cb860aaec9d7f57281f65c"
   },
   {
    "name": "zoneamento",
@@ -9573,26 +9530,24 @@
      "current": null
     },
     "L4": {
-     "status": "valid",
+     "status": "expired",
      "rate": 1.0,
-     "reason": null,
+     "reason": "summary_too_old",
      "evaluated_at": "2026-12-13T13:12:28+00:00",
-     "current": true
+     "current": null
     }
    },
    "qs": {
     "kind": "none",
     "factor": 1.0,
-    "coverage": 0.2,
-    "valid_layers": [
-     "L4"
-    ],
+    "coverage": 0,
+    "valid_layers": [],
     "band": null,
     "integrity_open": false
    },
    "findings": 0,
    "finding_kinds": [],
-   "ficha_id": "sha256:e9076d08e0c8bf22533d812616ca2baec4b9dbff4d0b71cf71122f57207ba764"
+   "ficha_id": "sha256:0f280ff320c6d15e9abf8149d006ab538290cfa804c1ad22448d56b270197299"
   }
  ]
 }

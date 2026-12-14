@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.5,
+  "low": 0.3,
   "high": 1.0,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -61,13 +61,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
    "evaluated_at": "2026-12-13T13:12:28+00:00",
-   "current": true,
+   "current": null,
    "facts": {
-    "observations": 53,
+    "observations": 51,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/a233dc0b-e6eb-4a3c-a66e-8a5ad8383da2#2047698f9f47"
    },
@@ -155,14 +155,14 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-13T13:41:08.719879+00:00",
+   "generated_at": "2026-12-14T07:42:37.593242+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "d50ee7f7b34b72d0812dd9101ecfef8695f8b58c",
-      "date": "2026-12-13T13:41:09Z"
+      "sha": "7e3cb299855f4499998b26780a7d7d39ea2f1296",
+      "date": "2026-12-14T07:42:38Z"
      }
     },
     {
@@ -230,19 +230,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-13T19:52:25+00:00",
+ "generated_at": "2026-12-14T22:24:45+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "eb2c7bb47b3e5676d698ded899c6946fd9869a9d",
-  "run_id": "49155938164"
+  "commit": "b85ab22a8ba4fc58d800bf668dfca9d6cbc98e80",
+  "run_id": "49408170135"
  },
  "ficha": {
-  "id": "sha256:42f24986fcec220083303da3b76dc553a6e895de521a238868489352affa6d3a",
+  "id": "sha256:012bda4d39b706e3838033eb3e82853feff6ad565a34ce685e7a2b7ca29cc305",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=rede-credenciada",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/rede-credenciada.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'rede-credenciada' (Recife), 2026-12-13, sha256:42f24986fcec2200…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=rede-credenciada",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'rede-credenciada' (Recife), 2026-12-13, sha256:42f24986fcec2200…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=rede-credenciada"
+   "en": "5L-TEP Layer 5 record of 'rede-credenciada' (Recife), 2026-12-14, sha256:012bda4d39b706e3…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=rede-credenciada",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'rede-credenciada' (Recife), 2026-12-14, sha256:012bda4d39b706e3…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=rede-credenciada"
   }
  }
 }
