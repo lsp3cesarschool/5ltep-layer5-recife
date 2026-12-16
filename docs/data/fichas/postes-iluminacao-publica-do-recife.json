@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.3,
+  "coverage": 0.5,
   "valid_layers": [
-   "L1"
+   "L1",
+   "L4"
   ],
   "integrity": [],
-  "low": 0.0,
-  "high": 0.7,
-  "band": "alert",
+  "low": 0.19166666666666668,
+  "high": 0.6916666666666667,
+  "band": "critical",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3",
-   "L4"
+   "L3"
   ]
  },
  "layers": {
@@ -68,13 +68,13 @@
    "signals": []
   },
   "L4": {
-   "status": "expired",
-   "reason": "summary_too_old",
-   "rate": 0.9574468085106383,
-   "evaluated_at": "2026-12-15T09:58:43+00:00",
-   "current": null,
+   "status": "valid",
+   "reason": null,
+   "rate": 0.9583333333333334,
+   "evaluated_at": "2026-12-16T05:51:59+00:00",
+   "current": true,
    "facts": {
-    "observations": 47,
+    "observations": 48,
     "critical_in_window": 2,
     "entity": "https://dados.recife.pe.gov.br/dataset/cb834849-e07e-43a1-a101-204b599aaebb#56e16867af4b"
    },
@@ -177,14 +177,14 @@
   "L2": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-09T18:13:31+00:00",
+   "generated_at": "2026-12-16T15:33:12+00:00",
    "files": [
     {
      "path": "docs/data/layer2.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2-recife/main/docs/data/layer2.json",
      "commit": {
-      "sha": "2b231f6a6b339b69c462bf7b3bfca222937a2b2f",
-      "date": "2026-12-09T18:13:58Z"
+      "sha": "3ffeb4bef75a93086cfe10c2e93e5031cd3e052a",
+      "date": "2026-12-16T15:33:28Z"
      }
     }
    ],
@@ -225,30 +225,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-15T10:00:17.519113+00:00",
+   "generated_at": "2026-12-16T05:53:14.762990+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "da9ee047be962aadd60d81a5dedab7f49f8c1d01",
-      "date": "2026-12-15T10:00:18Z"
+      "sha": "a63779a1fae710d2b5f61fd07f42655091cba2bf",
+      "date": "2026-12-16T05:53:15Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "67a0f9beb7d27dc102611929ae39088e7faf17c3",
-      "date": "2026-12-15T23:35:32Z"
+      "sha": "d71aadd16329bb3242dd9439b38f6a8102635099",
+      "date": "2026-12-16T14:43:09Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "da9ee047be962aadd60d81a5dedab7f49f8c1d01",
-      "date": "2026-12-15T10:00:18Z"
+      "sha": "a63779a1fae710d2b5f61fd07f42655091cba2bf",
+      "date": "2026-12-16T05:53:15Z"
      }
     }
    ],
@@ -300,19 +300,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-16T01:04:28+00:00",
+ "generated_at": "2026-12-16T15:55:33+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "8f6b2b77e55ab564dd3bf9f35e258b7fb3c6b5d0",
-  "run_id": "49689331505"
+  "commit": "34f0a407b57538a29e4347b2870bf7d8dbee95fd",
+  "run_id": "49839023562"
  },
  "ficha": {
-  "id": "sha256:ef62244a7b6a77c9cbf07a2cd250941290bdb49512c48c83056a138cf1c3ce5a",
+  "id": "sha256:21534b469db43b9abf82792473c4f098cc3a89e44b04c7c57268a2366aaf4767",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=postes-iluminacao-publica-do-recife",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/postes-iluminacao-publica-do-recife.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'postes-iluminacao-publica-do-recife' (Recife), 2026-12-16, sha256:ef62244a7b6a77c9…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=postes-iluminacao-publica-do-recife",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'postes-iluminacao-publica-do-recife' (Recife), 2026-12-16, sha256:ef62244a7b6a77c9…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=postes-iluminacao-publica-do-recife"
+   "en": "5L-TEP Layer 5 record of 'postes-iluminacao-publica-do-recife' (Recife), 2026-12-16, sha256:21534b469db43b9a…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=postes-iluminacao-publica-do-recife",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'postes-iluminacao-publica-do-recife' (Recife), 2026-12-16, sha256:21534b469db43b9a…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=postes-iluminacao-publica-do-recife"
   }
  }
 }
