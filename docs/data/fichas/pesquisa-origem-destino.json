@@ -1,0 +1,238 @@
+{
+ "dataset": {
+  "name": "pesquisa-origem-destino",
+  "title": "Pesquisa Origem Destino 2016",
+  "id": "8eed6404-a20a-4e5e-8cdb-630a49a84fb8",
+  "resources": 2,
+  "last_change": "2026-12-13T13:12:28+00:00",
+  "last_type": "REMOVED",
+  "entity": "https://dados.recife.pe.gov.br/dataset/8eed6404-a20a-4e5e-8cdb-630a49a84fb8#316fcf098d31",
+  "portal_page": "https://dados.recife.pe.gov.br/dataset/pesquisa-origem-destino"
+ },
+ "qs": {
+  "kind": "none",
+  "factor": 1.0,
+  "coverage": 0,
+  "valid_layers": [],
+  "integrity": [],
+  "band": null
+ },
+ "layers": {
+  "L1": {
+   "status": "missing",
+   "reason": "l1_nothing_verifiable",
+   "rate": null,
+   "evaluated_at": "2026-11-09T16:06:14+00:00",
+   "current": null,
+   "facts": {
+    "level": 1,
+    "tables": 1,
+    "verifiable": 0,
+    "conformant": 0
+   },
+   "signals": []
+  },
+  "L2": {
+   "status": "missing",
+   "reason": "not_reached",
+   "rate": null,
+   "evaluated_at": null,
+   "current": null,
+   "facts": {},
+   "signals": []
+  },
+  "L3": {
+   "status": "missing",
+   "reason": "not_reached",
+   "rate": null,
+   "evaluated_at": null,
+   "current": null,
+   "facts": {},
+   "signals": []
+  },
+  "L4": {
+   "status": "expired",
+   "reason": "summary_too_old",
+   "rate": 1.0,
+   "evaluated_at": "2026-12-15T09:58:43+00:00",
+   "current": null,
+   "facts": {
+    "observations": 1,
+    "critical_in_window": 0,
+    "entity": "https://dados.recife.pe.gov.br/dataset/8eed6404-a20a-4e5e-8cdb-630a49a84fb8#316fcf098d31"
+   },
+   "signals": []
+  }
+ },
+ "findings": [],
+ "outcomes": {
+  "open": [],
+  "closed": []
+ },
+ "sources": {
+  "L1": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-07T15:53:53+00:00",
+   "files": [
+    {
+     "path": "results/layer1_summary.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/layer1_summary.json",
+     "commit": {
+      "sha": "13eb189a699001d1cce50e393261e4da8f52cd27",
+      "date": "2026-12-07T15:53:54Z"
+     }
+    },
+    {
+     "path": "results/validation.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/validation.json",
+     "commit": {
+      "sha": "13eb189a699001d1cce50e393261e4da8f52cd27",
+      "date": "2026-12-07T15:53:54Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer1-recife/"
+  },
+  "L2": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-09T18:13:31+00:00",
+   "files": [
+    {
+     "path": "docs/data/layer2.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer2-recife/main/docs/data/layer2.json",
+     "commit": {
+      "sha": "2b231f6a6b339b69c462bf7b3bfca222937a2b2f",
+      "date": "2026-12-09T18:13:58Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer2-recife/"
+  },
+  "L3": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-05T15:00:42+00:00",
+   "files": [
+    {
+     "path": "docs/data/index.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3-recife/main/docs/data/index.json",
+     "commit": {
+      "sha": "d0300c1346d5a0062c971da5ae56abefe47b537e",
+      "date": "2026-12-05T15:00:42Z"
+     }
+    },
+    {
+     "path": "results/recife-autos-infracao-ambiental/layer3_summary.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3-recife/main/results/recife-autos-infracao-ambiental/layer3_summary.json",
+     "commit": {
+      "sha": "7b54cf7466654580cdd14110309ad8991c800fca",
+      "date": "2026-12-05T14:59:48Z"
+     }
+    },
+    {
+     "path": "results/recife-infracoes-transito/layer3_summary.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3-recife/main/results/recife-infracoes-transito/layer3_summary.json",
+     "commit": {
+      "sha": "d0300c1346d5a0062c971da5ae56abefe47b537e",
+      "date": "2026-12-05T15:00:42Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer3-recife/"
+  },
+  "L4": {
+   "status": "ok",
+   "reason": null,
+   "generated_at": "2026-12-15T10:00:17.519113+00:00",
+   "files": [
+    {
+     "path": "docs/data/layer4.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
+     "commit": {
+      "sha": "da9ee047be962aadd60d81a5dedab7f49f8c1d01",
+      "date": "2026-12-15T10:00:18Z"
+     }
+    },
+    {
+     "path": "docs/data/cross_check.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
+     "commit": {
+      "sha": "67a0f9beb7d27dc102611929ae39088e7faf17c3",
+      "date": "2026-12-15T23:35:32Z"
+     }
+    },
+    {
+     "path": "data/hash_store.json",
+     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
+     "commit": {
+      "sha": "da9ee047be962aadd60d81a5dedab7f49f8c1d01",
+      "date": "2026-12-15T10:00:18Z"
+     }
+    }
+   ],
+   "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer4-recife/"
+  }
+ },
+ "policy": {
+  "policy_version": "1.1.0",
+  "aggregation": "arithmetic",
+  "weights": {
+   "L1": 0.3,
+   "L2": 0.3,
+   "L3": 0.2,
+   "L4": 0.2
+  },
+  "cutoff": 0.85,
+  "critical_floor": 0.7,
+  "integrity_factor": 0.5,
+  "integrity_types": [
+   "RETRO_ALTER"
+  ],
+  "scope_types": [
+   "SCHEMA_DRIFT"
+  ],
+  "unrecorded_change": "finding",
+  "cadence_days": {
+   "L1": 7,
+   "L2": 7,
+   "L3": 31,
+   "L4": 0.25
+  },
+  "validity_days": {
+   "L1": 14.0,
+   "L2": 14.0,
+   "L3": 62.0,
+   "L4": 0.5
+  },
+  "l4_window_days": 30,
+  "findings_window_days": 90,
+  "simultaneous_event_min_datasets": 3
+ },
+ "portal": {
+  "portal_url": "https://dados.recife.pe.gov.br",
+  "name": "Recife",
+  "title": "Recife open data portal (Dados Recife)",
+  "repository": "lsp3cesarschool/5ltep-layer5-recife"
+ },
+ "notice": {
+  "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
+  "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
+ },
+ "generated_at": "2026-12-16T01:04:28+00:00",
+ "engine": {
+  "repository": "lsp3cesarschool/5ltep-layer5-recife",
+  "commit": "8f6b2b77e55ab564dd3bf9f35e258b7fb3c6b5d0",
+  "run_id": "49689331505"
+ },
+ "ficha": {
+  "id": "sha256:9fc011aca3d69c5abd5a852bc4b9f8ba8c078421a93c1377ce562bb74583863a",
+  "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=pesquisa-origem-destino",
+  "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/pesquisa-origem-destino.json",
+  "how_to_cite": {
+   "en": "5L-TEP Layer 5 record of 'pesquisa-origem-destino' (Recife), 2026-12-16, sha256:9fc011aca3d69c5a…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=pesquisa-origem-destino",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'pesquisa-origem-destino' (Recife), 2026-12-16, sha256:9fc011aca3d69c5a…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=pesquisa-origem-destino"
+  }
+ }
+}
