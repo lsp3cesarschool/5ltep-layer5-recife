@@ -4,27 +4,27 @@
   "title": "Estoque dos medicamentos nas farmácias da Rede Municipal de Saúde",
   "id": "c68396ad-ad0f-4255-a57a-84c97054dd37",
   "resources": 9,
-  "last_change": "2026-12-18T12:30:32+00:00",
-  "last_type": "CONTENT_MOD",
-  "entity": "https://dados.recife.pe.gov.br/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37#379d9138c352",
+  "last_change": "2026-12-22T00:23:58+00:00",
+  "last_type": "NOT_FINGERPRINTED",
+  "entity": "https://dados.recife.pe.gov.br/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37#112a8495c83f",
   "portal_page": "https://dados.recife.pe.gov.br/dataset/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude"
  },
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.2,
+  "low": 0.0,
   "high": 0.7,
   "band": "alert",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -32,7 +32,7 @@
    "status": "valid",
    "reason": null,
    "rate": 0.0,
-   "evaluated_at": "2026-12-07T15:39:24+00:00",
+   "evaluated_at": "2026-12-21T13:05:11+00:00",
    "current": false,
    "facts": {
     "level": 3,
@@ -68,15 +68,15 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-21T05:19:29+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-22T00:23:58+00:00",
+   "current": null,
    "facts": {
     "observations": 55,
     "critical_in_window": 0,
-    "entity": "https://dados.recife.pe.gov.br/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37#379d9138c352"
+    "entity": "https://dados.recife.pe.gov.br/dataset/c68396ad-ad0f-4255-a57a-84c97054dd37#112a8495c83f"
    },
    "signals": [
     {
@@ -193,7 +193,7 @@
     "first_reported": "2026-12-21T12:53:46+00:00",
     "count": 1,
     "evaluated_at": "2026-12-21T05:19:29+00:00",
-    "status": "reported",
+    "status": "changed_signal_persists",
     "en": "unreconciled divergence in the independent cross-check",
     "pt": "divergência não reconciliada no cross-check independente",
     "digests": {
@@ -205,7 +205,8 @@
      "ac869f94-a655-4388-871b-9957b0a642a4": "82f05ab737df8a537fffed61ff4b8bff0e97d7a9737703b25c38842cbd833447",
      "97109f18-a189-4084-acaf-b3aff6e65d51": "27035e20fe7a0f1ec3250fe1b24faa92314ccbb7e367b3db770a17f15d02e175",
      "2e411ebc-0bef-4e03-ae34-2b792b5468c2": "d5e2e1d97e7299a90263d0685b56971dd3d1031f58363d6220675d1bee7f1828"
-    }
+    },
+    "first_change_seen": "2026-12-22T12:37:11+00:00"
    }
   ],
   "closed": [
@@ -383,22 +384,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-07T15:53:53+00:00",
+   "generated_at": "2026-12-21T14:17:50+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/layer1_summary.json",
      "commit": {
-      "sha": "13eb189a699001d1cce50e393261e4da8f52cd27",
-      "date": "2026-12-07T15:53:54Z"
+      "sha": "220f3f395cf084126e3a5db93dcbd4b12268bd84",
+      "date": "2026-12-21T14:17:50Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/validation.json",
      "commit": {
-      "sha": "13eb189a699001d1cce50e393261e4da8f52cd27",
-      "date": "2026-12-07T15:53:54Z"
+      "sha": "220f3f395cf084126e3a5db93dcbd4b12268bd84",
+      "date": "2026-12-21T14:17:50Z"
      }
     }
    ],
@@ -455,30 +456,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-21T05:20:49.991632+00:00",
+   "generated_at": "2026-12-22T00:25:07.354168+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "5da648f298843f21705bc5de2c5a430ad5db4328",
-      "date": "2026-12-21T05:20:50Z"
+      "sha": "bbae84053eeb39abbd708025c05b273bc48d9f84",
+      "date": "2026-12-22T00:25:08Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "370e4638b11950ef65e3c3a694acd1c6fa1efacf",
-      "date": "2026-12-21T11:05:35Z"
+      "sha": "4b761ab9c3a2cff19b922d54ccce96f69a941f8c",
+      "date": "2026-12-22T10:39:22Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "5da648f298843f21705bc5de2c5a430ad5db4328",
-      "date": "2026-12-21T05:20:50Z"
+      "sha": "bbae84053eeb39abbd708025c05b273bc48d9f84",
+      "date": "2026-12-22T00:25:08Z"
      }
     }
    ],
@@ -530,19 +531,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-21T12:53:46+00:00",
+ "generated_at": "2026-12-22T12:37:11+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "e16700f4eab520d67a6a666c92bf949273ccbd70",
-  "run_id": "50804974636"
+  "commit": "7d62a0df67d90747c46dab84a4b1f1ea92788aa1",
+  "run_id": "51059183655"
  },
  "ficha": {
-  "id": "sha256:c7387c2284447a09ec1e2ebba2290e6edec848716b930b1c0c48163513c1921a",
+  "id": "sha256:cfd7b145a1abe6c05348d1e22372e2132107a45ffc08e8b5db1c4fe20a53676e",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude' (Recife), 2026-12-21, sha256:c7387c2284447a09…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude' (Recife), 2026-12-21, sha256:c7387c2284447a09…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude"
+   "en": "5L-TEP Layer 5 record of 'estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude' (Recife), 2026-12-22, sha256:cfd7b145a1abe6c0…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude' (Recife), 2026-12-22, sha256:cfd7b145a1abe6c0…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=estoque-dos-medicamentos-nas-farmacias-da-rede-municipal-de-saude"
   }
  }
 }

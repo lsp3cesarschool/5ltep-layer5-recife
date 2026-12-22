@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.5,
+  "low": 0.3,
   "high": 1.0,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -61,13 +61,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-21T05:19:29+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-22T00:23:58+00:00",
+   "current": null,
    "facts": {
-    "observations": 18,
+    "observations": 20,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/1c59ec91-3a5f-4f72-8f0b-10743bc2fb40#cf191ee65aa0"
    },
@@ -83,22 +83,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-07T15:53:53+00:00",
+   "generated_at": "2026-12-21T14:17:50+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/layer1_summary.json",
      "commit": {
-      "sha": "13eb189a699001d1cce50e393261e4da8f52cd27",
-      "date": "2026-12-07T15:53:54Z"
+      "sha": "220f3f395cf084126e3a5db93dcbd4b12268bd84",
+      "date": "2026-12-21T14:17:50Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/validation.json",
      "commit": {
-      "sha": "13eb189a699001d1cce50e393261e4da8f52cd27",
-      "date": "2026-12-07T15:53:54Z"
+      "sha": "220f3f395cf084126e3a5db93dcbd4b12268bd84",
+      "date": "2026-12-21T14:17:50Z"
      }
     }
    ],
@@ -155,30 +155,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-21T05:20:49.991632+00:00",
+   "generated_at": "2026-12-22T00:25:07.354168+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "5da648f298843f21705bc5de2c5a430ad5db4328",
-      "date": "2026-12-21T05:20:50Z"
+      "sha": "bbae84053eeb39abbd708025c05b273bc48d9f84",
+      "date": "2026-12-22T00:25:08Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "370e4638b11950ef65e3c3a694acd1c6fa1efacf",
-      "date": "2026-12-21T11:05:35Z"
+      "sha": "4b761ab9c3a2cff19b922d54ccce96f69a941f8c",
+      "date": "2026-12-22T10:39:22Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "5da648f298843f21705bc5de2c5a430ad5db4328",
-      "date": "2026-12-21T05:20:50Z"
+      "sha": "bbae84053eeb39abbd708025c05b273bc48d9f84",
+      "date": "2026-12-22T00:25:08Z"
      }
     }
    ],
@@ -230,19 +230,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-21T12:53:46+00:00",
+ "generated_at": "2026-12-22T12:37:11+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "e16700f4eab520d67a6a666c92bf949273ccbd70",
-  "run_id": "50804974636"
+  "commit": "7d62a0df67d90747c46dab84a4b1f1ea92788aa1",
+  "run_id": "51059183655"
  },
  "ficha": {
-  "id": "sha256:020f027668e9f26f9e7a5efde91394e62d7c07858a0297b01580b627d2e20917",
+  "id": "sha256:2638fe8b91fb8d388cfb8e0eea3f32a83f01b97e0addb0a10e684b50b5b287e5",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=imoveis-especiais-de-preservacao-ieps",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/imoveis-especiais-de-preservacao-ieps.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'imoveis-especiais-de-preservacao-ieps' (Recife), 2026-12-21, sha256:020f027668e9f26f…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=imoveis-especiais-de-preservacao-ieps",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'imoveis-especiais-de-preservacao-ieps' (Recife), 2026-12-21, sha256:020f027668e9f26f…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=imoveis-especiais-de-preservacao-ieps"
+   "en": "5L-TEP Layer 5 record of 'imoveis-especiais-de-preservacao-ieps' (Recife), 2026-12-22, sha256:2638fe8b91fb8d38…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=imoveis-especiais-de-preservacao-ieps",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'imoveis-especiais-de-preservacao-ieps' (Recife), 2026-12-22, sha256:2638fe8b91fb8d38…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=imoveis-especiais-de-preservacao-ieps"
   }
  }
 }

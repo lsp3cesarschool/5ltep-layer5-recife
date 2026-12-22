@@ -12,19 +12,19 @@
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L4"
+   "L1"
   ],
   "integrity": [],
-  "low": 0.41429000000000005,
-  "high": 0.91429,
+  "low": 0.21429,
+  "high": 0.9142899999999999,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
    "L2",
-   "L3"
+   "L3",
+   "L4"
   ]
  },
  "layers": {
@@ -32,8 +32,8 @@
    "status": "valid",
    "reason": null,
    "rate": 0.7143,
-   "evaluated_at": "2026-11-09T16:14:08+00:00",
-   "current": false,
+   "evaluated_at": "2026-12-21T13:52:07+00:00",
+   "current": true,
    "facts": {
     "level": 2,
     "tables": 7,
@@ -68,13 +68,13 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
+   "status": "expired",
+   "reason": "summary_too_old",
    "rate": 1.0,
-   "evaluated_at": "2026-12-21T05:19:29+00:00",
-   "current": true,
+   "evaluated_at": "2026-12-22T00:23:58+00:00",
+   "current": null,
    "facts": {
-    "observations": 18,
+    "observations": 20,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/22707711-9039-45fa-99fe-8771a9b17f99#a3cee38ab5a6"
    },
@@ -100,7 +100,7 @@
     "first_reported": "2026-12-16T01:04:28+00:00",
     "count": 2,
     "evaluated_at": "2026-11-09T16:14:08+00:00",
-    "status": "not_reassessed",
+    "status": "unchanged",
     "en": "2 of 7 verifiable file(s) do not conform to the declared schema",
     "pt": "2 de 7 arquivo(s) verificável(is) fora do esquema declarado",
     "digests": {
@@ -143,22 +143,22 @@
   "L1": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-07T15:53:53+00:00",
+   "generated_at": "2026-12-21T14:17:50+00:00",
    "files": [
     {
      "path": "results/layer1_summary.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/layer1_summary.json",
      "commit": {
-      "sha": "13eb189a699001d1cce50e393261e4da8f52cd27",
-      "date": "2026-12-07T15:53:54Z"
+      "sha": "220f3f395cf084126e3a5db93dcbd4b12268bd84",
+      "date": "2026-12-21T14:17:50Z"
      }
     },
     {
      "path": "results/validation.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/validation.json",
      "commit": {
-      "sha": "13eb189a699001d1cce50e393261e4da8f52cd27",
-      "date": "2026-12-07T15:53:54Z"
+      "sha": "220f3f395cf084126e3a5db93dcbd4b12268bd84",
+      "date": "2026-12-21T14:17:50Z"
      }
     }
    ],
@@ -215,30 +215,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-21T05:20:49.991632+00:00",
+   "generated_at": "2026-12-22T00:25:07.354168+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "5da648f298843f21705bc5de2c5a430ad5db4328",
-      "date": "2026-12-21T05:20:50Z"
+      "sha": "bbae84053eeb39abbd708025c05b273bc48d9f84",
+      "date": "2026-12-22T00:25:08Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "370e4638b11950ef65e3c3a694acd1c6fa1efacf",
-      "date": "2026-12-21T11:05:35Z"
+      "sha": "4b761ab9c3a2cff19b922d54ccce96f69a941f8c",
+      "date": "2026-12-22T10:39:22Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "5da648f298843f21705bc5de2c5a430ad5db4328",
-      "date": "2026-12-21T05:20:50Z"
+      "sha": "bbae84053eeb39abbd708025c05b273bc48d9f84",
+      "date": "2026-12-22T00:25:08Z"
      }
     }
    ],
@@ -290,19 +290,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-21T12:53:46+00:00",
+ "generated_at": "2026-12-22T12:37:11+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "e16700f4eab520d67a6a666c92bf949273ccbd70",
-  "run_id": "50804974636"
+  "commit": "7d62a0df67d90747c46dab84a4b1f1ea92788aa1",
+  "run_id": "51059183655"
  },
  "ficha": {
-  "id": "sha256:1d4212eddab49c32ee7eff8c0d1ece542c2693de53335d2cb5015f6b66e8b943",
+  "id": "sha256:77b22ea1f64d67bfb17079c739db6d8ad5cb11a685a302c767b8fd669f4465f1",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=servico-de-atendimento-movel-de-urgencia-samu-2015",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/servico-de-atendimento-movel-de-urgencia-samu-2015.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'servico-de-atendimento-movel-de-urgencia-samu-2015' (Recife), 2026-12-21, sha256:1d4212eddab49c32…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=servico-de-atendimento-movel-de-urgencia-samu-2015",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'servico-de-atendimento-movel-de-urgencia-samu-2015' (Recife), 2026-12-21, sha256:1d4212eddab49c32…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=servico-de-atendimento-movel-de-urgencia-samu-2015"
+   "en": "5L-TEP Layer 5 record of 'servico-de-atendimento-movel-de-urgencia-samu-2015' (Recife), 2026-12-22, sha256:77b22ea1f64d67bf…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=servico-de-atendimento-movel-de-urgencia-samu-2015",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'servico-de-atendimento-movel-de-urgencia-samu-2015' (Recife), 2026-12-22, sha256:77b22ea1f64d67bf…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=servico-de-atendimento-movel-de-urgencia-samu-2015"
   }
  }
 }
