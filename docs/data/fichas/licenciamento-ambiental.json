@@ -1,45 +1,40 @@
 {
  "dataset": {
   "name": "licenciamento-ambiental",
-  "title": "Licenciamento Ambiental",
-  "id": "75869ab7-ccce-40d6-aed6-4afca4c8cc82",
-  "resources": 2,
-  "last_change": "2026-12-12T05:45:18+00:00",
-  "last_type": "CONTENT_MOD",
-  "entity": "https://dados.recife.pe.gov.br/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82#8bd37bf6c0eb",
+  "title": null,
+  "id": null,
+  "resources": null,
+  "last_change": null,
+  "last_type": null,
+  "entity": null,
   "portal_page": "https://dados.recife.pe.gov.br/dataset/licenciamento-ambiental"
  },
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.8,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L2",
-   "L4"
+   "L2"
   ],
   "integrity": [],
-  "low": 0.7998970443138432,
-  "high": 0.9998970443138433,
+  "low": 0.29989704431384323,
+  "high": 0.9998970443138432,
   "band": "undetermined",
   "eligible": false,
   "missing_layers": [
-   "L3"
+   "L1",
+   "L3",
+   "L4"
   ]
  },
  "layers": {
   "L1": {
-   "status": "valid",
-   "reason": null,
-   "rate": 1.0,
-   "evaluated_at": "2026-12-21T13:04:45+00:00",
-   "current": true,
-   "facts": {
-    "level": 4,
-    "tables": 1,
-    "verifiable": 1,
-    "conformant": 1
-   },
+   "status": "missing",
+   "reason": "fetch_failed",
+   "rate": null,
+   "evaluated_at": null,
+   "current": null,
+   "facts": {},
    "signals": []
   },
   "L2": {
@@ -69,7 +64,7 @@
   },
   "L3": {
    "status": "missing",
-   "reason": "not_reached",
+   "reason": "fetch_failed",
    "rate": null,
    "evaluated_at": null,
    "current": null,
@@ -77,16 +72,12 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
-   "rate": 1.0,
-   "evaluated_at": "2026-12-25T05:46:19+00:00",
-   "current": true,
-   "facts": {
-    "observations": 58,
-    "critical_in_window": 0,
-    "entity": "https://dados.recife.pe.gov.br/dataset/75869ab7-ccce-40d6-aed6-4afca4c8cc82#8bd37bf6c0eb"
-   },
+   "status": "missing",
+   "reason": "fetch_failed",
+   "rate": null,
+   "evaluated_at": null,
+   "current": null,
+   "facts": {},
    "signals": []
   }
  },
@@ -99,70 +90,6 @@
    "when": null,
    "en": "16 signal(s) of rule 'Licence issued before the request was filed' in 23311 check(s)",
    "pt": "16 sinal(is) da regra 'Licença emitida antes da entrada do pedido' em 23311 verificação(ões)"
-  },
-  {
-   "layer": "L4",
-   "kind": "simultaneous",
-   "when": "2026-12-12T05:45:18+00:00",
-   "count": 5,
-   "en": "CONTENT_MOD in 5 datasets in the same monitoring cycle (probably one operational event)",
-   "pt": "CONTENT_MOD em 5 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
-  },
-  {
-   "layer": "L4",
-   "kind": "simultaneous",
-   "when": "2026-12-10T14:16:57+00:00",
-   "count": 5,
-   "en": "CONTENT_MOD in 5 datasets in the same monitoring cycle (probably one operational event)",
-   "pt": "CONTENT_MOD em 5 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
-  },
-  {
-   "layer": "L4",
-   "kind": "simultaneous",
-   "when": "2026-12-08T01:50:35+00:00",
-   "count": 5,
-   "en": "CONTENT_MOD in 5 datasets in the same monitoring cycle (probably one operational event)",
-   "pt": "CONTENT_MOD em 5 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
-  },
-  {
-   "layer": "L4",
-   "kind": "simultaneous",
-   "when": "2026-12-04T20:41:31+00:00",
-   "count": 4,
-   "en": "CONTENT_MOD in 4 datasets in the same monitoring cycle (probably one operational event)",
-   "pt": "CONTENT_MOD em 4 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
-  },
-  {
-   "layer": "L4",
-   "kind": "simultaneous",
-   "when": "2026-11-19T20:27:26+00:00",
-   "count": 5,
-   "en": "CONTENT_MOD in 5 datasets in the same monitoring cycle (probably one operational event)",
-   "pt": "CONTENT_MOD em 5 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
-  },
-  {
-   "layer": "L4",
-   "kind": "simultaneous",
-   "when": "2026-11-03T23:13:29+00:00",
-   "count": 7,
-   "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
-   "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
-  },
-  {
-   "layer": "L4",
-   "kind": "simultaneous",
-   "when": "2026-10-19T22:16:51+00:00",
-   "count": 3,
-   "en": "CONTENT_MOD in 3 datasets in the same monitoring cycle (probably one operational event)",
-   "pt": "CONTENT_MOD em 3 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
-  },
-  {
-   "layer": "L4",
-   "kind": "simultaneous",
-   "when": "2026-10-14T17:02:55+00:00",
-   "count": 3,
-   "en": "CONTENT_MOD in 3 datasets in the same monitoring cycle (probably one operational event)",
-   "pt": "CONTENT_MOD em 3 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   }
  ],
  "outcomes": {
@@ -204,27 +131,10 @@
  },
  "sources": {
   "L1": {
-   "status": "ok",
-   "reason": null,
-   "generated_at": "2026-12-21T14:17:50+00:00",
-   "files": [
-    {
-     "path": "results/layer1_summary.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/layer1_summary.json",
-     "commit": {
-      "sha": "220f3f395cf084126e3a5db93dcbd4b12268bd84",
-      "date": "2026-12-21T14:17:50Z"
-     }
-    },
-    {
-     "path": "results/validation.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/validation.json",
-     "commit": {
-      "sha": "220f3f395cf084126e3a5db93dcbd4b12268bd84",
-      "date": "2026-12-21T14:17:50Z"
-     }
-    }
-   ],
+   "status": "error",
+   "reason": "fetch_failed",
+   "generated_at": null,
+   "files": [],
    "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer1-recife/"
   },
   "L2": {
@@ -244,67 +154,17 @@
    "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer2-recife/"
   },
   "L3": {
-   "status": "ok",
-   "reason": null,
-   "generated_at": "2026-12-05T15:00:42+00:00",
-   "files": [
-    {
-     "path": "docs/data/index.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3-recife/main/docs/data/index.json",
-     "commit": {
-      "sha": "d0300c1346d5a0062c971da5ae56abefe47b537e",
-      "date": "2026-12-05T15:00:42Z"
-     }
-    },
-    {
-     "path": "results/recife-autos-infracao-ambiental/layer3_summary.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3-recife/main/results/recife-autos-infracao-ambiental/layer3_summary.json",
-     "commit": {
-      "sha": "7b54cf7466654580cdd14110309ad8991c800fca",
-      "date": "2026-12-05T14:59:48Z"
-     }
-    },
-    {
-     "path": "results/recife-infracoes-transito/layer3_summary.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3-recife/main/results/recife-infracoes-transito/layer3_summary.json",
-     "commit": {
-      "sha": "d0300c1346d5a0062c971da5ae56abefe47b537e",
-      "date": "2026-12-05T15:00:42Z"
-     }
-    }
-   ],
+   "status": "error",
+   "reason": "fetch_failed",
+   "generated_at": null,
+   "files": [],
    "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer3-recife/"
   },
   "L4": {
-   "status": "ok",
-   "reason": null,
-   "generated_at": "2026-12-25T05:47:32.942100+00:00",
-   "files": [
-    {
-     "path": "docs/data/layer4.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
-     "commit": {
-      "sha": "6e8c847c217a44317783642611940373536c0073",
-      "date": "2026-12-25T05:47:33Z"
-     }
-    },
-    {
-     "path": "docs/data/cross_check.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
-     "commit": {
-      "sha": "f2129e1ab020b2dcc0eb4add453de5ca02ca4600",
-      "date": "2026-12-25T10:55:23Z"
-     }
-    },
-    {
-     "path": "data/hash_store.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
-     "commit": {
-      "sha": "6e8c847c217a44317783642611940373536c0073",
-      "date": "2026-12-25T05:47:33Z"
-     }
-    }
-   ],
+   "status": "error",
+   "reason": "fetch_failed",
+   "generated_at": null,
+   "files": [],
    "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer4-recife/"
   }
  },
@@ -353,19 +213,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-25T12:07:02+00:00",
+ "generated_at": "2026-12-26T11:37:36+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "62951fd8ef11bbd797dd83ecf2d4a1420d6dee0e",
-  "run_id": "51782463858"
+  "commit": "88efd7f5d0f7e6e4e291c961c7439ca66b7f642b",
+  "run_id": "51942168499"
  },
  "ficha": {
-  "id": "sha256:f3f6788fa4837169778db5a035efa75bf060ff8b24e42d5ac315e6e9686c0c58",
+  "id": "sha256:7afa6284eed77a04aa6484887030a97221e2de56b09a7e6f36959857c6b5d084",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-ambiental",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/licenciamento-ambiental.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'licenciamento-ambiental' (Recife), 2026-12-25, sha256:f3f6788fa4837169…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-ambiental",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'licenciamento-ambiental' (Recife), 2026-12-25, sha256:f3f6788fa4837169…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-ambiental"
+   "en": "5L-TEP Layer 5 record of 'licenciamento-ambiental' (Recife), 2026-12-26, sha256:7afa6284eed77a04…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-ambiental",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'licenciamento-ambiental' (Recife), 2026-12-26, sha256:7afa6284eed77a04…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=licenciamento-ambiental"
   }
  }
 }

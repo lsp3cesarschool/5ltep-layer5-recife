@@ -1,53 +1,41 @@
 {
  "dataset": {
   "name": "contratos",
-  "title": "Contratos , Aditivos e Apostilamentos",
-  "id": "195bb808-d2f0-4a41-8fad-00edadfdc281",
-  "resources": 6,
+  "title": null,
+  "id": null,
+  "resources": null,
   "last_change": null,
   "last_type": null,
-  "entity": "https://dados.recife.pe.gov.br/dataset/195bb808-d2f0-4a41-8fad-00edadfdc281#480a1265485c",
+  "entity": null,
   "portal_page": "https://dados.recife.pe.gov.br/dataset/contratos"
  },
  "qs": {
   "kind": "partial",
   "factor": 1.0,
-  "coverage": 0.8,
+  "coverage": 0.3,
   "valid_layers": [
-   "L1",
-   "L2",
-   "L4"
+   "L2"
   ],
   "integrity": [],
-  "low": 0.5995739614109135,
-  "high": 0.7995739614109134,
-  "band": "alert",
+  "low": 0.2995839614109135,
+  "high": 0.9995839614109134,
+  "band": "undetermined",
   "eligible": false,
   "missing_layers": [
-   "L3"
+   "L1",
+   "L3",
+   "L4"
   ]
  },
  "layers": {
   "L1": {
-   "status": "valid",
-   "reason": null,
-   "rate": 0.3333,
-   "evaluated_at": "2026-12-21T14:16:35+00:00",
-   "current": true,
-   "facts": {
-    "level": 3,
-    "tables": 3,
-    "verifiable": 3,
-    "conformant": 1
-   },
-   "signals": [
-    {
-     "key": "L1:contratos",
-     "count": 2,
-     "en": "2 of 3 verifiable file(s) do not conform to the declared schema",
-     "pt": "2 de 3 arquivo(s) verificável(is) fora do esquema declarado"
-    }
-   ]
+   "status": "missing",
+   "reason": "fetch_failed",
+   "rate": null,
+   "evaluated_at": null,
+   "current": null,
+   "facts": {},
+   "signals": []
   },
   "L2": {
    "status": "valid",
@@ -82,7 +70,7 @@
   },
   "L3": {
    "status": "missing",
-   "reason": "not_reached",
+   "reason": "fetch_failed",
    "rate": null,
    "evaluated_at": null,
    "current": null,
@@ -90,29 +78,16 @@
    "signals": []
   },
   "L4": {
-   "status": "valid",
-   "reason": null,
-   "rate": 1.0,
-   "evaluated_at": "2026-12-25T05:46:19+00:00",
-   "current": true,
-   "facts": {
-    "observations": 58,
-    "critical_in_window": 0,
-    "entity": "https://dados.recife.pe.gov.br/dataset/195bb808-d2f0-4a41-8fad-00edadfdc281#480a1265485c"
-   },
+   "status": "missing",
+   "reason": "fetch_failed",
+   "rate": null,
+   "evaluated_at": null,
+   "current": null,
+   "facts": {},
    "signals": []
   }
  },
  "findings": [
-  {
-   "layer": "L1",
-   "kind": "signal",
-   "key": "L1:contratos",
-   "count": 2,
-   "when": null,
-   "en": "2 of 3 verifiable file(s) do not conform to the declared schema",
-   "pt": "2 de 3 arquivo(s) verificável(is) fora do esquema declarado"
-  },
   {
    "layer": "L2",
    "kind": "signal",
@@ -221,27 +196,10 @@
  },
  "sources": {
   "L1": {
-   "status": "ok",
-   "reason": null,
-   "generated_at": "2026-12-21T14:17:50+00:00",
-   "files": [
-    {
-     "path": "results/layer1_summary.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/layer1_summary.json",
-     "commit": {
-      "sha": "220f3f395cf084126e3a5db93dcbd4b12268bd84",
-      "date": "2026-12-21T14:17:50Z"
-     }
-    },
-    {
-     "path": "results/validation.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer1-recife/main/results/validation.json",
-     "commit": {
-      "sha": "220f3f395cf084126e3a5db93dcbd4b12268bd84",
-      "date": "2026-12-21T14:17:50Z"
-     }
-    }
-   ],
+   "status": "error",
+   "reason": "fetch_failed",
+   "generated_at": null,
+   "files": [],
    "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer1-recife/"
   },
   "L2": {
@@ -261,67 +219,17 @@
    "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer2-recife/"
   },
   "L3": {
-   "status": "ok",
-   "reason": null,
-   "generated_at": "2026-12-05T15:00:42+00:00",
-   "files": [
-    {
-     "path": "docs/data/index.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3-recife/main/docs/data/index.json",
-     "commit": {
-      "sha": "d0300c1346d5a0062c971da5ae56abefe47b537e",
-      "date": "2026-12-05T15:00:42Z"
-     }
-    },
-    {
-     "path": "results/recife-autos-infracao-ambiental/layer3_summary.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3-recife/main/results/recife-autos-infracao-ambiental/layer3_summary.json",
-     "commit": {
-      "sha": "7b54cf7466654580cdd14110309ad8991c800fca",
-      "date": "2026-12-05T14:59:48Z"
-     }
-    },
-    {
-     "path": "results/recife-infracoes-transito/layer3_summary.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer3-recife/main/results/recife-infracoes-transito/layer3_summary.json",
-     "commit": {
-      "sha": "d0300c1346d5a0062c971da5ae56abefe47b537e",
-      "date": "2026-12-05T15:00:42Z"
-     }
-    }
-   ],
+   "status": "error",
+   "reason": "fetch_failed",
+   "generated_at": null,
+   "files": [],
    "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer3-recife/"
   },
   "L4": {
-   "status": "ok",
-   "reason": null,
-   "generated_at": "2026-12-25T05:47:32.942100+00:00",
-   "files": [
-    {
-     "path": "docs/data/layer4.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
-     "commit": {
-      "sha": "6e8c847c217a44317783642611940373536c0073",
-      "date": "2026-12-25T05:47:33Z"
-     }
-    },
-    {
-     "path": "docs/data/cross_check.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
-     "commit": {
-      "sha": "f2129e1ab020b2dcc0eb4add453de5ca02ca4600",
-      "date": "2026-12-25T10:55:23Z"
-     }
-    },
-    {
-     "path": "data/hash_store.json",
-     "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
-     "commit": {
-      "sha": "6e8c847c217a44317783642611940373536c0073",
-      "date": "2026-12-25T05:47:33Z"
-     }
-    }
-   ],
+   "status": "error",
+   "reason": "fetch_failed",
+   "generated_at": null,
+   "files": [],
    "dashboard": "https://lsp3cesarschool.github.io/5ltep-layer4-recife/"
   }
  },
@@ -370,19 +278,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-25T12:07:02+00:00",
+ "generated_at": "2026-12-26T11:37:36+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "62951fd8ef11bbd797dd83ecf2d4a1420d6dee0e",
-  "run_id": "51782463858"
+  "commit": "88efd7f5d0f7e6e4e291c961c7439ca66b7f642b",
+  "run_id": "51942168499"
  },
  "ficha": {
-  "id": "sha256:723c9cd1c771eb44b13f24677c41d7e529cd9a1b978011d81569f4e96808fc8c",
+  "id": "sha256:597f4d84d84e4a0ef8675652e3e78161aa65d7c7330610a86a783c1dfee5a716",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=contratos",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/contratos.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'contratos' (Recife), 2026-12-25, sha256:723c9cd1c771eb44…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=contratos",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'contratos' (Recife), 2026-12-25, sha256:723c9cd1c771eb44…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=contratos"
+   "en": "5L-TEP Layer 5 record of 'contratos' (Recife), 2026-12-26, sha256:597f4d84d84e4a0e…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=contratos",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'contratos' (Recife), 2026-12-26, sha256:597f4d84d84e4a0e…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=contratos"
   }
  }
 }
