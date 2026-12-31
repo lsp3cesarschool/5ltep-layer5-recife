@@ -4,36 +4,28 @@
   "title": "Despesas Orçamentárias",
   "id": "63f7941b-9a1e-4a49-893b-d5f16e2134d8",
   "resources": 43,
-  "last_change": null,
-  "last_type": null,
-  "entity": "https://dados.recife.pe.gov.br/dataset/63f7941b-9a1e-4a49-893b-d5f16e2134d8#17c1b512b906",
+  "last_change": "2026-12-30T23:30:23+00:00",
+  "last_type": "NOT_FINGERPRINTED",
+  "entity": "https://dados.recife.pe.gov.br/dataset/63f7941b-9a1e-4a49-893b-d5f16e2134d8#00e633107358",
   "portal_page": "https://dados.recife.pe.gov.br/dataset/despesas-orcamentarias"
  },
  "qs": {
-  "kind": "partial",
+  "kind": "none",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.2,
   "valid_layers": [
-   "L1",
    "L4"
   ],
   "integrity": [],
-  "low": 0.25001,
-  "high": 0.7500100000000001,
-  "band": "alert",
-  "eligible": false,
-  "missing_layers": [
-   "L2",
-   "L3"
-  ]
+  "band": null
  },
  "layers": {
   "L1": {
-   "status": "valid",
-   "reason": null,
+   "status": "out_of_scope",
+   "reason": "structure_changed_after",
    "rate": 0.1667,
    "evaluated_at": "2026-12-07T15:50:24+00:00",
-   "current": true,
+   "current": null,
    "facts": {
     "level": 2,
     "tables": 36,
@@ -70,13 +62,13 @@
   "L4": {
    "status": "valid",
    "reason": null,
-   "rate": 1.0,
-   "evaluated_at": "2026-12-30T06:00:23+00:00",
+   "rate": 0.9846153846153847,
+   "evaluated_at": "2026-12-31T06:01:48+00:00",
    "current": true,
    "facts": {
-    "observations": 63,
-    "critical_in_window": 0,
-    "entity": "https://dados.recife.pe.gov.br/dataset/63f7941b-9a1e-4a49-893b-d5f16e2134d8#17c1b512b906"
+    "observations": 65,
+    "critical_in_window": 1,
+    "entity": "https://dados.recife.pe.gov.br/dataset/63f7941b-9a1e-4a49-893b-d5f16e2134d8#00e633107358"
    },
    "signals": []
   }
@@ -90,6 +82,13 @@
    "when": null,
    "en": "30 of 36 verifiable file(s) do not conform to the declared schema",
    "pt": "30 de 36 arquivo(s) verificável(is) fora do esquema declarado"
+  },
+  {
+   "layer": "L4",
+   "kind": "scope",
+   "when": "2026-12-30T14:04:35+00:00",
+   "en": "the dataset structure changed (SCHEMA_DRIFT): earlier evaluations no longer cover it",
+   "pt": "a estrutura do conjunto mudou (SCHEMA_DRIFT): avaliações anteriores deixam de cobri-lo"
   }
  ],
  "outcomes": {
@@ -100,7 +99,7 @@
     "first_reported": "2026-10-13T19:19:31+00:00",
     "count": 30,
     "evaluated_at": "2026-10-03T16:13:50+00:00",
-    "status": "unchanged",
+    "status": "changed_signal_persists",
     "en": "30 of 36 verifiable file(s) do not conform to the declared schema",
     "pt": "30 de 36 arquivo(s) verificável(is) fora do esquema declarado",
     "digests": {
@@ -140,7 +139,8 @@
      "f5060212-f6b4-404b-b0e7-ae8aaa1807a5": "14fcde9014440a08ea76fa6d941ffe4aecc2d5d24651d044a698134cc1ca0691",
      "edfe9ed5-ab63-48a7-96bd-b1c28be02476": "723cffe8da751c1757cd4bc2affed027042af8328817075729a4b43436113b01",
      "a59516cb-a2db-4859-a173-d04e8ab738b9": "dbf6f0b1e257f4ec83463ad48079add457a69a8fcba270e64cf9401a8a0c4191"
-    }
+    },
+    "first_change_seen": "2026-12-31T13:00:09+00:00"
    }
   ],
   "closed": []
@@ -221,30 +221,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-30T06:01:23.536844+00:00",
+   "generated_at": "2026-12-31T06:02:58.634334+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "6d40a2d389449d8ed1a5ca1d26988d39b59c4058",
-      "date": "2026-12-30T06:01:24Z"
+      "sha": "af3665b1647226912223892aedf42d43ba388a57",
+      "date": "2026-12-31T06:02:59Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "a1bd51bd5bf3085d9f337de8f1a7b697c65d3ee5",
-      "date": "2026-12-30T11:02:26Z"
+      "sha": "c9c9fe5e0ed513c6c129c4f622a30f2f2b7bdfe8",
+      "date": "2026-12-31T11:22:58Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "6d40a2d389449d8ed1a5ca1d26988d39b59c4058",
-      "date": "2026-12-30T06:01:24Z"
+      "sha": "af3665b1647226912223892aedf42d43ba388a57",
+      "date": "2026-12-31T06:02:59Z"
      }
     }
    ],
@@ -296,19 +296,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-30T12:45:46+00:00",
+ "generated_at": "2026-12-31T13:00:09+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "94d2257a75b13e98ab0dffdc8f16866eb495e792",
-  "run_id": "52752799147"
+  "commit": "2d2fa03c3bc68706c655da29b99acb80049cdeae",
+  "run_id": "52969031143"
  },
  "ficha": {
-  "id": "sha256:d0f7172301c4bf11fc6c2e05941225526f8b591cfbb73baeb54b19b4a74f561c",
+  "id": "sha256:e6de7516e161a742c002ffa535c6a5682150921cd4a7a85aabe55680ae2bab95",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=despesas-orcamentarias",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/despesas-orcamentarias.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'despesas-orcamentarias' (Recife), 2026-12-30, sha256:d0f7172301c4bf11…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=despesas-orcamentarias",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'despesas-orcamentarias' (Recife), 2026-12-30, sha256:d0f7172301c4bf11…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=despesas-orcamentarias"
+   "en": "5L-TEP Layer 5 record of 'despesas-orcamentarias' (Recife), 2026-12-31, sha256:e6de7516e161a742…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=despesas-orcamentarias",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'despesas-orcamentarias' (Recife), 2026-12-31, sha256:e6de7516e161a742…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=despesas-orcamentarias"
   }
  }
 }
