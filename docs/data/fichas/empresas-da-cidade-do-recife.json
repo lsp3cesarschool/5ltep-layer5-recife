@@ -71,10 +71,10 @@
    "status": "valid",
    "reason": null,
    "rate": 1.0,
-   "evaluated_at": "2026-12-31T06:01:48+00:00",
+   "evaluated_at": "2027-01-01T06:36:01+00:00",
    "current": true,
    "facts": {
-    "observations": 46,
+    "observations": 49,
     "critical_in_window": 0,
     "entity": "https://dados.recife.pe.gov.br/dataset/3442510c-c85a-4271-bd2d-49cdff392459#c49437819339"
    },
@@ -114,14 +114,6 @@
    "count": 7,
    "en": "CONTENT_MOD in 7 datasets in the same monitoring cycle (probably one operational event)",
    "pt": "CONTENT_MOD em 7 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
-  },
-  {
-   "layer": "L4",
-   "kind": "simultaneous",
-   "when": "2026-10-03T05:08:54+00:00",
-   "count": 3,
-   "en": "CONTENT_MOD in 3 datasets in the same monitoring cycle (probably one operational event)",
-   "pt": "CONTENT_MOD em 3 conjuntos no mesmo ciclo de monitoramento (provavelmente um único evento operacional)"
   }
  ],
  "outcomes": {
@@ -239,30 +231,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2026-12-31T06:02:58.634334+00:00",
+   "generated_at": "2027-01-01T06:36:55.167001+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "af3665b1647226912223892aedf42d43ba388a57",
-      "date": "2026-12-31T06:02:59Z"
+      "sha": "129d004b76e26e38e8cd73d326ff50ffa99614ef",
+      "date": "2027-01-01T06:36:55Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "c9c9fe5e0ed513c6c129c4f622a30f2f2b7bdfe8",
-      "date": "2026-12-31T11:22:58Z"
+      "sha": "e0057ea0c5bf06c6722ee6229def97fdf96a1985",
+      "date": "2027-01-01T11:36:47Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "af3665b1647226912223892aedf42d43ba388a57",
-      "date": "2026-12-31T06:02:59Z"
+      "sha": "129d004b76e26e38e8cd73d326ff50ffa99614ef",
+      "date": "2027-01-01T06:36:55Z"
      }
     }
    ],
@@ -314,19 +306,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2026-12-31T13:00:09+00:00",
+ "generated_at": "2027-01-01T13:35:07+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "2d2fa03c3bc68706c655da29b99acb80049cdeae",
-  "run_id": "52969031143"
+  "commit": "5debc886594e8b77e29a77f26fb92d8053ea1d69",
+  "run_id": "53145837706"
  },
  "ficha": {
-  "id": "sha256:5e7cd490deef397a0006b8e55d6367a839e637a1cb85a7e7f7c37e79ba3c85b8",
+  "id": "sha256:ff52edb0ee2c71604a1b16130692fb1af0325add5d73708501a5a38ad7f4027c",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=empresas-da-cidade-do-recife",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/empresas-da-cidade-do-recife.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'empresas-da-cidade-do-recife' (Recife), 2026-12-31, sha256:5e7cd490deef397a…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=empresas-da-cidade-do-recife",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'empresas-da-cidade-do-recife' (Recife), 2026-12-31, sha256:5e7cd490deef397a…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=empresas-da-cidade-do-recife"
+   "en": "5L-TEP Layer 5 record of 'empresas-da-cidade-do-recife' (Recife), 2027-01-01, sha256:ff52edb0ee2c7160…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=empresas-da-cidade-do-recife",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'empresas-da-cidade-do-recife' (Recife), 2027-01-01, sha256:ff52edb0ee2c7160…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=empresas-da-cidade-do-recife"
   }
  }
 }
