@@ -3,37 +3,29 @@
   "name": "diario-oficial",
   "title": "Diário Oficial",
   "id": "12578535-6cf0-4097-94fa-ff6ec3d51988",
-  "resources": 54,
-  "last_change": "2027-01-01T06:36:01+00:00",
-  "last_type": "NOT_FINGERPRINTED",
-  "entity": "https://dados.recife.pe.gov.br/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988#36e727066c16",
+  "resources": 56,
+  "last_change": "2027-01-01T19:44:26+00:00",
+  "last_type": "SCHEMA_DRIFT",
+  "entity": "https://dados.recife.pe.gov.br/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988#ef3c88baca07",
   "portal_page": "https://dados.recife.pe.gov.br/dataset/diario-oficial"
  },
  "qs": {
-  "kind": "partial",
+  "kind": "none",
   "factor": 1.0,
-  "coverage": 0.5,
+  "coverage": 0.2,
   "valid_layers": [
-   "L1",
    "L4"
   ],
   "integrity": [],
-  "low": 0.19402985074626866,
-  "high": 0.6940298507462687,
-  "band": "critical",
-  "eligible": false,
-  "missing_layers": [
-   "L2",
-   "L3"
-  ]
+  "band": null
  },
  "layers": {
   "L1": {
-   "status": "valid",
-   "reason": null,
+   "status": "out_of_scope",
+   "reason": "structure_changed_after",
    "rate": 0.0,
    "evaluated_at": "2026-12-28T12:33:13+00:00",
-   "current": false,
+   "current": null,
    "facts": {
     "level": 2,
     "tables": 52,
@@ -70,13 +62,13 @@
   "L4": {
    "status": "valid",
    "reason": null,
-   "rate": 0.9701492537313433,
-   "evaluated_at": "2027-01-01T06:36:01+00:00",
+   "rate": 0.9558823529411765,
+   "evaluated_at": "2027-01-02T05:53:42+00:00",
    "current": true,
    "facts": {
-    "observations": 67,
-    "critical_in_window": 2,
-    "entity": "https://dados.recife.pe.gov.br/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988#36e727066c16"
+    "observations": 68,
+    "critical_in_window": 3,
+    "entity": "https://dados.recife.pe.gov.br/dataset/12578535-6cf0-4097-94fa-ff6ec3d51988#ef3c88baca07"
    },
    "signals": [
     {
@@ -85,12 +77,6 @@
      "when": "2026-11-10T14:45:54+00:00",
      "en": "2 resource URL(s) changed (2 moved from ? to dados.recife.pe.gov.br:443; 1 plain file → zip); file size updated; file date updated",
      "pt": "2 URL(s) de recurso alterada(s) (2 movida(s) de ? para dados.recife.pe.gov.br:443; 1 arquivo simples → zip); tamanho do arquivo atualizado; data do arquivo atualizada"
-    },
-    {
-     "key": "L4:cross_check:diario-oficial",
-     "count": 1,
-     "en": "unreconciled divergence in the independent cross-check",
-     "pt": "divergência não reconciliada no cross-check independente"
     }
    ]
   }
@@ -113,15 +99,6 @@
    "when": "2026-11-10T14:45:54+00:00",
    "en": "2 resource URL(s) changed (2 moved from ? to dados.recife.pe.gov.br:443; 1 plain file → zip); file size updated; file date updated",
    "pt": "2 URL(s) de recurso alterada(s) (2 movida(s) de ? para dados.recife.pe.gov.br:443; 1 arquivo simples → zip); tamanho do arquivo atualizado; data do arquivo atualizada"
-  },
-  {
-   "layer": "L4",
-   "kind": "signal",
-   "key": "L4:cross_check:diario-oficial",
-   "count": 1,
-   "when": null,
-   "en": "unreconciled divergence in the independent cross-check",
-   "pt": "divergência não reconciliada no cross-check independente"
   },
   {
    "layer": "L4",
@@ -183,6 +160,13 @@
    "layer": "L4",
    "kind": "scope",
    "when": "2026-12-04T20:41:31+00:00",
+   "en": "the dataset structure changed (SCHEMA_DRIFT): earlier evaluations no longer cover it",
+   "pt": "a estrutura do conjunto mudou (SCHEMA_DRIFT): avaliações anteriores deixam de cobri-lo"
+  },
+  {
+   "layer": "L4",
+   "kind": "scope",
+   "when": "2027-01-01T19:44:26+00:00",
    "en": "the dataset structure changed (SCHEMA_DRIFT): earlier evaluations no longer cover it",
    "pt": "a estrutura do conjunto mudou (SCHEMA_DRIFT): avaliações anteriores deixam de cobri-lo"
   },
@@ -332,83 +316,6 @@
      "aec03057-2861-4fac-b3d3-fcaadaadb1ff": "edd713d8ccad6634da79a858f947e442b7f56c14276f3ad3a8189883acaf9182"
     },
     "first_change_seen": "2026-11-12T13:42:56+00:00"
-   },
-   {
-    "key": "L4:cross_check:diario-oficial",
-    "layer": "L4",
-    "first_reported": "2027-01-01T13:35:07+00:00",
-    "count": 1,
-    "evaluated_at": "2027-01-01T06:36:01+00:00",
-    "status": "reported",
-    "en": "unreconciled divergence in the independent cross-check",
-    "pt": "divergência não reconciliada no cross-check independente",
-    "digests": {
-     "06708c01-80b7-4814-a774-4e7a7418c8ac": "2b0eccf779488edf901dcd7e03716add6098dbb15a9193a438bfe4cd5fc4cd80",
-     "78d671d6-0e28-415d-be89-d197dbf401a4": "4d2734c0760b21be99b5fed9e57ab8c1d6bd2c5bb03b8d3e0389973e5c80b46a",
-     "49e49892-8598-49c1-8630-6e61b16299e7": "33d2fce4ed4bd68ff54f232c0ca8397716d9317e10f85bc92a3772d5a8e9b777",
-     "5bd39b23-fb66-4a48-b9ae-94dac73f168d": "1369fa73e16de1e6028250da4b6b96c1785e4803755aeb62f004a25282b1c2a7",
-     "e3e0a453-4075-44d1-9d58-3f952f7f6a23": "bffd1b529d169dfa31af20f93a278b08a85c31f9bc2596af781d45d332fad917",
-     "ab5068fa-5372-4eea-952e-8557ac2f7059": "1a02b7768e91b5bb20d24ee0476f28fc1c5f85fc71e39c944475b72c766f770b",
-     "ceeedc40-3b52-42ad-b958-ffba048b8843": "79a9d872f22a7f8f4fe7feae96efaf86ef399a4c77680da7174f5e83dae379e7",
-     "df507523-10a9-4921-b14b-ed260f68b4e3": "ee4293f58f597463d4285558f8234c054abd5ab04ae9eb772406318c46a57e2b",
-     "53e4b83a-e7ea-4a5b-bab9-39a0c76926ac": "0232a9d6197bbad9cadc768b460b0ae2c49af1a35a4d17660f50c3cb4f9666bf",
-     "2bfcdcbb-30db-47be-b7ee-97420159cc67": "53391bad265827faaa92e601006a4bc7939d0a0aba62b9f002fcd532942f3e42",
-     "081b4049-bfe5-4872-b4c2-fa2e12780442": "4d2ec542c4cf1576b283a7d473034f4e792a2f38d21a35ee602e806d4965f439",
-     "e4a171fa-1489-4b9a-af09-3d61c541e36d": "cda61d1a67cdcd1db48eae4e9cb41b436ba112ebfcf9d4650af4eb777b4b0d3a",
-     "0cbc93d4-fe60-46db-9620-efdcda7c4e18": "54a0a78980d07bcddf2548e08b048768e2c1bc7a0c97a14e5131a61271500f5a",
-     "8ab1e248-e5b6-4321-8484-ee2f12e7111c": "0051b5aba8e8f3703d8dbcbb529057bbc6e3dcb43ce1412e11047b845193607d",
-     "90183a08-0247-4f86-be00-b8c709057e7f": "bbb8fa744b90763051207c6113c26a23d9302424d62e8652aad0977f5f30d379",
-     "86830258-6e6e-4bcc-a47f-d98d705a4174": "9db53ccad4849a80a5e6365e3582751159bcd32e1c7a72d9cc5a4a9fcc65a4e0",
-     "e09a63d9-421e-43b6-b9ff-8341556dee9a": "bbdac5c5d75384eb9906fade0d913a67a68f5fd6a2b6c05218877335573db6cb",
-     "076593d3-c103-414c-b9f1-30f254a7503a": "5cbef2c346dfd2230d02a6346ab7e2dc16720ade40a7bd0c97ec2f71bf667d6d",
-     "70fb3e0f-7aec-4256-adfe-b714b1eb57d3": "3ef25ccb6a44a034a53517c84731f65f5538206a4a5de63b16577791ba3b6161",
-     "b4725b1b-a19a-4338-8401-f7f0f29703a1": "997648945f4ae681922f694767e4fa531516350c8ba2298c8908843c3a976437",
-     "924216b5-0b2b-4085-b70f-32d76e682eac": "4cb437ee5a6e67900fc2f37ed1325c75c516fdf09ac41f50ee1a44383e528fc6",
-     "5f8abfed-6978-4fa3-890a-7ec51075f66a": "ac230157be16234fcea75054d31a402b87b9b9863dfd5a8e5f6f591bc18f370b",
-     "7d7714ad-bf14-4ef2-8a61-96e6df568dec": "61656c8d32943298bb672ff6fe898a30b01d553a0f113b3ba23390c119f84324",
-     "27861405-af21-4a6d-8ae8-52614eec01ae": "affe34ec5599183aea20c392a647201eb0a16087325c3f42adff409355c07aca",
-     "a645e96d-8ec1-41f1-b09c-c092b8d53ae0": "d08cd4f929a911731449e2ea2c491b2d02106d7818827395e9f4e4de59b8520f",
-     "33018403-f6f7-4773-b257-b7e95fccba31": "5eeb07afe196e5f2e1a17e78ea338049efa563549e4ccb650c4288b4d5e0da50",
-     "0939e31d-75fe-497e-a966-01dfcb157756": "8d288d9bef95a83061fe81a2468cc4f1c6c4e28e08f3baa08f309312777ffe85",
-     "dad55da6-d905-4d6a-a9e8-2c8d157c428e": "9e834011a1ac9e5919c5f1ff8e92cfa8d87dc3d4cda13c3146ea151034b926f8",
-     "d29bc2a3-fa02-43e4-a18c-8063d6c2fc09": "0ae1453af3601da45d890875a42652af06949543e8991b113fdc2b480931fb77",
-     "ab1c29fe-767a-47d4-a3b4-679a27f89230": "16702372093edd46b744a53264673070eccf3903b97fce351711adec5952a4eb",
-     "aec03057-2861-4fac-b3d3-fcaadaadb1ff": "ba2d6e1000b7fcf06a0a4ac5274b8d7420f55facf24607d318d8a906cfe1d63f",
-     "fb65802b-ba52-47bb-9df4-ce5406c7a845": "91647cbfba5f5040bb81a5a718a79127beb4b0a0f6dbeb06e26a1f61067fc92a",
-     "5a489776-3ab8-45c7-9ca1-725aa6ac0876": "41c3d53db3cef10d051fad9dd7003b97bdb6117ea03e00d215ab1bdd29cb30a1",
-     "00bb8964-fbf5-48a4-8405-e5f6712c5fa3": "bd2f72a924ac4afb2f604c4b8ba21374216eb69327f2bde722653125e53829dc",
-     "e2c0277d-7b74-4807-b614-fbcbbeba7597": "ad4ccb65fc9e2ad595568a03c87056522799eb9b0fa8d26518e7e4ef1212c483",
-     "205e1b7c-744e-44c6-a28e-1c8a656682d6": "1da5a305f1b0f15dc299772be61357185c6da897e067377e52fdd40276a6734d",
-     "1c92acb1-6a79-4239-990e-367a4ee987bb": "8af7e5108caf512e12f236aabc9ee6981d8688a6edf20f654deace764d7f9079",
-     "b532796f-9843-47f5-b796-b67cecd7a24b": "ff6dc83dbd4a000d17ae1c9abf088e92e17e11764573dab26dba2bc4bf049213",
-     "d3ca9036-4358-4357-ac40-2f54833d0a10": "f9dc1e504fd13683a023f859277d31efa5c2a22864e09e0b2b01c63fe56416b0",
-     "c00ec616-2b3d-4cd8-ba07-ca828723e878": "c9f85f15cf69e4c00e480b48568d2ce0d7b9aa6239990abfc751df31baae775e",
-     "8e09a4be-65ee-4050-9c94-b7b64476f649": "770f2268ad04feb75877353bbf4236e68c44acc30cf4c7e7907e284db65b40cc",
-     "e685700d-deb4-4b25-9f59-9bdf094bb566": "63fd8ee418e48c1d29d484de2ffa10040bbe50ee074c113c1cb54da16cfbb48a",
-     "0acbf023-ba52-4fa0-a3ea-3f330dd0dd9a": "ee0d2dfc511cc23461ce7039e344914d11b2a8eb8f71e73e132630d3af620ced",
-     "1dfcd43b-3679-4f8f-ba51-e362747847ad": "5d9887f6ae204a38ab2ea7740915b11a0b75e8928a092d02ef2ae927ffd6f7be",
-     "d79bc67d-d463-4e31-9668-e4bd306d305d": "78add236031f64f4c15540591f75a732859fc412d31d1280e78559f3dcf85809",
-     "e94eb412-1fe0-434e-bdb4-1a0a61af0b6a": "1b8b5dd7a79e1a2a9955b2366c89018007ce5d3d1a07d0d621433e0f041d17b9",
-     "fa8b4a14-2450-4642-94f9-f5353e88c7c2": "a519c3c267c915e1ec5503f2ce8e6aca1dbf800866d8e64db00c7c9914acf57e",
-     "931e6aea-f746-4175-b732-73939b09ab7c": "ac0e6a0c2afa2ae1527cae95587e9605b7ff09e05176118d860d4cf90d8e57f0",
-     "842da98b-7572-4591-98eb-8a76c452134a": "ec71d6072af94fa851466636bc86c61a705c7e21ff19742093aae23decea5d98",
-     "0b73cda5-584a-4b87-83b3-543ef2f96c25": "ad9e369f2cb67389b739aba5a297e715e071d4bb87e0da9a76a8b40f1e1e3e31",
-     "fcfb16e9-dff8-4efd-8c32-53944d04ebb0": "cfeefe006c4c29d058a5b90bfd22b9f6c9631e6a0d158cddaa16d990b9738a7f",
-     "083ef7db-369b-4f2f-8388-4366d9ed4ab4": "ce04121fc1148a7bc7e3faf297957c0a5ef7dea54ec6a345dc9001b9fe24d33d",
-     "664cabec-063d-45fb-8a9a-64d0808a8850": "d00aac6d4829db36dd25550a9ed280cf12c3334690ea4d2cda240c87449b2220",
-     "9923306e-17dc-4c5c-98a3-7ae5bda60bd4": "01994d514d2fd7e3ca95aec210a5692848b14b6d0b4e96575ed7898d9bf28ebb",
-     "f246e825-d0d6-4d31-8965-eb8747eb8b2d": "86ac4ae62ed9a8ce3db5e4d51661ebc9224fabf76a1b3494d1a173115e651fa2",
-     "58c0d772-b4ac-4d12-8817-16f055b92f14": "8bc1425ea4e51ad74c53b4cf14b1ed40948bf6b601a807bf66ff9432ee15134f",
-     "cefb1d3e-9239-4cbd-8e15-f39618edf60d": "ab019bd6718ac24ebe05e45192f284e09c6de954e4d195386c9a44795193b624",
-     "7fb59bb6-eaa4-4ee4-a18e-2b39190b70ff": "fbbfbd693d5a638adf07456dfd1f3cd21a3ac4a7f57672261aa7ee41f393f8c6",
-     "6c807410-1562-4962-960e-9e10998a3498": "2aa7fe70e2a56c0ac7fdd9e6725ea5547df3a7e601850322b7102e64eddc27c1",
-     "7c358e29-a58c-4594-b9c6-49553fb23660": "d910b9575704163c37ef4ea173ece9073d7d2ae474c7ec75e398693b14014a91",
-     "c7d57830-37ea-4d51-9c6a-ee8a0fdaa5b6": "0b95de6e280e9a07245129e6f69c145af96d2435728bdb0feb41311c3881752d",
-     "2c54e12c-8ad4-4ef3-a5b8-147e4e0594b8": "2063404689de2cf5e0b6380ef1c8fc8ab38c6753f4a6a6fc6c590e199a1c81d2",
-     "fc501071-7f60-421e-847a-556449ec27b9": "cd4233738a6e7a5b0f2cadea71ed8c221abe7327a218399b6aa8bad6cc8e68c5",
-     "35b0801b-62b1-4e65-a24b-dc3c7c4c86a8": "4dd17489711e27db997bc3b4acc065040ec8652e163750fc40a6ea696eb3fc5f",
-     "91c5a76f-3ea3-48b0-9923-a20a0f2dddc0": "156ce67882ab7f39941d60195659e6b8320b3ae05761cb04c6c583577573fb80"
-    }
    }
   ],
   "closed": [
@@ -689,6 +596,87 @@
     "dataset": "diario-oficial",
     "outcome": "remediated_observed",
     "at": "2026-12-31T13:00:09+00:00"
+   },
+   {
+    "layer": "L4",
+    "first_reported": "2027-01-01T13:35:07+00:00",
+    "count": 1,
+    "evaluated_at": "2027-01-01T06:36:01+00:00",
+    "status": "remediated_observed",
+    "en": "unreconciled divergence in the independent cross-check",
+    "pt": "divergência não reconciliada no cross-check independente",
+    "digests": {
+     "06708c01-80b7-4814-a774-4e7a7418c8ac": "2b0eccf779488edf901dcd7e03716add6098dbb15a9193a438bfe4cd5fc4cd80",
+     "78d671d6-0e28-415d-be89-d197dbf401a4": "4d2734c0760b21be99b5fed9e57ab8c1d6bd2c5bb03b8d3e0389973e5c80b46a",
+     "49e49892-8598-49c1-8630-6e61b16299e7": "33d2fce4ed4bd68ff54f232c0ca8397716d9317e10f85bc92a3772d5a8e9b777",
+     "5bd39b23-fb66-4a48-b9ae-94dac73f168d": "1369fa73e16de1e6028250da4b6b96c1785e4803755aeb62f004a25282b1c2a7",
+     "e3e0a453-4075-44d1-9d58-3f952f7f6a23": "bffd1b529d169dfa31af20f93a278b08a85c31f9bc2596af781d45d332fad917",
+     "ab5068fa-5372-4eea-952e-8557ac2f7059": "1a02b7768e91b5bb20d24ee0476f28fc1c5f85fc71e39c944475b72c766f770b",
+     "ceeedc40-3b52-42ad-b958-ffba048b8843": "79a9d872f22a7f8f4fe7feae96efaf86ef399a4c77680da7174f5e83dae379e7",
+     "df507523-10a9-4921-b14b-ed260f68b4e3": "ee4293f58f597463d4285558f8234c054abd5ab04ae9eb772406318c46a57e2b",
+     "53e4b83a-e7ea-4a5b-bab9-39a0c76926ac": "0232a9d6197bbad9cadc768b460b0ae2c49af1a35a4d17660f50c3cb4f9666bf",
+     "2bfcdcbb-30db-47be-b7ee-97420159cc67": "53391bad265827faaa92e601006a4bc7939d0a0aba62b9f002fcd532942f3e42",
+     "081b4049-bfe5-4872-b4c2-fa2e12780442": "4d2ec542c4cf1576b283a7d473034f4e792a2f38d21a35ee602e806d4965f439",
+     "e4a171fa-1489-4b9a-af09-3d61c541e36d": "cda61d1a67cdcd1db48eae4e9cb41b436ba112ebfcf9d4650af4eb777b4b0d3a",
+     "0cbc93d4-fe60-46db-9620-efdcda7c4e18": "54a0a78980d07bcddf2548e08b048768e2c1bc7a0c97a14e5131a61271500f5a",
+     "8ab1e248-e5b6-4321-8484-ee2f12e7111c": "0051b5aba8e8f3703d8dbcbb529057bbc6e3dcb43ce1412e11047b845193607d",
+     "90183a08-0247-4f86-be00-b8c709057e7f": "bbb8fa744b90763051207c6113c26a23d9302424d62e8652aad0977f5f30d379",
+     "86830258-6e6e-4bcc-a47f-d98d705a4174": "9db53ccad4849a80a5e6365e3582751159bcd32e1c7a72d9cc5a4a9fcc65a4e0",
+     "e09a63d9-421e-43b6-b9ff-8341556dee9a": "bbdac5c5d75384eb9906fade0d913a67a68f5fd6a2b6c05218877335573db6cb",
+     "076593d3-c103-414c-b9f1-30f254a7503a": "5cbef2c346dfd2230d02a6346ab7e2dc16720ade40a7bd0c97ec2f71bf667d6d",
+     "70fb3e0f-7aec-4256-adfe-b714b1eb57d3": "3ef25ccb6a44a034a53517c84731f65f5538206a4a5de63b16577791ba3b6161",
+     "b4725b1b-a19a-4338-8401-f7f0f29703a1": "997648945f4ae681922f694767e4fa531516350c8ba2298c8908843c3a976437",
+     "924216b5-0b2b-4085-b70f-32d76e682eac": "4cb437ee5a6e67900fc2f37ed1325c75c516fdf09ac41f50ee1a44383e528fc6",
+     "5f8abfed-6978-4fa3-890a-7ec51075f66a": "ac230157be16234fcea75054d31a402b87b9b9863dfd5a8e5f6f591bc18f370b",
+     "7d7714ad-bf14-4ef2-8a61-96e6df568dec": "61656c8d32943298bb672ff6fe898a30b01d553a0f113b3ba23390c119f84324",
+     "27861405-af21-4a6d-8ae8-52614eec01ae": "affe34ec5599183aea20c392a647201eb0a16087325c3f42adff409355c07aca",
+     "a645e96d-8ec1-41f1-b09c-c092b8d53ae0": "d08cd4f929a911731449e2ea2c491b2d02106d7818827395e9f4e4de59b8520f",
+     "33018403-f6f7-4773-b257-b7e95fccba31": "5eeb07afe196e5f2e1a17e78ea338049efa563549e4ccb650c4288b4d5e0da50",
+     "0939e31d-75fe-497e-a966-01dfcb157756": "8d288d9bef95a83061fe81a2468cc4f1c6c4e28e08f3baa08f309312777ffe85",
+     "dad55da6-d905-4d6a-a9e8-2c8d157c428e": "9e834011a1ac9e5919c5f1ff8e92cfa8d87dc3d4cda13c3146ea151034b926f8",
+     "d29bc2a3-fa02-43e4-a18c-8063d6c2fc09": "0ae1453af3601da45d890875a42652af06949543e8991b113fdc2b480931fb77",
+     "ab1c29fe-767a-47d4-a3b4-679a27f89230": "16702372093edd46b744a53264673070eccf3903b97fce351711adec5952a4eb",
+     "aec03057-2861-4fac-b3d3-fcaadaadb1ff": "ba2d6e1000b7fcf06a0a4ac5274b8d7420f55facf24607d318d8a906cfe1d63f",
+     "fb65802b-ba52-47bb-9df4-ce5406c7a845": "91647cbfba5f5040bb81a5a718a79127beb4b0a0f6dbeb06e26a1f61067fc92a",
+     "5a489776-3ab8-45c7-9ca1-725aa6ac0876": "41c3d53db3cef10d051fad9dd7003b97bdb6117ea03e00d215ab1bdd29cb30a1",
+     "00bb8964-fbf5-48a4-8405-e5f6712c5fa3": "bd2f72a924ac4afb2f604c4b8ba21374216eb69327f2bde722653125e53829dc",
+     "e2c0277d-7b74-4807-b614-fbcbbeba7597": "ad4ccb65fc9e2ad595568a03c87056522799eb9b0fa8d26518e7e4ef1212c483",
+     "205e1b7c-744e-44c6-a28e-1c8a656682d6": "1da5a305f1b0f15dc299772be61357185c6da897e067377e52fdd40276a6734d",
+     "1c92acb1-6a79-4239-990e-367a4ee987bb": "8af7e5108caf512e12f236aabc9ee6981d8688a6edf20f654deace764d7f9079",
+     "b532796f-9843-47f5-b796-b67cecd7a24b": "ff6dc83dbd4a000d17ae1c9abf088e92e17e11764573dab26dba2bc4bf049213",
+     "d3ca9036-4358-4357-ac40-2f54833d0a10": "f9dc1e504fd13683a023f859277d31efa5c2a22864e09e0b2b01c63fe56416b0",
+     "c00ec616-2b3d-4cd8-ba07-ca828723e878": "c9f85f15cf69e4c00e480b48568d2ce0d7b9aa6239990abfc751df31baae775e",
+     "8e09a4be-65ee-4050-9c94-b7b64476f649": "770f2268ad04feb75877353bbf4236e68c44acc30cf4c7e7907e284db65b40cc",
+     "e685700d-deb4-4b25-9f59-9bdf094bb566": "63fd8ee418e48c1d29d484de2ffa10040bbe50ee074c113c1cb54da16cfbb48a",
+     "0acbf023-ba52-4fa0-a3ea-3f330dd0dd9a": "ee0d2dfc511cc23461ce7039e344914d11b2a8eb8f71e73e132630d3af620ced",
+     "1dfcd43b-3679-4f8f-ba51-e362747847ad": "5d9887f6ae204a38ab2ea7740915b11a0b75e8928a092d02ef2ae927ffd6f7be",
+     "d79bc67d-d463-4e31-9668-e4bd306d305d": "78add236031f64f4c15540591f75a732859fc412d31d1280e78559f3dcf85809",
+     "e94eb412-1fe0-434e-bdb4-1a0a61af0b6a": "1b8b5dd7a79e1a2a9955b2366c89018007ce5d3d1a07d0d621433e0f041d17b9",
+     "fa8b4a14-2450-4642-94f9-f5353e88c7c2": "a519c3c267c915e1ec5503f2ce8e6aca1dbf800866d8e64db00c7c9914acf57e",
+     "931e6aea-f746-4175-b732-73939b09ab7c": "ac0e6a0c2afa2ae1527cae95587e9605b7ff09e05176118d860d4cf90d8e57f0",
+     "842da98b-7572-4591-98eb-8a76c452134a": "ec71d6072af94fa851466636bc86c61a705c7e21ff19742093aae23decea5d98",
+     "0b73cda5-584a-4b87-83b3-543ef2f96c25": "ad9e369f2cb67389b739aba5a297e715e071d4bb87e0da9a76a8b40f1e1e3e31",
+     "fcfb16e9-dff8-4efd-8c32-53944d04ebb0": "cfeefe006c4c29d058a5b90bfd22b9f6c9631e6a0d158cddaa16d990b9738a7f",
+     "083ef7db-369b-4f2f-8388-4366d9ed4ab4": "ce04121fc1148a7bc7e3faf297957c0a5ef7dea54ec6a345dc9001b9fe24d33d",
+     "664cabec-063d-45fb-8a9a-64d0808a8850": "d00aac6d4829db36dd25550a9ed280cf12c3334690ea4d2cda240c87449b2220",
+     "9923306e-17dc-4c5c-98a3-7ae5bda60bd4": "01994d514d2fd7e3ca95aec210a5692848b14b6d0b4e96575ed7898d9bf28ebb",
+     "f246e825-d0d6-4d31-8965-eb8747eb8b2d": "86ac4ae62ed9a8ce3db5e4d51661ebc9224fabf76a1b3494d1a173115e651fa2",
+     "58c0d772-b4ac-4d12-8817-16f055b92f14": "8bc1425ea4e51ad74c53b4cf14b1ed40948bf6b601a807bf66ff9432ee15134f",
+     "cefb1d3e-9239-4cbd-8e15-f39618edf60d": "ab019bd6718ac24ebe05e45192f284e09c6de954e4d195386c9a44795193b624",
+     "7fb59bb6-eaa4-4ee4-a18e-2b39190b70ff": "fbbfbd693d5a638adf07456dfd1f3cd21a3ac4a7f57672261aa7ee41f393f8c6",
+     "6c807410-1562-4962-960e-9e10998a3498": "2aa7fe70e2a56c0ac7fdd9e6725ea5547df3a7e601850322b7102e64eddc27c1",
+     "7c358e29-a58c-4594-b9c6-49553fb23660": "d910b9575704163c37ef4ea173ece9073d7d2ae474c7ec75e398693b14014a91",
+     "c7d57830-37ea-4d51-9c6a-ee8a0fdaa5b6": "0b95de6e280e9a07245129e6f69c145af96d2435728bdb0feb41311c3881752d",
+     "2c54e12c-8ad4-4ef3-a5b8-147e4e0594b8": "2063404689de2cf5e0b6380ef1c8fc8ab38c6753f4a6a6fc6c590e199a1c81d2",
+     "fc501071-7f60-421e-847a-556449ec27b9": "cd4233738a6e7a5b0f2cadea71ed8c221abe7327a218399b6aa8bad6cc8e68c5",
+     "35b0801b-62b1-4e65-a24b-dc3c7c4c86a8": "4dd17489711e27db997bc3b4acc065040ec8652e163750fc40a6ea696eb3fc5f",
+     "91c5a76f-3ea3-48b0-9923-a20a0f2dddc0": "156ce67882ab7f39941d60195659e6b8320b3ae05761cb04c6c583577573fb80"
+    },
+    "first_change_seen": "2027-01-02T12:07:56+00:00",
+    "key": "L4:cross_check:diario-oficial",
+    "dataset": "diario-oficial",
+    "outcome": "remediated_observed",
+    "at": "2027-01-02T12:07:56+00:00"
    }
   ]
  },
@@ -768,30 +756,30 @@
   "L4": {
    "status": "ok",
    "reason": null,
-   "generated_at": "2027-01-01T06:36:55.167001+00:00",
+   "generated_at": "2027-01-02T05:54:56.544911+00:00",
    "files": [
     {
      "path": "docs/data/layer4.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/layer4.json",
      "commit": {
-      "sha": "129d004b76e26e38e8cd73d326ff50ffa99614ef",
-      "date": "2027-01-01T06:36:55Z"
+      "sha": "5a3ed00fcd09926b309cba29d725aa4082e547b4",
+      "date": "2027-01-02T05:54:57Z"
      }
     },
     {
      "path": "docs/data/cross_check.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/docs/data/cross_check.json",
      "commit": {
-      "sha": "e0057ea0c5bf06c6722ee6229def97fdf96a1985",
-      "date": "2027-01-01T11:36:47Z"
+      "sha": "0ea050acf972b9db9ec27725c500d671dce81da0",
+      "date": "2027-01-02T10:42:07Z"
      }
     },
     {
      "path": "data/hash_store.json",
      "url": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer4-recife/main/data/hash_store.json",
      "commit": {
-      "sha": "129d004b76e26e38e8cd73d326ff50ffa99614ef",
-      "date": "2027-01-01T06:36:55Z"
+      "sha": "5a3ed00fcd09926b309cba29d725aa4082e547b4",
+      "date": "2027-01-02T05:54:57Z"
      }
     }
    ],
@@ -843,19 +831,19 @@
   "en": "Layer 5 informs; it does not decide. The publication decision, if any, happens in the agency's own systems. Signals are things to check, never verdicts; a gap is missing evidence, never a low score. Outcomes after a report are observations, with no attribution of cause.",
   "pt": "A Camada 5 informa; não decide. A decisão de publicação, se houver, acontece nos sistemas do próprio órgão. Sinais são itens a conferir, nunca vereditos; lacuna é falta de evidência, nunca nota baixa. Desfechos depois de um relato são observações, sem atribuição de causa."
  },
- "generated_at": "2027-01-01T13:35:07+00:00",
+ "generated_at": "2027-01-02T12:07:56+00:00",
  "engine": {
   "repository": "lsp3cesarschool/5ltep-layer5-recife",
-  "commit": "5debc886594e8b77e29a77f26fb92d8053ea1d69",
-  "run_id": "53145837706"
+  "commit": "048f8f4db700345a255816063b96e424f78662b9",
+  "run_id": "53295099498"
  },
  "ficha": {
-  "id": "sha256:a259411e6b2616e1163dc3507e25ab8860ac03c8895d348cc075414bbdcc7d7a",
+  "id": "sha256:27c551b72286acf414e4d5313a5322cf6d4b476a2a057dc452f3b69da66ac130",
   "page": "https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=diario-oficial",
   "data": "https://raw.githubusercontent.com/lsp3cesarschool/5ltep-layer5-recife/main/docs/data/fichas/diario-oficial.json",
   "how_to_cite": {
-   "en": "5L-TEP Layer 5 record of 'diario-oficial' (Recife), 2027-01-01, sha256:a259411e6b2616e1…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=diario-oficial",
-   "pt": "Ficha da Camada 5 do 5L-TEP para 'diario-oficial' (Recife), 2027-01-01, sha256:a259411e6b2616e1…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=diario-oficial"
+   "en": "5L-TEP Layer 5 record of 'diario-oficial' (Recife), 2027-01-02, sha256:27c551b72286acf4…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=diario-oficial",
+   "pt": "Ficha da Camada 5 do 5L-TEP para 'diario-oficial' (Recife), 2027-01-02, sha256:27c551b72286acf4…, https://lsp3cesarschool.github.io/5ltep-layer5-recife/ficha.html?d=diario-oficial"
   }
  }
 }
